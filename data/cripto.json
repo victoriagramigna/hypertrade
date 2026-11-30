@@ -1,16 +1,16 @@
 {
-  "actualizado_utc": "2026-11-30T05:51:17.504681+00:00",
+  "actualizado_utc": "2026-11-30T20:44:38.963834+00:00",
   "criptomonedas": [
     {
       "ticker": "BTC-USD",
       "nombre": "Bitcoin",
-      "precio": 60085.13,
-      "sma50": 73777.85,
-      "sma200": 71705.15,
-      "rsi": 32.3,
-      "vol_rel": 0.38,
+      "precio": 58178.12,
+      "sma50": 73318.79,
+      "sma200": 71608.56,
+      "rsi": 29.5,
+      "vol_rel": 0.65,
       "max_52w": 96929.33,
-      "dist_max52w_pct": -38.8,
+      "dist_max52w_pct": -38.14,
       "tendencia_alcista": true,
       "precio_sobre_sma50": false,
       "sma50_subiendo": false,
@@ -19,10 +19,10 @@
       "ruptura_20d": false,
       "max_20d_previo": 75223.15,
       "cruce_sma50": null,
-      "mov_normal_pct": 1.95,
-      "precio_cierre": 59321.42,
-      "vela_cerrada": "2026-11-28",
-      "mov_hoy_pct": 1.29,
+      "mov_normal_pct": 1.96,
+      "precio_cierre": 59959.48,
+      "vela_cerrada": "2026-11-29",
+      "mov_hoy_pct": -2.97,
       "score": 25,
       "score_version": "v2",
       "score_detalle": {
@@ -36,21 +36,26 @@
         "distancia_max52w": 30
       },
       "cuidados": [
-        "Precio debajo de su SMA50 ($73,778): la tendencia de corto plazo no acompaña.",
+        "Precio debajo de su SMA50 ($73,319): la tendencia de corto plazo no acompaña.",
         "SMA50 con pendiente negativa: el mediano plazo todavía no gira."
       ],
-      "alertas": []
+      "alertas": [
+        {
+          "tipo": "RSI en sobreventa",
+          "narrativa": "Bitcoin tiene RSI de 29.5, zona de sobreventa. No es señal de compra por sí sola: puede rebotar, pero la tendencia manda."
+        }
+      ]
     },
     {
       "ticker": "ETH-USD",
       "nombre": "Ethereum",
-      "precio": 1674.54,
-      "sma50": 2134.17,
-      "sma200": 2103.09,
-      "rsi": 37.5,
-      "vol_rel": 0.53,
+      "precio": 1628.81,
+      "sma50": 2117.18,
+      "sma200": 2100.08,
+      "rsi": 29.2,
+      "vol_rel": 0.65,
       "max_52w": 3354.72,
-      "dist_max52w_pct": -50.94,
+      "dist_max52w_pct": -50.68,
       "tendencia_alcista": true,
       "precio_sobre_sma50": false,
       "sma50_subiendo": false,
@@ -60,9 +65,9 @@
       "max_20d_previo": 2131.5,
       "cruce_sma50": null,
       "mov_normal_pct": 2.38,
-      "precio_cierre": 1645.99,
-      "vela_cerrada": "2026-11-28",
-      "mov_hoy_pct": 1.73,
+      "precio_cierre": 1654.65,
+      "vela_cerrada": "2026-11-29",
+      "mov_hoy_pct": -1.56,
       "score": 25,
       "score_version": "v2",
       "score_detalle": {
@@ -76,10 +81,15 @@
         "distancia_max52w": 30
       },
       "cuidados": [
-        "Precio debajo de su SMA50 ($2,134): la tendencia de corto plazo no acompaña.",
+        "Precio debajo de su SMA50 ($2,117): la tendencia de corto plazo no acompaña.",
         "SMA50 con pendiente negativa: el mediano plazo todavía no gira."
       ],
-      "alertas": []
+      "alertas": [
+        {
+          "tipo": "RSI en sobreventa",
+          "narrativa": "Ethereum tiene RSI de 29.2, zona de sobreventa. No es señal de compra por sí sola: puede rebotar, pero la tendencia manda."
+        }
+      ]
     }
   ]
 }
