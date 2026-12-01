@@ -17,7 +17,7 @@ editan) y en cada corrida se mide, con el cierre real, como le fue a los avisos 
 anteriores (data/auditoria_preapertura.json), contra la frecuencia normal de gaps.
 """
 import json, logging, os, sys, time
-from datetime import datetime, timezone, timedelta, date
+from datetime import datetime, timezone, timedelta, date, time as _hora
 from zoneinfo import ZoneInfo
 
 import numpy as np
@@ -290,6 +290,17 @@ def _base_del_dia(diarios, fecha_iso):
     return {"n": n, "pct_gap": round(k / n * 100, 2) if n else None}
 
 
+def _fuera_de_ventana(fecha_iso, hora_utc):
+    """30/11: True si el aviso se registro despues de la apertura de Wall Street (09:30 NY) o de madrugada (antes del premarket de las 04:00 NY).
+    GitHub atrasa mucho las corridas programadas y varias salieron de tarde o de noche; esos avisos no son 'antes de la apertura'."""
+    if not hora_utc:
+        return None
+    f = date.fromisoformat(fecha_iso)
+    ini = datetime(f.year, f.month, f.day, 4, 0, tzinfo=ET).astimezone(timezone.utc).strftime("%H:%M")
+    fin = datetime(f.year, f.month, f.day, 9, 30, tzinfo=ET).astimezone(timezone.utc).strftime("%H:%M")
+    return not (ini <= hora_utc < fin)
+
+
 def actualizar_auditoria(diarios, hoy_et: date):
     aud = _json(RUTA_AUD, {"evaluados": [], "base_por_fecha": {}})
     hechos = {e["id"] for e in aud.get("evaluados", [])}
@@ -309,7 +320,8 @@ def actualizar_auditoria(diarios, hoy_et: date):
             aud["base_por_fecha"][ev["fecha"]] = _base_del_dia(diarios, ev["fecha"])
         aud["evaluados"].append({"id": ev["id"], "fecha": ev["fecha"], "ticker": ev["ticker"], "tipo": ev["tipo"],
                                  "pm_pct": ev.get("pm_pct"), "balance": ev.get("balance"), **r,
-                                 "gap_real": r["ret_cierre_pct"] >= UMBRAL_GAP_PCT})
+                                 "gap_real": r["ret_cierre_pct"] >= UMBRAL_GAP_PCT,
+                                 "fuera_ventana": _fuera_de_ventana(ev["fecha"], ev.get("hora_utc"))})
         nuevos += 1
     res = {}
     for tipo in ("gap_candidato", "balance"):
@@ -325,10 +337,25 @@ def actualizar_auditoria(diarios, hoy_et: date):
                      "mov_abs_mediano_pct": round(float(np.median(np.abs(rets))), 2),
                      "pct_gap_normal": round(float(np.mean(bases)), 1) if bases else None}
     aud["resumen"] = res
+    # 30/11: mismo resumen, pero solo con avisos registrados DENTRO de la ventana (04:00 a 09:30 NY). Se completa el campo en los viejos
+    # desde el registro (solo se lee). El 'resumen' de arriba no cambia, asi no se mueve lo que ya se mostraba.
+    horas = {e["id"]: e.get("hora_utc") for e in _log_leer() if e.get("evento") == "aviso"}
+    for e in aud["evaluados"]:
+        if "fuera_ventana" not in e:
+            e["fuera_ventana"] = _fuera_de_ventana(e["fecha"], horas.get(e["id"]))
+    res_vent = {}
+    for tipo in ("gap_candidato", "balance"):
+        xs = [e for e in aud["evaluados"] if e["tipo"] == tipo and e.get("fuera_ventana") is False]
+        if xs:
+            rets = np.array([e["ret_cierre_pct"] for e in xs])
+            res_vent[tipo] = {"n": len(xs), "gap_real": int(sum(e["gap_real"] for e in xs)),
+                              "pct_gap_real": round(sum(e["gap_real"] for e in xs) / len(xs) * 100, 1),
+                              "mediana_ret_cierre_pct": round(float(np.median(rets)), 2)}
+    aud["resumen_en_ventana"] = res_vent
     aud["actualizado_utc"] = datetime.now(timezone.utc).isoformat()
     aud["nota"] = ("Se mide el cierre del dia del aviso contra el cierre anterior. 'pct_gap_normal' es la frecuencia habitual "
                    "de gaps de +3% entre los papeles con macrotendencia ese mismo dia (con muestras chicas no concluye nada).")
-    if nuevos or not os.path.exists(RUTA_AUD):
+    if True:  # 30/11: siempre se guarda, para completar 'fuera_ventana' en los avisos viejos
         with open(RUTA_AUD, "w", encoding="utf-8") as f:
             json.dump(aud, f, ensure_ascii=False, indent=1)
     return nuevos
@@ -412,6 +439,13 @@ def correr(ahora=None, diarios_fn=None, premarket_fn=None, fechas_fn=None, histo
         log.info(f"Auditoria: {actualizar_auditoria(diarios, hoy_et)} avisos nuevos medidos")
     except Exception as e:
         log.warning(f"Auditoria fallo ({e})")
+
+    # 30/11: si la corrida arranca despues de la apertura (09:30 NY) o de noche, la lista de "antes de la apertura" ya no vale (el
+    # "premarket" seria el movimiento fuera de horario del mismo dia). No se pisa la lista de la manana, no se registran avisos
+    # nuevos y no se manda Telegram. La auditoria de arriba si se actualiza.
+    if ahora.astimezone(ET).time() >= _hora(9, 30):
+        log.warning("Corrida fuera de ventana (despues de las 09:30 NY): se conserva la lista anterior, sin avisos ni Telegram")
+        return None
 
     # 2) premarket
     pms = (premarket_fn or bajar_premarket)(tickers)
