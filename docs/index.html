@@ -25,7 +25,7 @@
         const TZ = 'America/Argentina/Buenos_Aires';
         const F = window.FRESCURA = {};          // clave del archivo -> { ts: Date|null, dia: 'AAAA-MM-DD'|null, extra: 'texto'|null }
         const NOMBRES = {
-            ultimo: 'Radar (precios y señales)', entradas_estado: 'Seguimiento de entradas', vcp_watchlist: 'Watchlist VCP', vcp_v4: 'Bases VCP reales',
+            ultimo: 'Radar (precios y señales)', entradas_estado: 'Seguimiento de entradas', vcp_watchlist: 'Watchlist VCP', vcp_v4: 'Bases VCP reales', base_plana: 'Bases planas',
             preapertura: 'Antes de la apertura', balances_cache: 'Balances', rs_spy_etfs: 'Cuadrante de ETFs', rs_sector_historial: 'Historial de rotación sectorial',
             rs_score_historial: 'Historial de fuerza relativa', semanal: 'Estudio semanal', semanal_eval: 'Evaluación semanal', auditoria: 'Auditoría',
             auditoria_rotacion: 'Auditoría de rotación', auditoria_preapertura: 'Auditoría antes de la apertura', auditoria_screener: 'Auditoría del screener',
@@ -34,7 +34,7 @@
         };
         // fecha de los datos (distinta de la hora en que se generó el archivo), cuando el archivo la trae
         const DIA_CAMPO = {
-            vcp_v4: ['ultima_fecha', 'rueda del'], vcp_watchlist: ['ultima_fecha', 'rueda del'], preapertura: ['fecha_et', 'rueda del'],
+            vcp_v4: ['ultima_fecha', 'rueda del'], base_plana: ['ultima_fecha', 'rueda del'], vcp_watchlist: ['ultima_fecha', 'rueda del'], preapertura: ['fecha_et', 'rueda del'],
             top30_retorno: ['fecha_ultimo_cierre', 'último cierre'], rs_spy_etfs: ['fecha_ultimo_cierre', 'último cierre'],
             medias200_eval: ['ultima', 'evaluado hasta'], semanal: ['fecha_semana', 'semana del']
         };
@@ -119,6 +119,7 @@
             ['#entradas-section', ['entradas_estado', 'ultimo']],
             ['#vcp-section', ['vcp_watchlist']],
             ['#vcp4-section', ['vcp_v4']],
+            ['#bplana-section', ['base_plana']],
             ['#alerts-container', ['ultimo', 'log_alertas'], { closest: 'section' }],
             // Universo
             ['#top30-nuevos-container', ['ultimo'], { closest: 'section' }],
@@ -576,6 +577,30 @@
             </div>
             <div id="vcp4-resumen"></div>
             <div id="vcp4-container"></div>
+            <div class="font-mono text-[10px] text-gray-600 mt-2">Información y escenarios, no una recomendación. No es asesoramiento financiero.</div>
+        </section>
+
+<!-- Bases planas: consolidaciones estrechas en tendencia (data/base_plana.json, lo arma scripts/base_plana.py). Informativo, NO es señal de compra. -->
+        <section class="mb-6" id="bplana-section">
+            <div class="flex justify-between items-end border-b border-surface pb-1 mb-3">
+                <h2 class="text-accent uppercase text-sm font-bold tracking-widest">▭ Bases planas <span id="bplana-count" class="text-gray-500 normal-case"></span></h2>
+            </div>
+            <div class="font-mono text-[11px] text-gray-500 mb-2 leading-relaxed">
+                Consolidaciones estrechas: las <span class="text-white">últimas 20 ruedas se mueven en un rango de 10% o menos</span> (máximo y mínimo del día), con el activo en tendencia (a menos de 5% del máximo de 52 semanas, sobre la media de 50 y FR de 50 o más).
+                <span class="text-white">Pivote</span> = máximo de la base; <span class="text-white">stop</span> = piso (mínimo) de la base. No es un VCP: no pide contracciones decrecientes. Se evalúa una vez por rueda, con el cierre. Sin avisos por Telegram.
+                <details class="mt-1"><summary class="cursor-pointer text-gray-400">Cómo leerlo y qué límites tiene</summary>
+                    <div class="mt-1">
+                        <span class="text-white">En formación</span>: la base está vigente y todavía no cerró sobre el pivote. <span class="text-pos">Ruptura</span>: primer cierre sobre el pivote; desde ese día pivote y stop quedan fijos y se sigue 20 ruedas o hasta que el mínimo del día toque el stop.
+                        <span class="text-white">Ajustada</span> = el rango es de 5 veces el ATR% o menos (filtra los activos que son estrechos solo porque casi no se mueven). <span class="text-white">Vol. seco</span> = el volumen de 10 ruedas es menor al de 50. <span class="text-white">Plantilla</span> = las 9 condiciones de tendencia (proxy propio).
+                        Cada alta, ruptura, salida y el resultado a 5, 10 y 20 ruedas queda en una bitácora propia que no entra en la Auditoría.
+                        <span class="text-accent">Límites:</span> los umbrales (20 ruedas, 10%, 5 veces el ATR, 95%) son míos y no están validados. Abajo se muestra el estudio histórico, con sus intervalos; si incluyen el cero, no hay ventaja demostrada.
+                    </div>
+                </details>
+            </div>
+            <div id="bplana-resumen"></div>
+            <div class="flex items-center gap-2 mb-2 font-mono text-[11px]" id="bplana-filtros"></div>
+            <div id="bplana-container"></div>
+            <div id="bplana-estudio" class="mt-4"></div>
             <div class="font-mono text-[10px] text-gray-600 mt-2">Información y escenarios, no una recomendación. No es asesoramiento financiero.</div>
         </section>
 
@@ -2744,11 +2769,103 @@
                 <div class="font-mono text-[10px] text-gray-600 mt-1">Contracciones = profundidad de pico a valle de cada una, de la más vieja a la más nueva. Al pivote = cuánto falta para cerrar sobre el pivote (entre paréntesis, el nivel). Al stop = distancia desde el cierre hasta el stop. Riesgo = pivote a stop (antes de romper) o entrada a stop (ya rota). Vol último = volumen de la rueda sobre el promedio de las 50 anteriores. FR = fuerza relativa del radar. Datos al cierre del ${esc(vcp4Estado.ultima_fecha)}.</div>`;
         }
 
+        // ---- Bases planas (data/base_plana.json y data/estudio_base_plana.json) ----
+        const BPLANA_URL = 'https://raw.githubusercontent.com/victoriagramigna/hypertrade/main/data/base_plana.json';
+        const BPLANA_ESTUDIO_URL = 'https://raw.githubusercontent.com/victoriagramigna/hypertrade/main/data/estudio_base_plana.json';
+        let bplanaEstado = null, bplanaEstudio = null, _bplanaFiltro = 'todas';
+        async function cargarBasePlana() {
+            try {
+                const r = await fetch(BPLANA_URL + '?t=' + Date.now(), { cache: 'no-store' });
+                if (r.ok) bplanaEstado = await r.json();
+            } catch (e) { bplanaEstado = null; }
+            try {
+                const r2 = await fetch(BPLANA_ESTUDIO_URL + '?t=' + Date.now(), { cache: 'no-store' });
+                if (r2.ok) bplanaEstudio = await r2.json();
+            } catch (e) { bplanaEstudio = null; }
+            renderBasePlana();
+        }
+        function bplanaFiltrar(f) { _bplanaFiltro = f; renderBasePlana(); }
+        function renderBasePlana() {
+            const cont = document.getElementById('bplana-container');
+            if (!cont) return;
+            const todos = Array.isArray(bplanaEstado?.items) ? bplanaEstado.items : [];
+            const cnt = document.getElementById('bplana-count');
+            if (cnt) cnt.textContent = todos.length ? `(${todos.length})` : '';
+            const esc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
+            const resEl = document.getElementById('bplana-resumen');
+            const filEl = document.getElementById('bplana-filtros');
+            const f = (x, d = 2) => (x == null || Number.isNaN(Number(x))) ? '—' : Number(x).toFixed(d).replace('.', ',');
+            const pc = (x) => x == null ? '<span class="text-gray-600">—</span>' : `<span class="${x > 0 ? 'text-pos' : x < 0 ? 'text-neg' : 'text-gray-400'}">${x > 0 ? '+' : ''}${Number(x).toFixed(2).replace('.', ',')}%</span>`;
+            // estudio histórico (se muestra aunque no haya bases hoy)
+            const est = document.getElementById('bplana-estudio');
+            if (est) {
+                const defs = bplanaEstudio?.resultados?.definiciones;
+                if (!defs) {
+                    est.innerHTML = '<div class="font-mono text-[11px] text-gray-500 border border-dashed border-surface rounded-sm p-3">El estudio histórico de bases planas todavía no corrió (Actions → "Estudio base plana"). Hasta entonces los umbrales no están validados.</div>';
+                } else {
+                    const filas = ['PLANA', 'PLANA_AJ', 'PLANA_SECA', 'PLANA_PL', 'CONTROL'].map(k => [k, defs[k + '+S10L']]).filter(([, d]) => d && d.n);
+                    const nombre = { PLANA: 'Base plana (rango ≤ 10%)', PLANA_AJ: '… y ajustada a la volatilidad', PLANA_SECA: '… y volumen seco', PLANA_PL: '… y plantilla 9/9', CONTROL: 'Control: ruptura de 20 ruedas sin base plana' };
+                    est.innerHTML = `<div class="font-mono text-[11px] text-white mb-1">Estudio histórico (${esc(bplanaEstudio.universo)} activos, hasta el ${esc(bplanaEstudio.generado)}; salida al stop de 10 ruedas o a las 20 ruedas)</div>
+                        <div class="overflow-x-auto"><table class="w-full font-mono text-[11px] border-collapse whitespace-nowrap"><thead><tr class="text-gray-500 text-left border-b border-gray-700">
+                        <th class="py-1 px-1 font-normal">Forma</th><th class="py-1 px-1 font-normal text-right">Casos</th><th class="py-1 px-1 font-normal text-right">Días</th><th class="py-1 px-1 font-normal text-right">Retorno %</th><th class="py-1 px-1 font-normal text-right">Exceso vs SPY %</th><th class="py-1 px-1 font-normal text-right">IC 95%</th><th class="py-1 px-1 font-normal text-right">Ganadoras %</th></tr></thead><tbody>
+                        ${filas.map(([k, d]) => { const ic = d.exceso_ic95; const incl0 = ic && ic[0] <= 0 && ic[1] >= 0; return `<tr class="border-t border-gray-800"><td class="py-1 px-1 text-gray-300">${nombre[k]}</td><td class="py-1 px-1 text-right">${d.n}</td><td class="py-1 px-1 text-right">${d.dias}</td><td class="py-1 px-1 text-right">${f(d.ret)}</td><td class="py-1 px-1 text-right ${d.exceso > 0 ? 'text-pos' : 'text-neg'}">${f(d.exceso)}</td><td class="py-1 px-1 text-right ${incl0 ? 'text-accent' : 'text-pos'}" title="${incl0 ? 'Incluye el cero: no hay ventaja demostrada' : 'No incluye el cero'}">${ic ? '[' + f(ic[0], 1) + '; ' + f(ic[1], 1) + ']' : '—'}</td><td class="py-1 px-1 text-right">${f(d.pct_gan, 1)}</td></tr>`; }).join('')}
+                        </tbody></table></div>
+                        <div class="font-mono text-[10px] text-gray-600 mt-1">Naranja = el intervalo incluye el cero (no hay ventaja demostrada). Con menos de 30 casos o 30 días no concluir nada. Un solo año y un solo régimen de mercado. El detalle completo está en data/estudio_base_plana_resumen.md.</div>`;
+                }
+            }
+            if (!todos.length) {
+                if (resEl) resEl.innerHTML = '';
+                if (filEl) filEl.innerHTML = '';
+                cont.innerHTML = '<div class="text-gray-500 font-mono text-xs p-4 border border-dashed border-surface rounded-sm">Hoy ningún activo tiene una base plana vigente, o todavía no corrió el radar después del cierre.</div>';
+                return;
+            }
+            if (filEl) {
+                const op = [['todas', 'Todas'], ['ajustadas', 'Solo ajustadas'], ['seca', 'Solo volumen seco']];
+                filEl.innerHTML = op.map(([id, t]) => `<button onclick="bplanaFiltrar('${id}')" class="px-2 py-1 rounded-sm border ${_bplanaFiltro === id ? 'border-accent text-accent bg-accent/15 font-bold' : 'border-surface text-gray-400'}">${t}</button>`).join('');
+            }
+            const items = todos.filter(i => _bplanaFiltro === 'ajustadas' ? i.ajustada : _bplanaFiltro === 'seca' ? i.seca : true);
+            const rcv = todos.filter(i => i.estado === 'ruptura' && i.ruedas === 0);
+            if (resEl) resEl.innerHTML = rcv.length
+                ? `<div class="font-mono text-xs border border-pos rounded-sm p-2 mb-3 text-pos leading-relaxed"><span class="font-bold">▭ Rompieron el pivote en la última rueda (${rcv.length}):</span> ${rcv.map(i => `<span class="cursor-pointer underline text-white" onclick="abrirFicha('${esc(i.ticker)}')">${esc(i.ticker)}</span>`).join(', ')}. <span class="text-gray-400">Información, no una recomendación.</span></div>`
+                : `<div class="font-mono text-[11px] text-gray-500 mb-3">En la última rueda ninguna base plana rompió el pivote. Datos al cierre del ${esc(bplanaEstado.ultima_fecha)}.</div>`;
+            if (!items.length) { cont.innerHTML = '<div class="text-gray-500 font-mono text-xs p-4 border border-dashed border-surface rounded-sm">Ninguna cumple este filtro hoy.</div>'; return; }
+            const riesgoHtml = (i) => {
+                const r = i.estado === 'ruptura' ? i.riesgo_ruptura_pct : i.riesgo_pivote_pct;
+                if (r == null) return '<span class="text-gray-600">—</span>';
+                return `<span class="${r <= 8 ? 'text-pos' : r <= 10 ? 'text-accent' : 'text-neg'}" title="Distancia de ${i.estado === 'ruptura' ? 'la entrada' : 'el pivote'} al stop">${f(r, 1)}%</span>`;
+            };
+            const marcas = (i) => [i.ajustada ? 'ajustada' : null, i.seca ? 'vol. seco' : null, i.plantilla ? 'plantilla' : null].filter(Boolean).map(x => `<span class="text-gray-300">${x}</span>`).join(' · ') || '<span class="text-gray-600">—</span>';
+            const filas = items.slice().sort((a, b) => (a.estado === b.estado ? Math.abs(a.dist_pivote_pct ?? 99) - Math.abs(b.dist_pivote_pct ?? 99) : (a.estado === 'ruptura' ? -1 : 1)));
+            const th = 'class="py-1 px-1 font-normal text-right" style="position:sticky;top:0;background:#121722;z-index:4;box-shadow:0 1px 0 #374151"';
+            cont.className = 'overflow-x-auto ancho';
+            cont.style.overflowX = 'auto'; cont.style.webkitOverflowScrolling = 'touch';
+            cont.innerHTML = `<div class="font-mono text-[10px] text-gray-600 mb-1">↔ Deslizá hacia los costados para ver todas las columnas.</div><table class="w-full font-mono text-[11px] border-collapse whitespace-nowrap"><thead><tr class="text-gray-500 text-left border-b border-gray-700">
+                <th class="py-1 px-1 font-normal" style="position:sticky;left:0;top:0;background:#121722;z-index:7;box-shadow:0 1px 0 #374151">Ticker</th><th class="py-1 px-1 font-normal" style="position:sticky;top:0;background:#121722;z-index:4;box-shadow:0 1px 0 #374151">Estado</th><th ${th}>Cierre</th><th ${th}>Hoy</th><th ${th}>Rango base</th><th ${th}>Al pivote</th><th ${th}>Al stop</th><th ${th}>Riesgo</th><th class="py-1 px-1 font-normal" style="position:sticky;top:0;background:#121722;z-index:4;box-shadow:0 1px 0 #374151">Marcas</th><th ${th}>Vol último</th><th ${th}>FR</th><th ${th}>Ruedas</th><th ${th}>Desde ruptura</th><th ${th}>Gráfico</th></tr></thead><tbody>
+                ${filas.map(i => `<tr class="border-t border-gray-800 cursor-pointer hover:bg-surface" onclick="abrirFicha('${esc(i.ticker)}')">
+                    <td class="py-1 px-1 text-white font-bold" style="position:sticky;left:0;background:#121722;z-index:5">${esc(i.ticker)}${tipoActivoHtml(i.ticker)}</td>
+                    <td class="py-1 px-1">${i.estado === 'ruptura' ? `<span class="text-pos font-bold">Ruptura</span> <span class="${i.con_volumen ? 'text-pos' : 'text-gray-400'}">${i.con_volumen ? 'con volumen' : 'sin volumen fuerte'}</span>${i.bajo_pivote ? ' <span class="text-accent">· bajo el pivote</span>' : ''}` : '<span class="text-gray-300">En formación</span>'}</td>
+                    <td class="py-1 px-1 text-right text-white">${f(i.cierre)}</td>
+                    <td class="py-1 px-1 text-right">${pc(i.hoy_pct)}</td>
+                    <td class="py-1 px-1 text-right text-gray-300">${f(i.rango_pct, 1)}%</td>
+                    <td class="py-1 px-1 text-right" title="Pivote ${f(i.pivote)}">${i.estado === 'ruptura' ? (i.dist_pivote_pct <= 0 ? `<span class="text-pos">superado (${f(i.pivote)})</span>` : `<span class="text-accent">bajo el pivote ${f(i.pivote)}</span>`) : `<span class="text-gray-300">+${f(i.dist_pivote_pct, 1)}% (${f(i.pivote)})</span>`}</td>
+                    <td class="py-1 px-1 text-right text-neg" title="Stop ${f(i.stop)}">${(() => { const d = i.dist_stop_pct != null ? i.dist_stop_pct : ((i.stop != null && i.cierre) ? (i.stop / i.cierre - 1) * 100 : null); return d == null ? f(i.stop) : f(d, 1) + '% (' + f(i.stop) + ')'; })()}</td>
+                    <td class="py-1 px-1 text-right">${riesgoHtml(i)}</td>
+                    <td class="py-1 px-1">${marcas(i)}</td>
+                    <td class="py-1 px-1 text-right ${i.vol_rel != null && i.vol_rel >= 1.5 ? 'text-pos' : 'text-gray-300'}">${i.vol_rel == null ? '—' : f(i.vol_rel, 1) + 'x'}</td>
+                    <td class="py-1 px-1 text-right text-gray-300">${f(i.rs, 0)}</td>
+                    <td class="py-1 px-1 text-right text-gray-300">${i.estado === 'ruptura' ? (i.ruedas ?? 0) + ' de 20' : '—'}</td>
+                    <td class="py-1 px-1 text-right">${i.estado === 'ruptura' ? pc(i.desde_ruptura_pct) : '<span class="text-gray-600">—</span>'}</td>
+                    <td class="py-1 px-1 text-right">${verGraficoBtn(i.ticker)}</td></tr>`).join('')}
+                </tbody></table>
+                <div class="font-mono text-[10px] text-gray-600 mt-1">Rango base = (máximo − mínimo) de las últimas 20 ruedas sobre el máximo. Al pivote = cuánto falta para cerrar sobre el pivote (entre paréntesis, el nivel). Al stop = distancia desde el cierre hasta el piso de la base. Riesgo = pivote a stop (antes de romper) o entrada a stop (ya rota). Vol último = volumen de la rueda sobre el promedio de las 50 anteriores. FR = fuerza relativa del radar. Datos al cierre del ${esc(bplanaEstado.ultima_fecha)}.</div>`;
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             cargarNivelesSeg();
             cargarEntradas();
             cargarVcp();
             cargarVcp4();
+            cargarBasePlana();
             favTraer();
         });
 
@@ -4562,6 +4679,7 @@
             el.innerHTML = `<span class="font-bold uppercase tracking-widest">Feriado en Argentina</span> — ${cuando} (${prox.fecha.split('-').reverse().join('/')}, ${prox.nombre}) el mercado local y los <span class="font-bold">CEDEARs no operan</span>. Wall Street sí abre, así que los precios en dólares se mueven, pero no se puede comprar ni vender CEDEARs hasta el día hábil siguiente. Las alertas del radar siguen corriendo.`;
             el.classList.remove('hidden');
         }
+
         renderAvisoFeriado();
 
 
@@ -4584,6 +4702,7 @@
                 { id: 'entradas', t: 'Watchlist', h: ['Seguimiento de entradas'] },
                 { id: 'vcpwl', t: 'Watchlist VCP', h: ['Watchlist VCP'] },
                 { id: 'vcp4', t: 'Bases VCP reales', h: ['Bases VCP reales'] },
+                { id: 'bplana', t: 'Bases planas', h: ['Bases planas'] },
             ] },
             auditoria: { def: 'operaciones', siempre: ['Auditoría'], vistas: [
                 { id: 'operaciones', t: 'Mis operaciones', h: ['Mis operaciones'] },
