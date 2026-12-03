@@ -409,13 +409,19 @@ def armar_mensaje(snap):
         hoy = date.fromisoformat(snap["fecha_et"])
         for b in snap["balances"][:10]:
             f = datetime.fromisoformat(b["fecha_balance"])
-            dia = "hoy" if f.date() == hoy else "mañana"
             momento = "antes de la apertura" if f.hour < 12 else "después del cierre"
+            # 3/12: la etiqueta sale de la fecha real del balance, no de cuándo reacciona el mercado
+            if f.date() == hoy:
+                dia = f"presenta hoy {momento}"
+            elif f.date() < hoy:
+                dia = f"ya presentó el {f.day}/{f.month} {momento} (el mercado reacciona hoy)"
+            else:
+                dia = f"presenta {'mañana' if b.get('cuando') == 'manana' else f'el {f.day}/{f.month}'} {momento}"
             h = b.get("historial", {})
             txt = ""
             if h.get("n"):
                 txt = f" — en {h['n']} balances previos: {h['sube3']} subió ≥3%, {h['baja3']} bajó ≥3%"
-            L.append(f"• {b['ticker']}  presenta {dia} {momento}{txt}")
+            L.append(f"• {b['ticker']}  {dia}{txt}")
     return "\n".join(L) + DISCLAIMER
 
 
