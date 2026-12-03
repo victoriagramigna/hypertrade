@@ -4531,15 +4531,21 @@
             } else {
                 h += bal.map(b => {
                     const f = new Date(b.fecha_balance);
-                    const dia = (b.fecha_balance ?? '').slice(0, 10) === hoy ? 'hoy' : (b.cuando === 'manana' ? 'mañana' : 'hoy');
+                    const fb = (b.fecha_balance ?? '').slice(0, 10);
                     const antes = f.getHours() < 12;
+                    const momento = antes ? 'antes de la apertura' : 'después del cierre';
+                    // 3/12: la etiqueta sale de la fecha real del balance, no de cuándo reacciona el mercado
+                    const ddmm = fb.slice(8, 10) + '/' + fb.slice(5, 7);
+                    const textoBal = fb === hoy ? `presenta hoy ${momento}`
+                        : fb < hoy ? `ya presentó el ${ddmm} ${momento} · el mercado reacciona hoy`
+                        : `presenta ${b.cuando === 'manana' ? 'mañana' : 'el ' + ddmm} ${momento}`;
                     const hi = b.historial ?? {};
                     const histTxt = hi.n
                         ? `en sus ${hi.n} balances anteriores: <span class="text-pos">${hi.sube3} subió ≥3%</span> · <span class="text-neg">${hi.baja3} bajó ≥3%</span> · movimiento típico ${hi.mov_abs_mediano_pct}%`
                         : 'sin historial de balances disponible';
                     return `<div class="bg-surface border border-surface rounded-sm p-3 font-mono text-[11px]">
                         <span class="text-white font-bold">${b.ticker}</span>
-                        <span class="text-blueAlert">presenta ${dia} ${antes ? 'antes de la apertura' : 'después del cierre'}</span>
+                        <span class="text-blueAlert">${textoBal}</span>
                         <span class="text-gray-500">${b.sector ?? ''}</span>
                         <div class="text-gray-400 mt-1">${histTxt}</div>
                     </div>`;
