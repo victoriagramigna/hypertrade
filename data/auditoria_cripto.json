@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-04T20:14:00.079034+00:00",
+ "generado_utc": "2026-12-05T05:46:42.650415+00:00",
  "muestra_minima": 5,
  "muestra_confiable": 20,
  "horizontes": [
@@ -7,24 +7,24 @@
   7,
   14
  ],
- "casos_total": 40,
+ "casos_total": 42,
  "resumen_señales": [
   {
    "tipo": "RSI en sobreventa",
    "direccion": "alcista",
-   "casos_total": 19,
+   "casos_total": 20,
    "horizontes": {
     "3": {
      "n": 19,
-     "pendientes": 0,
+     "pendientes": 1,
      "aciertos": 4,
      "pct_aciertos": 21,
-     "ret_prom": -3.23,
+     "ret_prom": -3.57,
      "confiable": false
     },
     "7": {
      "n": 16,
-     "pendientes": 3,
+     "pendientes": 4,
      "aciertos": 1,
      "pct_aciertos": 6,
      "ret_prom": -4.68,
@@ -32,10 +32,10 @@
     },
     "14": {
      "n": 13,
-     "pendientes": 6,
+     "pendientes": 7,
      "aciertos": 0,
      "pct_aciertos": 0,
-     "ret_prom": -11.21,
+     "ret_prom": -11.8,
      "confiable": false
     }
    }
@@ -43,11 +43,11 @@
   {
    "tipo": "Movimiento fuerte a la baja",
    "direccion": "bajista",
-   "casos_total": 13,
+   "casos_total": 14,
    "horizontes": {
     "3": {
      "n": 12,
-     "pendientes": 1,
+     "pendientes": 2,
      "aciertos": 8,
      "pct_aciertos": 67,
      "ret_prom": -1.57,
@@ -55,7 +55,7 @@
     },
     "7": {
      "n": 12,
-     "pendientes": 1,
+     "pendientes": 2,
      "aciertos": 10,
      "pct_aciertos": 83,
      "ret_prom": -5.51,
@@ -63,10 +63,10 @@
     },
     "14": {
      "n": 12,
-     "pendientes": 1,
+     "pendientes": 2,
      "aciertos": 12,
      "pct_aciertos": 100,
-     "ret_prom": -10.41,
+     "ret_prom": -11.08,
      "confiable": false
     }
    }
@@ -182,12 +182,38 @@
   {
    "ticker": "BTC-USD",
    "nombre": "Bitcoin",
+   "fecha": "2026-12-05",
+   "tipo": "RSI en sobreventa",
+   "direccion": "alcista",
+   "precio_entrada": 44505.45,
+   "score": 50,
+   "dias_transcurridos": 0,
+   "r3": null,
+   "r7": null,
+   "r14": null
+  },
+  {
+   "ticker": "ETH-USD",
+   "nombre": "Ethereum",
+   "fecha": "2026-12-05",
+   "tipo": "Movimiento fuerte a la baja",
+   "direccion": "bajista",
+   "precio_entrada": 1403.93,
+   "score": 25,
+   "dias_transcurridos": 0,
+   "r3": null,
+   "r7": null,
+   "r14": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "nombre": "Bitcoin",
    "fecha": "2026-12-04",
    "tipo": "Volumen anómalo",
    "direccion": null,
    "precio_entrada": 50531.79,
    "score": 50,
-   "dias_transcurridos": 0,
+   "dias_transcurridos": 1,
    "r3": null,
    "r7": null,
    "r14": null
@@ -200,7 +226,7 @@
    "direccion": null,
    "precio_entrada": 1546.11,
    "score": 25,
-   "dias_transcurridos": 0,
+   "dias_transcurridos": 1,
    "r3": null,
    "r7": null,
    "r14": null
@@ -227,7 +253,7 @@
    "precio_entrada": 60620.59,
    "score": 27,
    "dias_transcurridos": 3,
-   "r3": -20.2,
+   "r3": -26.58,
    "acierto3": false,
    "r7": null,
    "r14": null
@@ -318,7 +344,7 @@
    "acierto3": false,
    "r7": -4.09,
    "acierto7": false,
-   "r14": -11.27,
+   "r14": -18.94,
    "acierto14": false
   },
   {
@@ -334,7 +360,7 @@
    "acierto3": false,
    "r7": 1.12,
    "acierto7": false,
-   "r14": -6.45,
+   "r14": -14.54,
    "acierto14": true
   },
   {
