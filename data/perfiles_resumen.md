@@ -1,96 +1,107 @@
-# Perfil de las alertas que rindieron (2026-11-28)
+# Perfil de las alertas que rindieron (2026-12-05)
 
-Casos con resultado a 20 ruedas: 1077. Exploratorio: genera hipotesis, no reglas. Informativo.
+Casos con resultado a 20 ruedas: 1212. Exploratorio: genera hipotesis, no reglas. Informativo.
 
 Candidato = p < 0.0038 (corregido por 13 datos), |AUC-0.5| >= 0.15, misma direccion en las dos mitades por fecha.
 AUC 0.5 = no distingue; mayor a 0.5 = los que ganaron tenian MAS de ese dato.
 
-## TODAS: 1077 casos (516 ganan vs SPY, 561 pierden), 32 dias distintos, mediana vs SPY -0.43
+## TODAS: 1212 casos (574 ganan vs SPY, 638 pierden), 37 dias distintos, mediana vs SPY -0.52
 
 | Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
 |---|---|---|---|---|---|---|---|
-| rs_score | 0.386 | 0.0003 | 64.6 | 74.9 | 0.398 | 0.376 | no |
-| dist_max52w_pct | 0.598 | 0.0003 | -9.8 | -14.15 | 0.632 | 0.575 | no |
-| pendiente_ok | 0.421 | 0.0003 | 0.0 | 1.0 | 0.49 | 0.378 | no |
-| var_spy_dia_pct | 0.423 | 0.0003 | -0.03 | 0.15 | 0.427 | 0.422 | no |
-| vol_rel | 0.432 | 0.0003 | 0.21 | 0.28 | 0.419 | 0.443 | no |
-| apoyo_avwap | 0.552 | 0.0007 | 1.0 | 1.0 | 0.599 | 0.52 | no |
+| rs_score | 0.401 | 0.0003 | 64.7 | 73.85 | 0.412 | 0.388 | no |
+| dist_max52w_pct | 0.593 | 0.0003 | -9.8 | -14.15 | 0.632 | 0.56 | no |
+| vol_rel | 0.43 | 0.0003 | 0.21 | 0.28 | 0.435 | 0.422 | no |
+| var_spy_dia_pct | 0.436 | 0.0003 | -0.01 | 0.15 | 0.447 | 0.43 | no |
+| pendiente_ok | 0.438 | 0.0003 | 0.0 | 1.0 | 0.471 | 0.416 | no |
+| apoyo_avwap | 0.545 | 0.001 | 1.0 | 1.0 | 0.587 | 0.511 | no |
 
-## Confluencia Alcista: 290 casos (125 ganan vs SPY, 165 pierden), 26 dias distintos, mediana vs SPY -2.37
-
-| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
-|---|---|---|---|---|---|---|---|
-| regimen_score | 0.365 | 0.0007 | 63.0 | 65.0 | 0.45 | 0.32 | no |
-| rs_score | 0.404 | 0.004 | 70.0 | 77.0 | 0.387 | 0.416 | no |
-| radar_score | 0.411 | 0.009 | 53.1 | 57.6 | 0.495 | 0.33 | no |
-| var_spy_dia_pct | 0.418 | 0.0147 | -0.03 | 0.15 | 0.474 | 0.34 | no |
-| dist_max52w_pct | 0.566 | 0.056 | -7.8 | -8.8 | 0.621 | 0.518 | no |
-| vol_rel | 0.44 | 0.0743 | 0.1 | 0.13 | 0.431 | 0.45 | no |
-
-## Recién cruzó, sin confirmar: 259 casos (144 ganan vs SPY, 115 pierden), 31 dias distintos, mediana vs SPY 2.37
+## Confluencia Alcista: 319 casos (138 ganan vs SPY, 181 pierden), 31 dias distintos, mediana vs SPY -1.8
 
 | Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
 |---|---|---|---|---|---|---|---|
-| var_spy_dia_pct | 0.295 | 0.0003 | -0.04 | 0.32 | 0.313 | 0.281 | SI |
-| dist_max52w_pct | 0.628 | 0.0013 | -11.35 | -17.5 | 0.733 | 0.569 | no |
-| rsi | 0.583 | 0.018 | 54.7 | 51.1 | 0.342 | 0.747 | no |
-| vol_rel | 0.425 | 0.0363 | 0.18 | 0.29 | 0.468 | 0.39 | no |
-| regimen_score | 0.563 | 0.1013 | 65.0 | 63.0 | 0.605 | 0.555 | no |
-| apoyo_avwap | 0.561 | 0.0003 | 1.0 | 1.0 | 0.622 | 0.525 | no |
+| regimen_score | 0.38 | 0.0003 | 62.0 | 63.0 | 0.473 | 0.336 | no |
+| radar_score | 0.404 | 0.0037 | 52.8 | 57.7 | 0.463 | 0.346 | no |
+| rs_score | 0.411 | 0.0073 | 69.95 | 76.1 | 0.382 | 0.434 | no |
+| dist_max52w_pct | 0.559 | 0.0723 | -7.8 | -8.8 | 0.609 | 0.522 | no |
+| var_spy_dia_pct | 0.441 | 0.0596 | 0.01 | 0.15 | 0.457 | 0.4 | no |
+| pendiente_ok | 0.445 | 0.0113 | 1.0 | 1.0 | 0.444 | 0.446 | no |
 
-## Confirmado: 168 casos (93 ganan vs SPY, 75 pierden), 28 dias distintos, mediana vs SPY 0.9
-
-| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
-|---|---|---|---|---|---|---|---|
-| dist_max52w_pct | 0.707 | 0.0003 | -9.8 | -17.0 | 0.84 | 0.6 | SI |
-| rsi | 0.628 | 0.0053 | 53.3 | 50.1 | 0.419 | 0.804 | no |
-| var_spy_dia_pct | 0.385 | 0.0157 | 0.02 | 0.24 | 0.415 | 0.328 | no |
-| apoyo_avwap | 0.609 | 0.0023 | 1.0 | 1.0 | 0.647 | 0.578 | no |
-| vol_rel | 0.393 | 0.021 | 0.26 | 0.38 | 0.403 | 0.367 | no |
-| regimen_score | 0.599 | 0.033 | 67.0 | 62.0 | 0.634 | 0.574 | no |
-
-## Gap alcista con macrotendencia: 128 casos (43 ganan vs SPY, 85 pierden), 28 dias distintos, mediana vs SPY -7.72
+## Recién cruzó, sin confirmar: 294 casos (161 ganan vs SPY, 133 pierden), 36 dias distintos, mediana vs SPY 1.54
 
 | Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
 |---|---|---|---|---|---|---|---|
-| rs_score | 0.321 | 0.002 | 83.6 | 93.1 | 0.296 | 0.354 | SI |
-| var_spy_dia_pct | 0.366 | 0.0253 | -0.06 | 0.18 | 0.327 | 0.419 | no |
-| radar_score | 0.373 | 0.022 | 47.7 | 53.8 | 0.339 | 0.415 | no |
-| rsi | 0.392 | 0.0423 | 60.4 | 67.1 | 0.241 | 0.496 | no |
-| regimen_score | 0.405 | 0.1126 | 65.0 | 68.0 | 0.367 | 0.409 | no |
-| var_dia_pct | 0.413 | 0.1383 | 3.2 | 3.4 | 0.402 | 0.436 | no |
+| var_spy_dia_pct | 0.34 | 0.0003 | 0.03 | 0.35 | 0.331 | 0.351 | SI |
+| dist_max52w_pct | 0.608 | 0.0027 | -11.5 | -17.5 | 0.728 | 0.529 | no |
+| vol_rel | 0.416 | 0.0123 | 0.18 | 0.29 | 0.455 | 0.378 | no |
+| rsi | 0.578 | 0.025 | 55.1 | 53.4 | 0.391 | 0.726 | no |
+| regimen_score | 0.569 | 0.06 | 63.5 | 61.0 | 0.57 | 0.574 | no |
+| apoyo_avwap | 0.555 | 0.003 | 1.0 | 1.0 | 0.62 | 0.514 | no |
 
-## Sacudón, sin definición clara: 70 casos (37 ganan vs SPY, 33 pierden), 22 dias distintos, mediana vs SPY 0.91
-
-| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
-|---|---|---|---|---|---|---|---|
-| dist_max52w_pct | 0.72 | 0.004 | -10.0 | -26.5 | 0.83 | 0.672 | no |
-| var_spy_dia_pct | 0.586 | 0.2652 | -0.06 | -0.23 | 0.534 | 0.588 | no |
-| radar_score | 0.556 | 0.4142 | 47.0 | 44.3 | 0.567 | 0.525 | no |
-| rsi | 0.551 | 0.4708 | 48.9 | 46.4 | 0.338 | 0.713 | no |
-| pendiente_ok | 0.548 | 0.5235 | 0.0 | 0.0 | 0.727 | 0.461 | no |
-| rs_score | 0.47 | 0.6801 | 59.2 | 58.7 | 0.498 | 0.45 | no |
-
-## Rompió piso (SMA200): 64 casos (34 ganan vs SPY, 30 pierden), 22 dias distintos, mediana vs SPY 2.08
+## Confirmado: 181 casos (97 ganan vs SPY, 84 pierden), 32 dias distintos, mediana vs SPY 0.75
 
 | Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
 |---|---|---|---|---|---|---|---|
-| dist_max52w_pct | 0.744 | 0.0017 | -18.25 | -29.3 | 0.83 | 0.635 | SI |
-| radar_score | 0.665 | 0.0243 | 44.95 | 41.9 | 0.764 | 0.529 | no |
-| rs_score | 0.652 | 0.0387 | 53.15 | 40.75 | 0.492 | 0.789 | no |
-| pendiente_ok | 0.351 | 0.004 | 0.0 | 0.0 | 0.357 | 0.344 | no |
-| rsi | 0.622 | 0.095 | 49.4 | 45.8 | 0.429 | 0.795 | no |
-| apoyo_avwap | 0.589 | 0.1846 | 1.0 | 0.5 | 0.577 | 0.594 | no |
+| dist_max52w_pct | 0.695 | 0.0003 | -9.85 | -18.0 | 0.812 | 0.601 | SI |
+| var_spy_dia_pct | 0.363 | 0.0037 | 0.04 | 0.32 | 0.419 | 0.293 | no |
+| vol_rel | 0.386 | 0.006 | 0.28 | 0.42 | 0.378 | 0.383 | no |
+| regimen_score | 0.609 | 0.0147 | 66.0 | 62.0 | 0.579 | 0.611 | no |
+| apoyo_avwap | 0.609 | 0.0027 | 1.0 | 1.0 | 0.627 | 0.595 | no |
+| rsi | 0.608 | 0.0103 | 53.3 | 50.95 | 0.455 | 0.744 | no |
 
-## Líder apoyando en soporte: 47 casos (14 ganan vs SPY, 33 pierden), 20 dias distintos, mediana vs SPY -8.54
+## Gap alcista con macrotendencia: 149 casos (54 ganan vs SPY, 95 pierden), 34 dias distintos, mediana vs SPY -5.65
 
 | Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
 |---|---|---|---|---|---|---|---|
-| rs_score | 0.29 | 0.0257 | 84.15 | 90.1 | 0.545 | 0.182 | no |
-| rsi | 0.294 | 0.0267 | 38.9 | 45.6 | 0.141 | 0.441 | no |
-| var_spy_dia_pct | 0.682 | 0.0713 | 0.03 | -0.3 | 0.732 | 0.664 | no |
-| vol_rel | 0.325 | 0.0653 | 0.1 | 0.35 | 0.399 | 0.273 | no |
-| dist_max52w_pct | 0.586 | 0.3879 | -16.55 | -14.3 | 0.714 | 0.436 | no |
-| radar_score | 0.534 | 0.7118 | 57.8 | 57.2 | 0.859 | 0.073 | no |
+| rs_score | 0.362 | 0.005 | 82.6 | 92.5 | 0.296 | 0.414 | no |
+| radar_score | 0.384 | 0.015 | 47.25 | 52.9 | 0.339 | 0.433 | no |
+| regimen_score | 0.386 | 0.0267 | 62.0 | 66.0 | 0.367 | 0.405 | no |
+| var_spy_dia_pct | 0.418 | 0.1253 | 0.09 | 0.26 | 0.327 | 0.452 | no |
+| dist_max52w_pct | 0.58 | 0.13 | -4.0 | -9.4 | 0.403 | 0.646 | no |
+| var_dia_pct | 0.43 | 0.1979 | 3.3 | 3.5 | 0.402 | 0.45 | no |
 
-Sin analizar por muestra chica: Perdió EMA200 tras rebote - stop sugerido (15), Gap alcista, ahora con volumen (18), Rebote en EMA200 (experimental, solo en medición) (18)
+## Sacudón, sin definición clara: 75 casos (39 ganan vs SPY, 36 pierden), 24 dias distintos, mediana vs SPY 0.43
+
+| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
+|---|---|---|---|---|---|---|---|
+| dist_max52w_pct | 0.706 | 0.0047 | -10.1 | -28.2 | 0.83 | 0.652 | no |
+| var_spy_dia_pct | 0.568 | 0.3522 | -0.11 | -0.26 | 0.534 | 0.56 | no |
+| rsi | 0.548 | 0.4868 | 48.9 | 46.65 | 0.338 | 0.689 | no |
+| pendiente_ok | 0.548 | 0.5472 | 0.0 | 0.0 | 0.727 | 0.47 | no |
+| vol_rel | 0.468 | 0.6341 | 0.12 | 0.12 | 0.358 | 0.561 | no |
+| rs_score | 0.47 | 0.6611 | 55.5 | 57.55 | 0.498 | 0.448 | no |
+
+## Rompió piso (SMA200): 73 casos (38 ganan vs SPY, 35 pierden), 26 dias distintos, mediana vs SPY 2.02
+
+| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
+|---|---|---|---|---|---|---|---|
+| dist_max52w_pct | 0.727 | 0.0007 | -19.65 | -29.5 | 0.807 | 0.639 | SI |
+| radar_score | 0.649 | 0.029 | 49.8 | 44.8 | 0.73 | 0.528 | no |
+| rsi | 0.642 | 0.041 | 49.4 | 44.8 | 0.456 | 0.814 | no |
+| rs_score | 0.624 | 0.0716 | 53.15 | 41.3 | 0.49 | 0.709 | no |
+| pendiente_ok | 0.388 | 0.0323 | 0.0 | 0.0 | 0.357 | 0.416 | no |
+| apoyo_avwap | 0.572 | 0.3276 | 1.0 | 1.0 | 0.586 | 0.573 | no |
+
+## Líder apoyando en soporte: 55 casos (15 ganan vs SPY, 40 pierden), 25 dias distintos, mediana vs SPY -7.18
+
+| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
+|---|---|---|---|---|---|---|---|
+| var_spy_dia_pct | 0.691 | 0.0453 | 0.08 | -0.25 | 0.744 | 0.667 | no |
+| rs_score | 0.322 | 0.0407 | 84.4 | 89.85 | 0.43 | 0.26 | no |
+| vol_rel | 0.345 | 0.081 | 0.1 | 0.33 | 0.352 | 0.353 | no |
+| rsi | 0.348 | 0.0813 | 39.2 | 45.25 | 0.185 | 0.51 | no |
+| dist_max52w_pct | 0.589 | 0.3412 | -15.5 | -13.2 | 0.774 | 0.423 | no |
+| regimen_score | 0.574 | 0.4412 | 63.0 | 63.0 | 0.482 | 0.65 | no |
+
+## Gap alcista, ahora con volumen: 28 casos (13 ganan vs SPY, 15 pierden), 13 dias distintos, mediana vs SPY -1.25
+
+| Dato | AUC | p | mediana ganan | mediana pierden | mitad 1 | mitad 2 | candidato |
+|---|---|---|---|---|---|---|---|
+| dist_max52w_pct | 0.723 | 0.0437 | -2.1 | -12.5 | 0.74 | 0.724 | no |
+| var_spy_dia_pct | 0.318 | 0.1106 | 0.09 | 0.52 | 0.479 | 0.265 | no |
+| vol_rel | 0.346 | 0.1813 | 0.38 | 1.0 | 0.417 | 0.296 | no |
+| apoyo_avwap | 0.654 | 0.0377 | 0.0 | 0.0 | 0.667 | 0.643 | no |
+| rs_score | 0.374 | 0.2599 | 87.5 | 89.0 | 0.396 | 0.378 | no |
+| var_dia_pct | 0.621 | 0.3049 | 4.1 | 3.4 | 0.734 | 0.5 | no |
+
+Sin analizar por muestra chica: Perdió EMA200 tras rebote - stop sugerido (16), Rebote en EMA200 (experimental, solo en medición) (22)
