@@ -7860,7 +7860,8 @@
                     return;
                 }
                 const porId = {};
-                [...remotas, ...cargarOperacionesCerradas()].forEach(o => { if (o?.id) porId[o.id] = o; });
+                // 7/12: ante el mismo id gana lo que está en el repo (así una corrección hecha ahí no se revierte con la copia vieja del navegador)
+                [...cargarOperacionesCerradas(), ...remotas].forEach(o => { if (o?.id) porId[o.id] = o; });
                 const todas = Object.values(porId).sort((a, b) => (a.fechaVenta ?? '').localeCompare(b.fechaVenta ?? ''));
                 localStorage.setItem('mis_operaciones_cerradas', JSON.stringify(todas));
                 const body = {
