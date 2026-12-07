@@ -90,8 +90,32 @@ def traer_ccl():
         return None
 
 
+def _precios_de_panel(url: str, tickers_set: set, alias_inversa: dict):
+    """{ticker_interno: precio} de un panel de data912 (misma estructura en CEDEARs y acciones)."""
+    data = _get_con_reintento(url).json()
+    precios = {}
+    for item in data:
+        symbol = _extraer_campo(item, CAMPOS_SYMBOL_CANDIDATOS)
+        if symbol is None:
+            continue
+        symbol = str(symbol).upper().replace(".BA", "").strip()
+        symbol_interno = alias_inversa.get(symbol, symbol)
+        if symbol_interno not in tickers_set:
+            continue
+        precio = _extraer_campo(item, CAMPOS_PRECIO_CANDIDATOS)
+        if precio is not None:
+            precios[symbol_interno] = float(precio)
+    return precios
+
+
 def traer_precios_cedears(tickers: list):
-    """Devuelve {ticker: precio_ars} para los tickers pedidos, o {} si falla todo."""
+    """Devuelve {ticker: precio_ars} para los tickers pedidos, o {} si falla todo.
+
+    7/12: GGAL, YPF, BMA, BBAR, PAM, TGS, SUPV y EDN no son CEDEARs: son acciones argentinas que
+    cotizan en el panel de ACCIONES de BYMA (/live/arg_stocks). Antes solo se miraba el panel de
+    CEDEARs, así que quedaban "sin datos" y Mi Cartera no podía calcular el PNL en pesos. Ahora, lo
+    que no aparece en el panel de CEDEARs se busca en el de acciones (solo los que faltan; si ese
+    segundo panel falla, no cambia nada)."""
     try:
         resp = _get_con_reintento(f"{BASE}/live/arg_cedears")
         data = resp.json()
@@ -117,6 +141,15 @@ def traer_precios_cedears(tickers: list):
             precios[symbol_interno] = float(precio)
 
     faltantes = tickers_set - set(precios.keys())
+    if faltantes:
+        try:
+            extra = _precios_de_panel(f"{BASE}/live/arg_stocks", faltantes, alias_inversa)
+            if extra:
+                log.info(f"Precios en pesos tomados del panel de acciones argentinas: {sorted(extra)}")
+            precios.update(extra)
+        except Exception as e:
+            log.warning(f"No se pudo traer el panel de acciones argentinas: {e}")
+        faltantes = tickers_set - set(precios.keys())
     if faltantes:
         log.warning(f"No se encontró precio de CEDEAR para: {sorted(faltantes)} "
                      f"(puede ser un problema de nombre de campo -- revisar schema real)")
