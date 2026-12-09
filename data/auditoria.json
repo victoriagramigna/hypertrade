@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-08T21:16:06.404228+00:00",
+ "generado_utc": "2026-12-09T00:00:19.218333+00:00",
  "mis_operaciones": {
   "total": {
    "n": 50,
@@ -880,17 +880,17 @@
   10,
   20
  ],
- "casos_total": 1609,
+ "casos_total": 1612,
  "casos_excluidos_sospechosos": 39,
  "resumen_señales": [
   {
    "señal": "Confluencia Alcista",
    "direccion": "alcista",
-   "casos_total": 493,
+   "casos_total": 496,
    "horizontes": {
     "5": {
      "n": 449,
-     "pendientes": 44,
+     "pendientes": 47,
      "aciertos": 214,
      "pct_aciertos": 48,
      "tocaron_stop": 77,
@@ -900,7 +900,7 @@
     },
     "10": {
      "n": 406,
-     "pendientes": 87,
+     "pendientes": 90,
      "aciertos": 159,
      "pct_aciertos": 39,
      "tocaron_stop": 133,
@@ -910,7 +910,7 @@
     },
     "20": {
      "n": 342,
-     "pendientes": 151,
+     "pendientes": 154,
      "aciertos": 124,
      "pct_aciertos": 36,
      "tocaron_stop": 181,
@@ -1116,7 +1116,7 @@
      "aciertos": 27,
      "pct_aciertos": 38,
      "tocaron_stop": 20,
-     "ret_prom": -2.28,
+     "ret_prom": -2.27,
      "vs_spy_prom": -2.02,
      "confiable": true
     },
@@ -1282,7 +1282,7 @@
  "por_mes": [
   {
    "mes": "2026-12",
-   "casos": 124,
+   "casos": 127,
    "5": {
     "n": 30,
     "pct_aciertos": 43,
@@ -1423,7 +1423,7 @@
   },
   {
    "franja": "0-39 Desfavorable",
-   "casos": 284,
+   "casos": 287,
    "5": {
     "n": 204,
     "pct_aciertos": 61,
@@ -1433,7 +1433,7 @@
    "10": {
     "n": 110,
     "pct_aciertos": 48,
-    "ret_prom": -0.15,
+    "ret_prom": -0.14,
     "vs_spy_prom": 0.12
    },
    "20": {
@@ -1469,7 +1469,7 @@
   },
   {
    "grupo": "Con 1 o más",
-   "casos": 945,
+   "casos": 948,
    "5": {
     "n": 884,
     "pct_aciertos": 49,
@@ -1496,7 +1496,7 @@
     "n": 476,
     "pct_aciertos": 53,
     "ret_prom": -1.01,
-    "vs_spy_prom": -0.42
+    "vs_spy_prom": -0.43
    },
    "10": {
     "n": 434,
@@ -1513,7 +1513,7 @@
   },
   {
    "grupo": "· Debajo de SMA200",
-   "casos": 254,
+   "casos": 255,
    "5": {
     "n": 237,
     "pct_aciertos": 49,
@@ -1557,7 +1557,7 @@
   },
   {
    "grupo": "· Techo AVWAP",
-   "casos": 442,
+   "casos": 445,
    "5": {
     "n": 407,
     "pct_aciertos": 50,
@@ -1647,7 +1647,7 @@
   },
   {
    "grupo": "🟡 Mixta (RSI y MACD semanal en desacuerdo)",
-   "casos": 413,
+   "casos": 414,
    "5": {
     "n": 382,
     "pct_aciertos": 46,
@@ -1669,7 +1669,7 @@
   },
   {
    "grupo": "🔴 En contra (RSI y MACD semanal bajistas)",
-   "casos": 333,
+   "casos": 335,
    "5": {
     "n": 304,
     "pct_aciertos": 53,
@@ -1691,6 +1691,61 @@
   }
  ],
  "detalle": [
+  {
+   "ticker": "CVX",
+   "fecha": "2026-12-09",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 212.45,
+   "radar_score": 53.4,
+   "regimen_score": 33,
+   "cuidados": [
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "mixta",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "PINS",
+   "fecha": "2026-12-09",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 20.19,
+   "radar_score": 41.0,
+   "regimen_score": 33,
+   "cuidados": [
+    "bajo_sma200",
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "XYZ",
+   "fecha": "2026-12-09",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 77.84,
+   "radar_score": 47.3,
+   "regimen_score": 33,
+   "cuidados": [
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
   {
    "ticker": "COP",
    "fecha": "2026-12-08",
@@ -3383,9 +3438,9 @@
    ],
    "tendencia_semanal": "contra",
    "ruedas_transcurridas": 5,
-   "r5": 0.65,
+   "r5": 0.6,
    "spy5": -1.99,
-   "vs_spy5": 2.64,
+   "vs_spy5": 2.59,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -3531,9 +3586,9 @@
    "cuidados": [],
    "tendencia_semanal": "mixta",
    "ruedas_transcurridas": 5,
-   "r5": -1.35,
+   "r5": -1.34,
    "spy5": -1.99,
-   "vs_spy5": 0.64,
+   "vs_spy5": 0.65,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -3810,9 +3865,9 @@
    ],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": 1.44,
+   "r5": 1.51,
    "spy5": -1.99,
-   "vs_spy5": 3.43,
+   "vs_spy5": 3.5,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -3832,9 +3887,9 @@
    ],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": 1.44,
+   "r5": 1.51,
    "spy5": -1.99,
-   "vs_spy5": 3.43,
+   "vs_spy5": 3.5,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -3898,9 +3953,9 @@
    ],
    "tendencia_semanal": "contra",
    "ruedas_transcurridas": 5,
-   "r5": -2.23,
+   "r5": -2.27,
    "spy5": -1.99,
-   "vs_spy5": -0.24,
+   "vs_spy5": -0.28,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -3984,9 +4039,9 @@
    ],
    "tendencia_semanal": "contra",
    "ruedas_transcurridas": 5,
-   "r5": -5.16,
+   "r5": -5.21,
    "spy5": -1.99,
-   "vs_spy5": -3.17,
+   "vs_spy5": -3.22,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -5713,9 +5768,9 @@
    "vs_spy5": 7.59,
    "acierto5": true,
    "stop5": false,
-   "r10": 29.62,
+   "r10": 29.6,
    "spy10": 0.29,
-   "vs_spy10": 29.33,
+   "vs_spy10": 29.31,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -5766,9 +5821,9 @@
    "vs_spy5": 0.21,
    "acierto5": true,
    "stop5": false,
-   "r10": 4.17,
+   "r10": 4.28,
    "spy10": 0.29,
-   "vs_spy10": 3.88,
+   "vs_spy10": 3.99,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6137,9 +6192,9 @@
    "vs_spy5": 2.03,
    "acierto5": true,
    "stop5": false,
-   "r10": 4.7,
+   "r10": 4.72,
    "spy10": 0.29,
-   "vs_spy10": 4.41,
+   "vs_spy10": 4.43,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6264,9 +6319,9 @@
    "vs_spy5": -0.56,
    "acierto5": true,
    "stop5": false,
-   "r10": 2.34,
+   "r10": 2.37,
    "spy10": 0.29,
-   "vs_spy10": 2.05,
+   "vs_spy10": 2.08,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -8069,83 +8124,6 @@
    "acierto10": true,
    "stop10": false,
    "r20": null
-  },
-  {
-   "ticker": "AI",
-   "fecha": "2026-11-16",
-   "señal": "Líder apoyando en soporte",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 11.49,
-   "radar_score": 37.7,
-   "regimen_score": 40,
-   "cuidados": [],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 15,
-   "r5": -13.32,
-   "spy5": -2.39,
-   "vs_spy5": -10.93,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -6.09,
-   "spy10": -0.12,
-   "vs_spy10": -5.97,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "IP",
-   "fecha": "2026-11-16",
-   "señal": "Sacudón, sin definición clara",
-   "direccion": "alcista",
-   "recomendacion": "MANTENER",
-   "precio_entrada": 34.14,
-   "radar_score": 47.3,
-   "regimen_score": 40,
-   "cuidados": [
-    "sma50_bajando",
-    "bajo_sma200"
-   ],
-   "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 15,
-   "r5": -15.11,
-   "spy5": -2.39,
-   "vs_spy5": -12.72,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -5.57,
-   "spy10": -0.12,
-   "vs_spy10": -5.45,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "PFE",
-   "fecha": "2026-11-16",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 29.14,
-   "radar_score": 43.0,
-   "regimen_score": 40,
-   "cuidados": [
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 15,
-   "r5": -5.97,
-   "spy5": -2.39,
-   "vs_spy5": -3.58,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -2.99,
-   "spy10": -0.12,
-   "vs_spy10": -2.87,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
   }
  ],
  "top30_semanal": [
@@ -8178,7 +8156,7 @@
    "medidos5": 30,
    "spy5": 2.32,
    "univ5": 4.16,
-   "top10": 5.29,
+   "top10": 5.3,
    "verdes10": 22,
    "medidos10": 30,
    "spy10": 0.29,
