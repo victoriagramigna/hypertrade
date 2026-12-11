@@ -1,33 +1,33 @@
 {
-  "actualizado_utc": "2026-12-10T19:10:23.566226+00:00",
+  "actualizado_utc": "2026-12-11T09:57:41.385834+00:00",
   "criptomonedas": [
     {
       "ticker": "BTC-USD",
       "nombre": "Bitcoin",
-      "precio": 47444.27,
-      "sma50": 67093.93,
-      "sma200": 70279.32,
-      "rsi": 31.3,
-      "vol_rel": 0.85,
+      "precio": 46809.56,
+      "sma50": 66351.22,
+      "sma200": 70128.79,
+      "rsi": 27.4,
+      "vol_rel": 0.7,
       "max_52w": 96929.33,
-      "dist_max52w_pct": -47.98,
+      "dist_max52w_pct": -51.64,
       "tendencia_alcista": false,
       "precio_sobre_sma50": false,
       "sma50_subiendo": false,
       "dias_rsi_alto": 0,
       "cruce": null,
       "ruptura_20d": false,
-      "max_20d_previo": 61901.82,
+      "max_20d_previo": 61210.98,
       "cruce_sma50": null,
-      "mov_normal_pct": 3.21,
-      "precio_cierre": 50420.13,
-      "vela_cerrada": "2026-12-09",
-      "mov_hoy_pct": -5.9,
-      "score": 2,
+      "mov_normal_pct": 3.31,
+      "precio_cierre": 46876.63,
+      "vela_cerrada": "2026-12-10",
+      "mov_hoy_pct": -0.14,
+      "score": 0,
       "score_version": "v2",
       "score_detalle": {
         "tendencia": 0,
-        "volumen": 2,
+        "volumen": 0,
         "distancia_max52w": 0
       },
       "score_maximos": {
@@ -36,38 +36,43 @@
         "distancia_max52w": 30
       },
       "cuidados": [
-        "Precio debajo de su SMA50 ($67,094): la tendencia de corto plazo no acompaña.",
+        "Precio debajo de su SMA50 ($66,351): la tendencia de corto plazo no acompaña.",
         "SMA50 con pendiente negativa: el mediano plazo todavía no gira."
       ],
-      "alertas": []
+      "alertas": [
+        {
+          "tipo": "RSI en sobreventa",
+          "narrativa": "Bitcoin tiene RSI de 27.4, zona de sobreventa. No es señal de compra por sí sola: puede rebotar, pero la tendencia manda."
+        }
+      ]
     },
     {
       "ticker": "ETH-USD",
       "nombre": "Ethereum",
-      "precio": 1466.33,
-      "sma50": 1931.55,
-      "sma200": 2068.3,
-      "rsi": 35.0,
-      "vol_rel": 0.88,
+      "precio": 1452.39,
+      "sma50": 1911.1,
+      "sma200": 2065.05,
+      "rsi": 31.9,
+      "vol_rel": 0.65,
       "max_52w": 3354.72,
-      "dist_max52w_pct": -55.0,
+      "dist_max52w_pct": -56.84,
       "tendencia_alcista": false,
       "precio_sobre_sma50": false,
       "sma50_subiendo": false,
       "dias_rsi_alto": 0,
       "cruce": null,
       "ruptura_20d": false,
-      "max_20d_previo": 1755.19,
+      "max_20d_previo": 1721.08,
       "cruce_sma50": null,
-      "mov_normal_pct": 2.88,
-      "precio_cierre": 1509.61,
-      "vela_cerrada": "2026-12-09",
-      "mov_hoy_pct": -2.87,
-      "score": 3,
+      "mov_normal_pct": 2.69,
+      "precio_cierre": 1448.06,
+      "vela_cerrada": "2026-12-10",
+      "mov_hoy_pct": 0.3,
+      "score": 0,
       "score_version": "v2",
       "score_detalle": {
         "tendencia": 0,
-        "volumen": 3,
+        "volumen": 0,
         "distancia_max52w": 0
       },
       "score_maximos": {
@@ -76,7 +81,7 @@
         "distancia_max52w": 30
       },
       "cuidados": [
-        "Precio debajo de su SMA50 ($1,932): la tendencia de corto plazo no acompaña.",
+        "Precio debajo de su SMA50 ($1,911): la tendencia de corto plazo no acompaña.",
         "SMA50 con pendiente negativa: el mediano plazo todavía no gira."
       ],
       "alertas": []
