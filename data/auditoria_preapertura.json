@@ -19271,6 +19271,126 @@
    "gap_apertura_pct": 0.37,
    "gap_real": false,
    "fuera_ventana": false
+  },
+  {
+   "id": "PRE-ANET-2026-12-17-gap_candidato",
+   "fecha": "2026-12-17",
+   "ticker": "ANET",
+   "tipo": "gap_candidato",
+   "pm_pct": 3.38,
+   "balance": null,
+   "ret_cierre_pct": 7.62,
+   "gap_apertura_pct": 3.38,
+   "gap_real": true,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-MU-2026-12-17-gap_candidato",
+   "fecha": "2026-12-17",
+   "ticker": "MU",
+   "tipo": "gap_candidato",
+   "pm_pct": 3.01,
+   "balance": null,
+   "ret_cierre_pct": 7.24,
+   "gap_apertura_pct": 1.85,
+   "gap_real": true,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-BB-2026-12-17-gap_candidato",
+   "fecha": "2026-12-17",
+   "ticker": "BB",
+   "tipo": "gap_candidato",
+   "pm_pct": 2.71,
+   "balance": null,
+   "ret_cierre_pct": 2.36,
+   "gap_apertura_pct": 0.96,
+   "gap_real": false,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-VXX-2026-12-17-caida_premarket",
+   "fecha": "2026-12-17",
+   "ticker": "VXX",
+   "tipo": "caida_premarket",
+   "pm_pct": -3.16,
+   "balance": null,
+   "ret_cierre_pct": -9.35,
+   "gap_apertura_pct": -3.16,
+   "gap_real": false,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-ACN-2026-12-17-balance",
+   "fecha": "2026-12-17",
+   "ticker": "ACN",
+   "tipo": "balance",
+   "pm_pct": null,
+   "balance": "hoy",
+   "ret_cierre_pct": -3.13,
+   "gap_apertura_pct": 2.81,
+   "gap_real": false,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-BB-2026-12-17-balance",
+   "fecha": "2026-12-17",
+   "ticker": "BB",
+   "tipo": "balance",
+   "pm_pct": null,
+   "balance": "manana",
+   "ret_cierre_pct": 2.36,
+   "gap_apertura_pct": 0.96,
+   "gap_real": false,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-CCL-2026-12-17-balance",
+   "fecha": "2026-12-17",
+   "ticker": "CCL",
+   "tipo": "balance",
+   "pm_pct": null,
+   "balance": "manana",
+   "ret_cierre_pct": 2.3,
+   "gap_apertura_pct": 0.17,
+   "gap_real": false,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-MU-2026-12-17-balance",
+   "fecha": "2026-12-17",
+   "ticker": "MU",
+   "tipo": "balance",
+   "pm_pct": null,
+   "balance": "manana",
+   "ret_cierre_pct": 7.24,
+   "gap_apertura_pct": 1.85,
+   "gap_real": true,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-NKE-2026-12-17-balance",
+   "fecha": "2026-12-17",
+   "ticker": "NKE",
+   "tipo": "balance",
+   "pm_pct": null,
+   "balance": "manana",
+   "ret_cierre_pct": 1.25,
+   "gap_apertura_pct": 0.45,
+   "gap_real": false,
+   "fuera_ventana": false
+  },
+  {
+   "id": "PRE-MRNA-2026-12-17-gap_candidato",
+   "fecha": "2026-12-17",
+   "ticker": "MRNA",
+   "tipo": "gap_candidato",
+   "pm_pct": 26.34,
+   "balance": null,
+   "ret_cierre_pct": 9.61,
+   "gap_apertura_pct": 18.73,
+   "gap_real": true,
+   "fuera_ventana": false
   }
  ],
  "base_por_fecha": {
@@ -19465,40 +19585,44 @@
   "2026-12-16": {
    "n": 97,
    "pct_gap": 9.28
+  },
+  "2026-12-17": {
+   "n": 96,
+   "pct_gap": 13.54
   }
  },
  "resumen": {
   "gap_candidato": {
-   "n": 207,
-   "gap_real": 99,
-   "pct_gap_real": 47.8,
+   "n": 211,
+   "gap_real": 102,
+   "pct_gap_real": 48.3,
    "mediana_ret_cierre_pct": 2.9,
-   "mov_abs_mediano_pct": 2.95,
-   "pct_gap_normal": 17.4
+   "mov_abs_mediano_pct": 3.01,
+   "pct_gap_normal": 17.3
   },
   "balance": {
-   "n": 557,
-   "gap_real": 107,
+   "n": 562,
+   "gap_real": 108,
    "pct_gap_real": 19.2,
-   "mediana_ret_cierre_pct": -0.42,
-   "mov_abs_mediano_pct": 2.47,
+   "mediana_ret_cierre_pct": -0.39,
+   "mov_abs_mediano_pct": 2.46,
    "pct_gap_normal": 9.6
   }
  },
- "actualizado_utc": "2026-12-17T18:20:05.622392+00:00",
+ "actualizado_utc": "2026-12-18T11:11:13.948145+00:00",
  "nota": "Se mide el cierre del dia del aviso contra el cierre anterior. 'pct_gap_normal' es la frecuencia habitual de gaps de +3% entre los papeles con macrotendencia ese mismo dia (con muestras chicas no concluye nada).",
  "resumen_en_ventana": {
   "gap_candidato": {
-   "n": 136,
-   "gap_real": 65,
-   "pct_gap_real": 47.8,
-   "mediana_ret_cierre_pct": 2.84
+   "n": 140,
+   "gap_real": 68,
+   "pct_gap_real": 48.6,
+   "mediana_ret_cierre_pct": 2.9
   },
   "balance": {
-   "n": 255,
-   "gap_real": 54,
+   "n": 260,
+   "gap_real": 55,
    "pct_gap_real": 21.2,
-   "mediana_ret_cierre_pct": -0.75
+   "mediana_ret_cierre_pct": -0.67
   }
  }
 }
