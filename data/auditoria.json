@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18T21:52:39.738255+00:00",
+ "generado_utc": "2026-12-19T00:30:19.772066+00:00",
  "mis_operaciones": {
   "total": {
    "n": 58,
@@ -1008,17 +1008,17 @@
   10,
   20
  ],
- "casos_total": 1817,
+ "casos_total": 1819,
  "casos_excluidos_sospechosos": 39,
  "resumen_señales": [
   {
    "señal": "Confluencia Alcista",
    "direccion": "alcista",
-   "casos_total": 565,
+   "casos_total": 566,
    "horizontes": {
     "5": {
      "n": 528,
-     "pendientes": 37,
+     "pendientes": 38,
      "aciertos": 230,
      "pct_aciertos": 44,
      "tocaron_stop": 91,
@@ -1028,7 +1028,7 @@
     },
     "10": {
      "n": 469,
-     "pendientes": 96,
+     "pendientes": 97,
      "aciertos": 178,
      "pct_aciertos": 38,
      "tocaron_stop": 148,
@@ -1038,7 +1038,7 @@
     },
     "20": {
      "n": 393,
-     "pendientes": 172,
+     "pendientes": 173,
      "aciertos": 138,
      "pct_aciertos": 35,
      "tocaron_stop": 200,
@@ -1051,11 +1051,11 @@
   {
    "señal": "Recién cruzó, sin confirmar",
    "direccion": "alcista",
-   "casos_total": 430,
+   "casos_total": 431,
    "horizontes": {
     "5": {
      "n": 389,
-     "pendientes": 41,
+     "pendientes": 42,
      "aciertos": 194,
      "pct_aciertos": 50,
      "tocaron_stop": 58,
@@ -1065,7 +1065,7 @@
     },
     "10": {
      "n": 372,
-     "pendientes": 58,
+     "pendientes": 59,
      "aciertos": 165,
      "pct_aciertos": 44,
      "tocaron_stop": 92,
@@ -1075,7 +1075,7 @@
     },
     "20": {
      "n": 319,
-     "pendientes": 111,
+     "pendientes": 112,
      "aciertos": 141,
      "pct_aciertos": 44,
      "tocaron_stop": 148,
@@ -1413,7 +1413,7 @@
  "por_mes": [
   {
    "mes": "2026-12",
-   "casos": 332,
+   "casos": 334,
    "5": {
     "n": 190,
     "pct_aciertos": 29,
@@ -1557,7 +1557,7 @@
   },
   {
    "franja": "0-39 Desfavorable",
-   "casos": 456,
+   "casos": 458,
    "5": {
     "n": 340,
     "pct_aciertos": 46,
@@ -1581,7 +1581,7 @@
  "por_cuidados": [
   {
    "grupo": "Sin puntos de cuidado",
-   "casos": 537,
+   "casos": 538,
    "5": {
     "n": 484,
     "pct_aciertos": 47,
@@ -1603,7 +1603,7 @@
   },
   {
    "grupo": "Con 1 o más",
-   "casos": 1069,
+   "casos": 1070,
    "5": {
     "n": 988,
     "pct_aciertos": 46,
@@ -1669,7 +1669,7 @@
   },
   {
    "grupo": "· Techo AVWAP con volumen",
-   "casos": 25,
+   "casos": 26,
    "5": {
     "n": 21,
     "pct_aciertos": 43,
@@ -1759,7 +1759,7 @@
  "por_tendencia_semanal": [
   {
    "grupo": "🟢 A favor (RSI y MACD semanal alcistas)",
-   "casos": 643,
+   "casos": 645,
    "5": {
     "n": 593,
     "pct_aciertos": 48,
@@ -1825,6 +1825,40 @@
   }
  ],
  "detalle": [
+  {
+   "ticker": "SPOT",
+   "fecha": "2026-12-19",
+   "señal": "Recién cruzó, sin confirmar",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 598.79,
+   "radar_score": 67.0,
+   "regimen_score": 15,
+   "cuidados": [
+    "techo_avwap_volumen"
+   ],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "LLY",
+   "fecha": "2026-12-19",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 1315.0,
+   "radar_score": 56.2,
+   "regimen_score": 15,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
   {
    "ticker": "AMZN",
    "fecha": "2026-12-18",
@@ -7878,61 +7912,6 @@
    "r10": -7.17,
    "spy10": -5.78,
    "vs_spy10": -1.39,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "SBS",
-   "fecha": "2026-12-02",
-   "señal": "Líder apoyando en soporte",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 5.24,
-   "radar_score": 38.8,
-   "regimen_score": 39,
-   "cuidados": [
-    "sma50_bajando",
-    "bajo_sma200",
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 12,
-   "r5": -5.73,
-   "spy5": -1.91,
-   "vs_spy5": -3.82,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -8.78,
-   "spy10": -5.78,
-   "vs_spy10": -3.0,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "ANF",
-   "fecha": "2026-12-02",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 184.88,
-   "radar_score": 57.6,
-   "regimen_score": 39,
-   "cuidados": [
-    "techo_avwap",
-    "extendida"
-   ],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 12,
-   "r5": -5.6,
-   "spy5": -1.91,
-   "vs_spy5": -3.69,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -1.68,
-   "spy10": -5.78,
-   "vs_spy10": 4.1,
    "acierto10": false,
    "stop10": false,
    "r20": null
