@@ -1,16 +1,16 @@
 {
- "generado_utc": "2026-12-21T15:01:36.001081+00:00",
+ "generado_utc": "2026-12-21T15:31:17.815737+00:00",
  "mis_operaciones": {
   "total": {
-   "n": 58,
-   "ganadoras": 25,
-   "pct_ganadoras": 43,
-   "ganancia_prom": 14.88,
+   "n": 59,
+   "ganadoras": 26,
+   "pct_ganadoras": 44,
+   "ganancia_prom": 14.96,
    "perdida_prom": -13.0,
-   "resultado_prom": -0.99,
-   "vs_spy_prom": -0.15,
-   "dias_prom": 54.62,
-   "resultado_usd_total": -1363.77
+   "resultado_prom": -0.68,
+   "vs_spy_prom": 0.16,
+   "dias_prom": 53.98,
+   "resultado_usd_total": -1324.98
   },
   "con_alerta": {
    "n": 7,
@@ -24,15 +24,15 @@
    "resultado_usd_total": -25.94
   },
   "sin_alerta": {
-   "n": 51,
-   "ganadoras": 23,
-   "pct_ganadoras": 45,
-   "ganancia_prom": 15.95,
+   "n": 52,
+   "ganadoras": 24,
+   "pct_ganadoras": 46,
+   "ganancia_prom": 16.0,
    "perdida_prom": -14.59,
-   "resultado_prom": -0.82,
-   "vs_spy_prom": -0.05,
-   "dias_prom": 61.53,
-   "resultado_usd_total": -1337.83
+   "resultado_prom": -0.47,
+   "vs_spy_prom": 0.3,
+   "dias_prom": 60.67,
+   "resultado_usd_total": -1299.04
   },
   "por_motivo": {
    "Decisión propia": {
@@ -67,9 +67,36 @@
     "vs_spy_prom": -5.19,
     "dias_prom": 6.3,
     "resultado_usd_total": -129.08
+   },
+   "Objetivo de ganancia": {
+    "n": 1,
+    "ganadoras": 1,
+    "pct_ganadoras": 100,
+    "ganancia_prom": 17.17,
+    "perdida_prom": null,
+    "resultado_prom": 17.17,
+    "vs_spy_prom": 17.04,
+    "dias_prom": 17,
+    "resultado_usd_total": 38.79
    }
   },
   "detalle": [
+   {
+    "ticker": "GGAL",
+    "fecha": "2026-12-04",
+    "fechaVenta": "2026-12-21",
+    "dias": 17,
+    "precio": 27.55,
+    "precioVenta": 32.28,
+    "ret": 17.17,
+    "spy_ret": 0.13,
+    "vs_spy": 17.04,
+    "resultado_usd": 38.79,
+    "motivo": "Objetivo de ganancia",
+    "con_alerta": false,
+    "alerta": null,
+    "radar_compra": 16.2
+   },
    {
     "ticker": "NVDA",
     "fecha": "2026-11-11",
@@ -1008,7 +1035,7 @@
   10,
   20
  ],
- "casos_total": 1839,
+ "casos_total": 1841,
  "casos_excluidos_sospechosos": 39,
  "resumen_señales": [
   {
@@ -1029,7 +1056,7 @@
     "10": {
      "n": 474,
      "pendientes": 99,
-     "aciertos": 181,
+     "aciertos": 182,
      "pct_aciertos": 38,
      "tocaron_stop": 149,
      "ret_prom": -2.9,
@@ -1051,21 +1078,21 @@
   {
    "señal": "Recién cruzó, sin confirmar",
    "direccion": "alcista",
-   "casos_total": 438,
+   "casos_total": 439,
    "horizontes": {
     "5": {
      "n": 393,
-     "pendientes": 45,
+     "pendientes": 46,
      "aciertos": 198,
      "pct_aciertos": 50,
      "tocaron_stop": 59,
      "ret_prom": -0.47,
-     "vs_spy_prom": 0.12,
+     "vs_spy_prom": 0.11,
      "confiable": true
     },
     "10": {
      "n": 375,
-     "pendientes": 63,
+     "pendientes": 64,
      "aciertos": 167,
      "pct_aciertos": 45,
      "tocaron_stop": 93,
@@ -1075,7 +1102,7 @@
     },
     "20": {
      "n": 319,
-     "pendientes": 119,
+     "pendientes": 120,
      "aciertos": 141,
      "pct_aciertos": 44,
      "tocaron_stop": 148,
@@ -1088,11 +1115,11 @@
   {
    "señal": "Confirmado",
    "direccion": "alcista",
-   "casos_total": 229,
+   "casos_total": 230,
    "horizontes": {
     "5": {
      "n": 207,
-     "pendientes": 22,
+     "pendientes": 23,
      "aciertos": 104,
      "pct_aciertos": 50,
      "tocaron_stop": 27,
@@ -1102,7 +1129,7 @@
     },
     "10": {
      "n": 202,
-     "pendientes": 27,
+     "pendientes": 28,
      "aciertos": 81,
      "pct_aciertos": 40,
      "tocaron_stop": 53,
@@ -1112,7 +1139,7 @@
     },
     "20": {
      "n": 190,
-     "pendientes": 39,
+     "pendientes": 40,
      "aciertos": 88,
      "pct_aciertos": 46,
      "tocaron_stop": 88,
@@ -1207,8 +1234,8 @@
      "aciertos": 35,
      "pct_aciertos": 51,
      "tocaron_stop": 14,
-     "ret_prom": -0.48,
-     "vs_spy_prom": -0.69,
+     "ret_prom": -0.5,
+     "vs_spy_prom": -0.71,
      "confiable": true
     },
     "10": {
@@ -1244,8 +1271,8 @@
      "aciertos": 29,
      "pct_aciertos": 36,
      "tocaron_stop": 20,
-     "ret_prom": -2.08,
-     "vs_spy_prom": -2.06,
+     "ret_prom": -2.09,
+     "vs_spy_prom": -2.08,
      "confiable": true
     },
     "10": {
@@ -1356,7 +1383,7 @@
      "pct_aciertos": 44,
      "tocaron_stop": 2,
      "ret_prom": -0.05,
-     "vs_spy_prom": -0.15,
+     "vs_spy_prom": -0.16,
      "confiable": false
     },
     "10": {
@@ -1413,18 +1440,18 @@
  "por_mes": [
   {
    "mes": "2026-12",
-   "casos": 354,
+   "casos": 356,
    "5": {
     "n": 205,
     "pct_aciertos": 32,
-    "ret_a_favor_prom": -2.29,
-    "vs_spy_prom": -0.63
+    "ret_a_favor_prom": -2.31,
+    "vs_spy_prom": -0.65
    },
    "10": {
     "n": 99,
-    "pct_aciertos": 28,
-    "ret_a_favor_prom": -4.51,
-    "vs_spy_prom": -0.9
+    "pct_aciertos": 29,
+    "ret_a_favor_prom": -4.5,
+    "vs_spy_prom": -0.91
    },
    "20": {
     "n": 0
@@ -1557,17 +1584,17 @@
   },
   {
    "franja": "0-39 Desfavorable",
-   "casos": 476,
+   "casos": 478,
    "5": {
     "n": 351,
     "pct_aciertos": 47,
-    "ret_prom": -0.83,
-    "vs_spy_prom": -0.73
+    "ret_prom": -0.84,
+    "vs_spy_prom": -0.74
    },
    "10": {
     "n": 260,
-    "pct_aciertos": 40,
-    "ret_prom": -1.69,
+    "pct_aciertos": 41,
+    "ret_prom": -1.68,
     "vs_spy_prom": 0.1
    },
    "20": {
@@ -1586,13 +1613,13 @@
     "n": 490,
     "pct_aciertos": 47,
     "ret_prom": -1.04,
-    "vs_spy_prom": -0.74
+    "vs_spy_prom": -0.75
    },
    "10": {
     "n": 458,
     "pct_aciertos": 46,
-    "ret_prom": -2.07,
-    "vs_spy_prom": -0.71
+    "ret_prom": -2.06,
+    "vs_spy_prom": -0.7
    },
    "20": {
     "n": 377,
@@ -1603,11 +1630,11 @@
   },
   {
    "grupo": "Con 1 o más",
-   "casos": 1082,
+   "casos": 1084,
    "5": {
     "n": 994,
     "pct_aciertos": 46,
-    "ret_prom": -1.42,
+    "ret_prom": -1.43,
     "vs_spy_prom": -0.93
    },
    "10": {
@@ -1625,7 +1652,7 @@
   },
   {
    "grupo": "· SMA50 bajando",
-   "casos": 575,
+   "casos": 576,
    "5": {
     "n": 526,
     "pct_aciertos": 50,
@@ -1647,11 +1674,11 @@
   },
   {
    "grupo": "· Debajo de SMA200",
-   "casos": 309,
+   "casos": 310,
    "5": {
     "n": 270,
     "pct_aciertos": 47,
-    "ret_prom": -1.12,
+    "ret_prom": -1.13,
     "vs_spy_prom": -0.73
    },
    "10": {
@@ -1691,18 +1718,18 @@
   },
   {
    "grupo": "· Techo AVWAP",
-   "casos": 516,
+   "casos": 517,
    "5": {
     "n": 475,
     "pct_aciertos": 46,
     "ret_prom": -1.42,
-    "vs_spy_prom": -0.9
+    "vs_spy_prom": -0.91
    },
    "10": {
     "n": 431,
     "pct_aciertos": 38,
     "ret_prom": -2.37,
-    "vs_spy_prom": -1.09
+    "vs_spy_prom": -1.1
    },
    "20": {
     "n": 361,
@@ -1759,7 +1786,7 @@
  "por_tendencia_semanal": [
   {
    "grupo": "🟢 A favor (RSI y MACD semanal alcistas)",
-   "casos": 654,
+   "casos": 655,
    "5": {
     "n": 599,
     "pct_aciertos": 48,
@@ -1769,7 +1796,7 @@
    "10": {
     "n": 558,
     "pct_aciertos": 45,
-    "ret_prom": -1.88,
+    "ret_prom": -1.87,
     "vs_spy_prom": -0.5
    },
    "20": {
@@ -1786,7 +1813,7 @@
     "n": 429,
     "pct_aciertos": 43,
     "ret_prom": -1.92,
-    "vs_spy_prom": -1.33
+    "vs_spy_prom": -1.34
    },
    "10": {
     "n": 403,
@@ -1803,7 +1830,7 @@
   },
   {
    "grupo": "🔴 En contra (RSI y MACD semanal bajistas)",
-   "casos": 389,
+   "casos": 390,
    "5": {
     "n": 349,
     "pct_aciertos": 50,
@@ -2173,6 +2200,43 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "SPOT",
+   "fecha": "2026-12-21",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 609.85,
+   "radar_score": 58.8,
+   "regimen_score": 15,
+   "cuidados": [
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "ONDS",
+   "fecha": "2026-12-21",
+   "señal": "Recién cruzó, sin confirmar",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 5.14,
+   "radar_score": 32.8,
+   "regimen_score": 15,
+   "cuidados": [
+    "sma50_bajando",
+    "bajo_sma200"
+   ],
+   "tendencia_semanal": "contra",
    "ruedas_transcurridas": 0,
    "r5": null,
    "r10": null,
@@ -4448,9 +4512,9 @@
    ],
    "tendencia_semanal": "contra",
    "ruedas_transcurridas": 5,
-   "r5": 4.0,
-   "spy5": 4.94,
-   "vs_spy5": -0.94,
+   "r5": 4.1,
+   "spy5": 5.14,
+   "vs_spy5": -1.04,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4471,9 +4535,9 @@
    ],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": 1.21,
-   "spy5": 4.94,
-   "vs_spy5": -3.73,
+   "r5": 0.56,
+   "spy5": 5.14,
+   "vs_spy5": -4.58,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4491,9 +4555,9 @@
    "cuidados": [],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": 0.53,
-   "spy5": 4.94,
-   "vs_spy5": -4.41,
+   "r5": 0.54,
+   "spy5": 5.14,
+   "vs_spy5": -4.6,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4511,9 +4575,9 @@
    "cuidados": [],
    "tendencia_semanal": "mixta",
    "ruedas_transcurridas": 5,
-   "r5": 0.94,
-   "spy5": 4.94,
-   "vs_spy5": -4.0,
+   "r5": 1.11,
+   "spy5": 5.14,
+   "vs_spy5": -4.03,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4534,9 +4598,9 @@
    ],
    "tendencia_semanal": "mixta",
    "ruedas_transcurridas": 5,
-   "r5": 5.58,
-   "spy5": 4.94,
-   "vs_spy5": 0.64,
+   "r5": 4.56,
+   "spy5": 5.14,
+   "vs_spy5": -0.58,
    "acierto5": true,
    "stop5": true,
    "r10": null,
@@ -4554,9 +4618,9 @@
    "cuidados": [],
    "tendencia_semanal": "mixta",
    "ruedas_transcurridas": 5,
-   "r5": -1.17,
-   "spy5": 4.94,
-   "vs_spy5": -6.11,
+   "r5": -2.4,
+   "spy5": 5.14,
+   "vs_spy5": -7.54,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -4574,9 +4638,9 @@
    "cuidados": [],
    "tendencia_semanal": null,
    "ruedas_transcurridas": 5,
-   "r5": -9.47,
-   "spy5": 4.94,
-   "vs_spy5": -14.41,
+   "r5": -10.43,
+   "spy5": 5.14,
+   "vs_spy5": -15.57,
    "acierto5": false,
    "stop5": true,
    "r10": null,
@@ -4594,9 +4658,9 @@
    "cuidados": [],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": -0.29,
-   "spy5": 4.94,
-   "vs_spy5": -5.23,
+   "r5": -1.16,
+   "spy5": 5.14,
+   "vs_spy5": -6.3,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -4616,9 +4680,9 @@
    ],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": -0.33,
-   "spy5": 4.94,
-   "vs_spy5": -5.27,
+   "r5": -0.73,
+   "spy5": 5.14,
+   "vs_spy5": -5.87,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -4639,9 +4703,9 @@
    ],
    "tendencia_semanal": "contra",
    "ruedas_transcurridas": 5,
-   "r5": -1.37,
-   "spy5": 4.94,
-   "vs_spy5": -6.31,
+   "r5": -1.24,
+   "spy5": 5.14,
+   "vs_spy5": -6.38,
    "acierto5": false,
    "stop5": false,
    "r10": null,
@@ -4659,9 +4723,9 @@
    "cuidados": [],
    "tendencia_semanal": "mixta",
    "ruedas_transcurridas": 5,
-   "r5": -1.72,
-   "spy5": 4.94,
-   "vs_spy5": -6.66,
+   "r5": -1.75,
+   "spy5": 5.14,
+   "vs_spy5": -6.89,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4679,9 +4743,9 @@
    "cuidados": [],
    "tendencia_semanal": "mixta",
    "ruedas_transcurridas": 5,
-   "r5": -1.71,
-   "spy5": 4.94,
-   "vs_spy5": -6.65,
+   "r5": -1.74,
+   "spy5": 5.14,
+   "vs_spy5": -6.88,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4699,9 +4763,9 @@
    "cuidados": [],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": -4.6,
-   "spy5": 4.94,
-   "vs_spy5": -9.54,
+   "r5": -4.54,
+   "spy5": 5.14,
+   "vs_spy5": -9.68,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4721,9 +4785,9 @@
    ],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": 3.44,
-   "spy5": 4.94,
-   "vs_spy5": -1.5,
+   "r5": 3.63,
+   "spy5": 5.14,
+   "vs_spy5": -1.51,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -4741,9 +4805,9 @@
    "cuidados": [],
    "tendencia_semanal": "favor",
    "ruedas_transcurridas": 5,
-   "r5": 8.98,
-   "spy5": 4.94,
-   "vs_spy5": 4.04,
+   "r5": 10.0,
+   "spy5": 5.14,
+   "vs_spy5": 4.86,
    "acierto5": true,
    "stop5": false,
    "r10": null,
@@ -6727,9 +6791,9 @@
    "vs_spy5": 10.96,
    "acierto5": true,
    "stop5": false,
-   "r10": 10.02,
-   "spy10": 1.49,
-   "vs_spy10": 8.53,
+   "r10": 10.31,
+   "spy10": 1.68,
+   "vs_spy10": 8.63,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6755,9 +6819,9 @@
    "vs_spy5": -5.24,
    "acierto5": false,
    "stop5": true,
-   "r10": -10.34,
-   "spy10": 1.49,
-   "vs_spy10": -11.83,
+   "r10": -10.31,
+   "spy10": 1.68,
+   "vs_spy10": -11.99,
    "acierto10": false,
    "stop10": true,
    "r20": null
@@ -6779,9 +6843,9 @@
    "vs_spy5": -2.72,
    "acierto5": false,
    "stop5": false,
-   "r10": -9.9,
-   "spy10": 1.49,
-   "vs_spy10": -11.39,
+   "r10": -9.85,
+   "spy10": 1.68,
+   "vs_spy10": -11.53,
    "acierto10": false,
    "stop10": true,
    "r20": null
@@ -6805,9 +6869,9 @@
    "vs_spy5": 6.79,
    "acierto5": true,
    "stop5": false,
-   "r10": 1.0,
-   "spy10": 1.49,
-   "vs_spy10": -0.49,
+   "r10": 0.96,
+   "spy10": 1.68,
+   "vs_spy10": -0.72,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6831,9 +6895,9 @@
    "vs_spy5": 10.96,
    "acierto5": true,
    "stop5": false,
-   "r10": 10.02,
-   "spy10": 1.49,
-   "vs_spy10": 8.53,
+   "r10": 10.31,
+   "spy10": 1.68,
+   "vs_spy10": 8.63,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6855,9 +6919,9 @@
    "vs_spy5": -0.38,
    "acierto5": false,
    "stop5": false,
-   "r10": 2.51,
-   "spy10": 1.49,
-   "vs_spy10": 1.02,
+   "r10": 3.27,
+   "spy10": 1.68,
+   "vs_spy10": 1.59,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6879,9 +6943,9 @@
    "vs_spy5": 5.09,
    "acierto5": true,
    "stop5": false,
-   "r10": 0.89,
-   "spy10": 1.49,
-   "vs_spy10": -0.6,
+   "r10": 1.54,
+   "spy10": 1.68,
+   "vs_spy10": -0.14,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6905,9 +6969,9 @@
    "vs_spy5": 1.92,
    "acierto5": false,
    "stop5": false,
-   "r10": 4.63,
-   "spy10": 1.49,
-   "vs_spy10": 3.14,
+   "r10": 4.39,
+   "spy10": 1.68,
+   "vs_spy10": 2.71,
    "acierto10": true,
    "stop10": false,
    "r20": null
@@ -6931,9 +6995,9 @@
    "vs_spy5": -7.55,
    "acierto5": false,
    "stop5": true,
-   "r10": -10.81,
-   "spy10": 1.49,
-   "vs_spy10": -12.3,
+   "r10": -11.69,
+   "spy10": 1.68,
+   "vs_spy10": -13.37,
    "acierto10": false,
    "stop10": true,
    "r20": null
@@ -6955,10 +7019,10 @@
    "vs_spy5": 3.7,
    "acierto5": true,
    "stop5": false,
-   "r10": -0.07,
-   "spy10": 1.49,
-   "vs_spy10": -1.56,
-   "acierto10": false,
+   "r10": 0.22,
+   "spy10": 1.68,
+   "vs_spy10": -1.46,
+   "acierto10": true,
    "stop10": false,
    "r20": null
   },
@@ -7812,56 +7876,6 @@
    "acierto10": false,
    "stop10": true,
    "r20": null
-  },
-  {
-   "ticker": "PINS",
-   "fecha": "2026-12-03",
-   "señal": "Gap alcista con macrotendencia",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 22.16,
-   "radar_score": 37.3,
-   "regimen_score": 34,
-   "cuidados": [],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 12,
-   "r5": -7.99,
-   "spy5": -4.83,
-   "vs_spy5": -3.16,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -10.51,
-   "spy10": -2.71,
-   "vs_spy10": -7.8,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "CIBR",
-   "fecha": "2026-12-03",
-   "señal": "Gap alcista con macrotendencia",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 112.46,
-   "radar_score": 58.3,
-   "regimen_score": 34,
-   "cuidados": [
-    "sma50_bajando"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 12,
-   "r5": -5.61,
-   "spy5": -4.83,
-   "vs_spy5": -0.78,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -0.76,
-   "spy10": -2.71,
-   "vs_spy10": 1.95,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
   }
  ],
  "top30_semanal": [
@@ -7877,11 +7891,11 @@
    "semana": "2026-S51",
    "fecha": "2026-12-14",
    "n": 30,
-   "top5": 0.75,
-   "verdes5": 13,
+   "top5": 0.71,
+   "verdes5": 11,
    "medidos5": 30,
-   "spy5": 4.94,
-   "univ5": 4.1,
+   "spy5": 5.14,
+   "univ5": 4.17,
    "top10": null,
    "top20": null
   },
@@ -7894,11 +7908,11 @@
    "medidos5": 30,
    "spy5": -3.29,
    "univ5": -3.63,
-   "top10": -0.72,
+   "top10": -0.79,
    "verdes10": 7,
    "medidos10": 30,
-   "spy10": 1.49,
-   "univ10": 0.3,
+   "spy10": 1.68,
+   "univ10": 0.36,
    "top20": null
   },
   {
@@ -8127,11 +8141,11 @@
    "semana": "2026-S51",
    "fecha": "2026-12-14",
    "n": 30,
-   "top5": 1.6,
-   "verdes5": 16,
+   "top5": 1.63,
+   "verdes5": 15,
    "medidos5": 30,
-   "spy5": 4.94,
-   "univ5": 4.1,
+   "spy5": 5.14,
+   "univ5": 4.17,
    "top10": null,
    "top20": null
   },
@@ -8144,11 +8158,11 @@
    "medidos5": 30,
    "spy5": -3.29,
    "univ5": -3.63,
-   "top10": -3.09,
-   "verdes10": 7,
+   "top10": -3.12,
+   "verdes10": 8,
    "medidos10": 30,
-   "spy10": 1.49,
-   "univ10": 0.3,
+   "spy10": 1.68,
+   "univ10": 0.36,
    "top20": null
   },
   {
@@ -8351,9 +8365,9 @@
   "horizontes": {
    "5": {
     "semanas": 25,
-    "top_prom": -1.45,
+    "top_prom": -1.46,
     "univ_prom": -0.23,
-    "spy_prom": -0.03,
+    "spy_prom": -0.02,
     "semanas_top_gana_univ": 11,
     "semanas_top_gana_spy": 8
    },
@@ -8361,7 +8375,7 @@
     "semanas": 24,
     "top_prom": -2.02,
     "univ_prom": -0.6,
-    "spy_prom": -0.27,
+    "spy_prom": -0.26,
     "semanas_top_gana_univ": 11,
     "semanas_top_gana_spy": 10
    },
