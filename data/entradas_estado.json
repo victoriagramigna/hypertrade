@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T21:17:36.330404+00:00",
+  "actualizado": "2026-12-21T21:39:22.712630+00:00",
   "items": [
     {
       "ticker": "DD",
@@ -26,13 +26,13 @@
       },
       "fecha_alta": "2026-10-27",
       "precio_alta": 137.93,
-      "precio": 150.66,
+      "precio": 150.61,
       "fecha_dato": "2026-12-21",
-      "hoy_pct": -2.28,
-      "desde_alta_pct": 9.23,
-      "dist_confirmacion_pct": -6.82,
-      "dist_invalidacion_pct": -10.29,
-      "rsi": 41.0,
+      "hoy_pct": -2.31,
+      "desde_alta_pct": 9.19,
+      "dist_confirmacion_pct": -6.79,
+      "dist_invalidacion_pct": -10.26,
+      "rsi": 40.9,
       "fr": 81.6,
       "vol_rel": 1.11,
       "beta": 0.85,
@@ -59,9 +59,9 @@
       "espacio_libre": {
         "nivel": 160.13,
         "tipo": "piso de zona de oferta",
-        "espacio_pct": 6.29,
-        "riesgo_pct": 10.29,
-        "relacion": 0.61,
+        "espacio_pct": 6.32,
+        "riesgo_pct": 10.26,
+        "relacion": 0.62,
         "menor_que_riesgo": true
       },
       "checklist": {
@@ -899,7 +899,7 @@
       "dist_confirmacion_pct": 72.38,
       "dist_invalidacion_pct": 32.65,
       "rsi": 12.0,
-      "fr": 10.7,
+      "fr": 11.0,
       "vol_rel": 0.89,
       "beta": 0.52,
       "estado": "bajo_invalidacion",
@@ -2957,131 +2957,6 @@
       "salida_sugerida": []
     },
     {
-      "ticker": "ANET",
-      "auto": true,
-      "motivo": "Agregado automáticamente al cierre del 2026-12-03: apto (6 de 6 condiciones) · Toca zona de demanda. Niveles calculados por el radar, no definidos a mano.",
-      "vigilar": [],
-      "nota": null,
-      "confirmacion": {
-        "nivel": 212.16,
-        "texto": "Cierre sobre 212,16 (resistencia más cercana o máximo de 52 semanas)."
-      },
-      "invalidacion": {
-        "nivel": 184.79,
-        "texto": "Cierre bajo 184,79 (piso de la zona de demanda)."
-      },
-      "zona": {
-        "piso": 184.79,
-        "techo": 193.87,
-        "tipo": "zona de demanda automática"
-      },
-      "fecha_alta": "2026-12-03",
-      "precio_alta": 201.15,
-      "precio": 230.67,
-      "fecha_dato": "2026-12-21",
-      "hoy_pct": 1.98,
-      "desde_alta_pct": 14.68,
-      "dist_confirmacion_pct": -8.02,
-      "dist_invalidacion_pct": -19.89,
-      "rsi": 75.2,
-      "fr": 98.0,
-      "vol_rel": 0.93,
-      "beta": 2.52,
-      "estado": "sobre_confirmacion",
-      "estado_etiqueta": "Sobre la confirmación (intradía)",
-      "estado_cierre": "confirmada",
-      "ultimo_cierre_fecha": "2026-12-21",
-      "cierres_sobre_confirmacion": 3,
-      "cierres_bajo_invalidacion": 0,
-      "min_cierre": 188.07,
-      "max_cierre": 230.67,
-      "cierres_bajo_sma50": 0,
-      "toques": {
-        "zona de demanda": "2026-12-04"
-      },
-      "escenario_entrada": {
-        "tipo": "ruptura",
-        "nivel": 212.16,
-        "detalle": "Superó su nivel de confirmación (212,16): Cierre sobre 212,16 (resistencia más cercana o máximo de 52 semanas).",
-        "fecha": "2026-12-21",
-        "precio": 230.67,
-        "vol_rel": 0.93,
-        "desde": "2026-12-17",
-        "precio_ok": 219.67
-      },
-      "espacio_libre": {
-        "nivel": 231.83,
-        "tipo": "maximo de 52 semanas",
-        "espacio_pct": 0.5,
-        "riesgo_pct": 19.89,
-        "relacion": 0.03,
-        "menor_que_riesgo": true
-      },
-      "checklist": {
-        "cumple": 4,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +32.2% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "98",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": false,
-            "valor": "75",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+2.0%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "93% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "09/02 (en 50 días)",
-            "lectura": "pide que falten más de 5 días; reporta después del cierre"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-02-09",
-          "dias": 50,
-          "momento": "después del cierre"
-        }
-      },
-      "pisos": [
-        {
-          "nombre": "zona de demanda",
-          "piso": 184.79,
-          "techo": 193.87
-        }
-      ],
-      "salida_sugerida": [
-        "Confirmó con 3 cierres seguidos: el escenario se cumplió (pasarlo a Cartera o sacarlo de la lista)."
-      ]
-    },
-    {
       "ticker": "ABNB",
       "auto": true,
       "motivo": "Agregado automáticamente al cierre del 2026-12-04: apto (5 de 6 condiciones) · Toca zona de demanda. Niveles calculados por el radar, no definidos a mano.",
@@ -3223,7 +3098,7 @@
       "dist_confirmacion_pct": 1.49,
       "dist_invalidacion_pct": -24.87,
       "rsi": 79.5,
-      "fr": 99.7,
+      "fr": 99.4,
       "vol_rel": 1.24,
       "beta": 1.91,
       "estado": "esperando",
@@ -3273,7 +3148,7 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "100",
+            "valor": "99",
             "lectura": "pide 70 o más"
           },
           {
@@ -3585,12 +3460,12 @@
       },
       "fecha_alta": "2026-12-09",
       "precio_alta": 252.4,
-      "precio": 255.48,
+      "precio": 255.56,
       "fecha_dato": "2026-12-21",
-      "hoy_pct": 0.79,
-      "desde_alta_pct": 1.22,
-      "dist_confirmacion_pct": 1.08,
-      "dist_invalidacion_pct": -1.82,
+      "hoy_pct": 0.82,
+      "desde_alta_pct": 1.25,
+      "dist_confirmacion_pct": 1.04,
+      "dist_invalidacion_pct": -1.85,
       "rsi": 74.3,
       "fr": 84.4,
       "vol_rel": 0.89,
@@ -3622,9 +3497,9 @@
       "espacio_libre": {
         "nivel": 258.23,
         "tipo": "techo de zona de oferta (el precio esta dentro)",
-        "espacio_pct": 1.08,
-        "riesgo_pct": 1.82,
-        "relacion": 0.59,
+        "espacio_pct": 1.04,
+        "riesgo_pct": 1.85,
+        "relacion": 0.57,
         "menor_que_riesgo": true
       },
       "checklist": {
@@ -4037,129 +3912,6 @@
         }
       ],
       "salida_sugerida": []
-    },
-    {
-      "ticker": "TLN",
-      "auto": true,
-      "motivo": "Agregado automáticamente al cierre del 2026-12-11: apto (6 de 6 condiciones) · VCP + Squeeze + Toca zona de demanda. Niveles calculados por el radar, no definidos a mano.",
-      "vigilar": [],
-      "nota": null,
-      "confirmacion": {
-        "nivel": 379.35,
-        "texto": "Cierre sobre 379,35 (resistencia más cercana o máximo de 52 semanas)."
-      },
-      "invalidacion": {
-        "nivel": 352.81,
-        "texto": "Cierre bajo 352,81 (piso de la zona de demanda)."
-      },
-      "zona": {
-        "piso": 352.81,
-        "techo": 364.0,
-        "tipo": "zona de demanda automática"
-      },
-      "fecha_alta": "2026-12-11",
-      "precio_alta": 360.81,
-      "precio": 422.12,
-      "fecha_dato": "2026-12-21",
-      "hoy_pct": 3.17,
-      "desde_alta_pct": 16.99,
-      "dist_confirmacion_pct": -10.13,
-      "dist_invalidacion_pct": -16.42,
-      "rsi": 63.8,
-      "fr": 96.3,
-      "vol_rel": 1.07,
-      "beta": 1.7,
-      "estado": "sobre_confirmacion",
-      "estado_etiqueta": "Sobre la confirmación (intradía)",
-      "estado_cierre": "confirmada",
-      "ultimo_cierre_fecha": "2026-12-21",
-      "cierres_sobre_confirmacion": 3,
-      "cierres_bajo_invalidacion": 0,
-      "min_cierre": 360.81,
-      "max_cierre": 422.12,
-      "cierres_bajo_sma50": 0,
-      "toques": {},
-      "escenario_entrada": {
-        "tipo": "ruptura",
-        "nivel": 379.35,
-        "detalle": "Superó su nivel de confirmación (379,35): Cierre sobre 379,35 (resistencia más cercana o máximo de 52 semanas).",
-        "fecha": "2026-12-21",
-        "precio": 422.12,
-        "vol_rel": 1.07,
-        "desde": "2026-12-17",
-        "precio_ok": 389.58
-      },
-      "espacio_libre": {
-        "nivel": 449.84,
-        "tipo": "maximo de 52 semanas",
-        "espacio_pct": 6.57,
-        "riesgo_pct": 16.42,
-        "relacion": 0.4,
-        "menor_que_riesgo": true
-      },
-      "checklist": {
-        "cumple": 6,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +20.5% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "96",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": true,
-            "valor": "64",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+3.2%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": true,
-            "valor": "107% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "25/02 (en 66 días)",
-            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-02-25",
-          "dias": 66,
-          "momento": "antes de la apertura"
-        }
-      },
-      "pisos": [
-        {
-          "nombre": "zona de demanda",
-          "piso": 352.81,
-          "techo": 364.0
-        }
-      ],
-      "salida_sugerida": [
-        "Confirmó con 3 cierres seguidos: el escenario se cumplió (pasarlo a Cartera o sacarlo de la lista)."
-      ]
     },
     {
       "ticker": "MSI",
@@ -4610,252 +4362,6 @@
       "salida_sugerida": []
     },
     {
-      "ticker": "PLTR",
-      "auto": true,
-      "motivo": "Agregado automáticamente al cierre del 2026-12-16: apto (5 de 6 condiciones) · VCP + Toca zona de demanda. Niveles calculados por el radar, no definidos a mano.",
-      "vigilar": [],
-      "nota": null,
-      "confirmacion": {
-        "nivel": 190.36,
-        "texto": "Cierre sobre 190,36 (resistencia más cercana o máximo de 52 semanas)."
-      },
-      "invalidacion": {
-        "nivel": 174.17,
-        "texto": "Cierre bajo 174,17 (piso de la zona de demanda)."
-      },
-      "zona": {
-        "piso": 174.17,
-        "techo": 179.911,
-        "tipo": "zona de demanda automática"
-      },
-      "fecha_alta": "2026-12-16",
-      "precio_alta": 182.96,
-      "precio": 207.04,
-      "fecha_dato": "2026-12-21",
-      "hoy_pct": 1.36,
-      "desde_alta_pct": 13.16,
-      "dist_confirmacion_pct": -8.06,
-      "dist_invalidacion_pct": -15.88,
-      "rsi": 70.7,
-      "fr": 98.6,
-      "vol_rel": 1.03,
-      "beta": 2.03,
-      "estado": "sobre_confirmacion",
-      "estado_etiqueta": "Sobre la confirmación (intradía)",
-      "estado_cierre": "confirmada",
-      "ultimo_cierre_fecha": "2026-12-21",
-      "cierres_sobre_confirmacion": 3,
-      "cierres_bajo_invalidacion": 0,
-      "min_cierre": 182.96,
-      "max_cierre": 207.04,
-      "cierres_bajo_sma50": 0,
-      "toques": {},
-      "escenario_entrada": {
-        "tipo": "ruptura",
-        "nivel": 190.36,
-        "detalle": "Superó su nivel de confirmación (190,36): Cierre sobre 190,36 (resistencia más cercana o máximo de 52 semanas).",
-        "fecha": "2026-12-21",
-        "precio": 207.04,
-        "vol_rel": 1.03,
-        "desde": "2026-12-17",
-        "precio_ok": 194.8
-      },
-      "espacio_libre": {
-        "nivel": 208.9,
-        "tipo": "piso de zona de oferta",
-        "espacio_pct": 0.9,
-        "riesgo_pct": 15.88,
-        "relacion": 0.06,
-        "menor_que_riesgo": true
-      },
-      "checklist": {
-        "cumple": 5,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +30.9% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "99",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": false,
-            "valor": "71",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+1.4%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": true,
-            "valor": "103% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "01/02 (en 42 días)",
-            "lectura": "pide que falten más de 5 días; reporta después del cierre"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-02-01",
-          "dias": 42,
-          "momento": "después del cierre"
-        }
-      },
-      "pisos": [
-        {
-          "nombre": "zona de demanda",
-          "piso": 174.17,
-          "techo": 179.911
-        }
-      ],
-      "salida_sugerida": [
-        "Confirmó con 3 cierres seguidos: el escenario se cumplió (pasarlo a Cartera o sacarlo de la lista)."
-      ]
-    },
-    {
-      "ticker": "META",
-      "auto": true,
-      "motivo": "Agregado automáticamente al cierre del 2026-12-16: apto (5 de 6 condiciones) · VCP. Niveles calculados por el radar, no definidos a mano.",
-      "vigilar": [],
-      "nota": null,
-      "confirmacion": {
-        "nivel": 689.15,
-        "texto": "Cierre sobre 689,15 (resistencia más cercana o máximo de 52 semanas)."
-      },
-      "invalidacion": {
-        "nivel": 610.59,
-        "texto": "Cierre bajo 610,59 (piso de la zona de demanda)."
-      },
-      "zona": {
-        "piso": 610.5932,
-        "techo": 621.325,
-        "tipo": "zona de demanda automática"
-      },
-      "fecha_alta": "2026-12-16",
-      "precio_alta": 677.91,
-      "precio": 722.49,
-      "fecha_dato": "2026-12-21",
-      "hoy_pct": 1.41,
-      "desde_alta_pct": 6.58,
-      "dist_confirmacion_pct": -4.61,
-      "dist_invalidacion_pct": -15.49,
-      "rsi": 68.7,
-      "fr": 94.2,
-      "vol_rel": 0.91,
-      "beta": 1.18,
-      "estado": "sobre_confirmacion",
-      "estado_etiqueta": "Sobre la confirmación (intradía)",
-      "estado_cierre": "confirmada",
-      "ultimo_cierre_fecha": "2026-12-21",
-      "cierres_sobre_confirmacion": 3,
-      "cierres_bajo_invalidacion": 0,
-      "min_cierre": 677.91,
-      "max_cierre": 722.49,
-      "cierres_bajo_sma50": 0,
-      "toques": {},
-      "escenario_entrada": {
-        "tipo": "ruptura",
-        "nivel": 689.15,
-        "detalle": "Superó su nivel de confirmación (689,15): Cierre sobre 689,15 (resistencia más cercana o máximo de 52 semanas).",
-        "fecha": "2026-12-21",
-        "precio": 722.49,
-        "vol_rel": 0.91,
-        "desde": "2026-12-17",
-        "precio_ok": 703.8
-      },
-      "espacio_libre": {
-        "nivel": 735.43,
-        "tipo": "piso de zona de oferta",
-        "espacio_pct": 1.79,
-        "riesgo_pct": 15.49,
-        "relacion": 0.12,
-        "menor_que_riesgo": true
-      },
-      "checklist": {
-        "cumple": 4,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +15.2% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "94",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": false,
-            "valor": "69",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+1.4%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "91% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "27/01 (en 37 días)",
-            "lectura": "pide que falten más de 5 días; reporta después del cierre"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-01-27",
-          "dias": 37,
-          "momento": "después del cierre"
-        }
-      },
-      "pisos": [
-        {
-          "nombre": "zona de demanda",
-          "piso": 610.5932,
-          "techo": 621.325
-        }
-      ],
-      "salida_sugerida": [
-        "Confirmó con 3 cierres seguidos: el escenario se cumplió (pasarlo a Cartera o sacarlo de la lista)."
-      ]
-    },
-    {
       "ticker": "RTX",
       "auto": true,
       "motivo": "Agregado automáticamente al cierre del 2026-12-16: apto (6 de 6 condiciones) · VCP. Niveles calculados por el radar, no definidos a mano.",
@@ -4988,13 +4494,13 @@
       },
       "fecha_alta": "2026-12-16",
       "precio_alta": 231.17,
-      "precio": 238.34,
+      "precio": 238.5,
       "fecha_dato": "2026-12-21",
-      "hoy_pct": 2.22,
-      "desde_alta_pct": 3.1,
-      "dist_confirmacion_pct": -0.09,
-      "dist_invalidacion_pct": -7.73,
-      "rsi": 64.6,
+      "hoy_pct": 2.29,
+      "desde_alta_pct": 3.17,
+      "dist_confirmacion_pct": -0.16,
+      "dist_invalidacion_pct": -7.79,
+      "rsi": 64.7,
       "fr": 87.3,
       "vol_rel": 1.09,
       "beta": 0.67,
@@ -5019,11 +4525,11 @@
         "precio_ok": 238.34
       },
       "espacio_libre": {
-        "nivel": 238.46,
-        "tipo": "techo de zona de oferta (el precio esta dentro)",
-        "espacio_pct": 0.05,
-        "riesgo_pct": 7.73,
-        "relacion": 0.01,
+        "nivel": 241.35,
+        "tipo": "maximo de 52 semanas",
+        "espacio_pct": 1.19,
+        "riesgo_pct": 7.79,
+        "relacion": 0.15,
         "menor_que_riesgo": true
       },
       "checklist": {
@@ -5034,7 +4540,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +17.6% vs SMA200",
+            "valor": "sobre SMA50 y +17.7% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -5055,7 +4561,7 @@
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.2%",
+            "valor": "+2.3%",
             "lectura": "pide más de -3%"
           },
           {
@@ -5109,13 +4615,13 @@
       },
       "fecha_alta": "2026-12-16",
       "precio_alta": 126.22,
-      "precio": 130.66,
+      "precio": 130.73,
       "fecha_dato": "2026-12-21",
-      "hoy_pct": 1.19,
-      "desde_alta_pct": 3.52,
-      "dist_confirmacion_pct": 2.85,
-      "dist_invalidacion_pct": -5.96,
-      "rsi": 52.1,
+      "hoy_pct": 1.25,
+      "desde_alta_pct": 3.57,
+      "dist_confirmacion_pct": 2.8,
+      "dist_invalidacion_pct": -6.01,
+      "rsi": 52.3,
       "fr": 95.4,
       "vol_rel": 0.77,
       "beta": 0.37,
@@ -5133,9 +4639,9 @@
       "espacio_libre": {
         "nivel": 133.35,
         "tipo": "maximo de 52 semanas",
-        "espacio_pct": 2.06,
-        "riesgo_pct": 5.96,
-        "relacion": 0.35,
+        "espacio_pct": 2.0,
+        "riesgo_pct": 6.01,
+        "relacion": 0.33,
         "menor_que_riesgo": true
       },
       "checklist": {
@@ -5146,7 +4652,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +24.0% vs SMA200",
+            "valor": "sobre SMA50 y +24.1% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -5478,12 +4984,12 @@
       "toques": {},
       "escenario_entrada": null,
       "espacio_libre": {
-        "nivel": 332.86,
-        "tipo": "maximo de 52 semanas",
-        "espacio_pct": 18.23,
+        "nivel": 286.83,
+        "tipo": "piso de zona de oferta",
+        "espacio_pct": 1.88,
         "riesgo_pct": 6.88,
-        "relacion": 2.65,
-        "menor_que_riesgo": false
+        "relacion": 0.27,
+        "menor_que_riesgo": true
       },
       "checklist": {
         "cumple": 6,
@@ -5576,7 +5082,7 @@
       "dist_invalidacion_pct": -3.42,
       "rsi": 45.7,
       "fr": 77.2,
-      "vol_rel": 0.65,
+      "vol_rel": 0.75,
       "beta": 0.56,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -5633,7 +5139,7 @@
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "65% del promedio",
+            "valor": "75% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
@@ -6016,12 +5522,12 @@
       },
       "fecha_alta": "2026-12-18",
       "precio_alta": 117.67,
-      "precio": 117.51,
+      "precio": 117.54,
       "fecha_dato": "2026-12-21",
-      "hoy_pct": -0.14,
-      "desde_alta_pct": -0.14,
-      "dist_confirmacion_pct": 1.74,
-      "dist_invalidacion_pct": -4.66,
+      "hoy_pct": -0.11,
+      "desde_alta_pct": -0.11,
+      "dist_confirmacion_pct": 1.72,
+      "dist_invalidacion_pct": -4.69,
       "rsi": 36.8,
       "fr": 70.0,
       "vol_rel": 0.7,
@@ -6040,8 +5546,8 @@
       "espacio_libre": {
         "nivel": 119.78,
         "tipo": "piso de zona de oferta",
-        "espacio_pct": 1.93,
-        "riesgo_pct": 4.66,
+        "espacio_pct": 1.91,
+        "riesgo_pct": 4.69,
         "relacion": 0.41,
         "menor_que_riesgo": true
       },
@@ -6480,13 +5986,13 @@
       },
       "fecha_alta": "2026-12-18",
       "precio_alta": 185.43,
-      "precio": 185.27,
+      "precio": 185.23,
       "fecha_dato": "2026-12-21",
-      "hoy_pct": -0.09,
-      "desde_alta_pct": -0.09,
-      "dist_confirmacion_pct": 5.83,
-      "dist_invalidacion_pct": -4.24,
-      "rsi": 41.3,
+      "hoy_pct": -0.11,
+      "desde_alta_pct": -0.11,
+      "dist_confirmacion_pct": 5.86,
+      "dist_invalidacion_pct": -4.22,
+      "rsi": 41.2,
       "fr": 79.0,
       "vol_rel": 0.56,
       "beta": 0.72,
@@ -6506,8 +6012,8 @@
       "espacio_libre": {
         "nivel": 186.98,
         "tipo": "piso de zona de oferta",
-        "espacio_pct": 0.92,
-        "riesgo_pct": 4.24,
+        "espacio_pct": 0.95,
+        "riesgo_pct": 4.22,
         "relacion": 0.22,
         "menor_que_riesgo": true
       },
@@ -6919,26 +6425,57 @@
         }
       ],
       "salida_sugerida": []
-    }
-  ],
-  "candidatos": [
+    },
     {
       "ticker": "GM",
-      "subcategoria": "Fabricantes tradicionales",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (6 de 6 condiciones) · VCP. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 93.49,
+        "texto": "Cierre sobre 93,49 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 78.14,
+        "texto": "Cierre bajo 78,14 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 78.1372,
+        "techo": 82.0186,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 91.43,
       "precio": 91.43,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 7.44,
-      "ret_5d": 9.89,
-      "fr": 88.2,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 2.25,
+      "dist_invalidacion_pct": -14.54,
       "rsi": 61.6,
-      "radar_score": 81.4,
-      "dist_max52w": -2.2,
+      "fr": 87.9,
       "vol_rel": 1.31,
-      "marcas": [
-        "VCP"
-      ],
-      "apto": true,
-      "invalidacion": 78.1372,
-      "confirmacion": 93.4933,
+      "beta": 0.76,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 91.43,
+      "max_cierre": 91.43,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 93.49,
+        "tipo": "maximo de 52 semanas",
+        "espacio_pct": 2.25,
+        "riesgo_pct": 14.54,
+        "relacion": 0.16,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 6,
         "total": 6,
@@ -6992,27 +6529,65 @@
           "momento": "antes de la apertura"
         }
       },
-      "fallas": [],
-      "dist_invalidacion_pct": -14.54,
-      "dist_confirmacion_pct": 2.26
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 78.1372,
+          "techo": 82.0186
+        }
+      ],
+      "salida_sugerida": []
     },
     {
       "ticker": "VST",
-      "subcategoria": "Utilities/Eléctricas",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (6 de 6 condiciones) · VCP. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 168.75,
+        "texto": "Cierre sobre 168,75 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 124.3,
+        "texto": "Cierre bajo 124,30 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 124.295,
+        "techo": 127.8,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 148.9,
       "precio": 148.9,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 6.46,
-      "ret_5d": 16.69,
-      "fr": 85.3,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 13.33,
+      "dist_invalidacion_pct": -16.52,
       "rsi": 67.5,
-      "radar_score": 81.3,
-      "dist_max52w": -18.1,
+      "fr": 85.3,
       "vol_rel": 1.81,
-      "marcas": [
-        "VCP"
-      ],
-      "apto": true,
-      "invalidacion": 124.295,
-      "confirmacion": 168.748,
+      "beta": 1.56,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 148.9,
+      "max_cierre": 148.9,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 156.14,
+        "tipo": "piso de zona de oferta",
+        "espacio_pct": 4.86,
+        "riesgo_pct": 16.52,
+        "relacion": 0.29,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 6,
         "total": 6,
@@ -7066,27 +6641,65 @@
           "momento": "antes de la apertura"
         }
       },
-      "fallas": [],
-      "dist_invalidacion_pct": -16.52,
-      "dist_confirmacion_pct": 13.33
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 124.295,
+          "techo": 127.8
+        }
+      ],
+      "salida_sugerida": []
     },
     {
       "ticker": "TX",
-      "subcategoria": "Argentina",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (5 de 6 condiciones) · VCP. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 53.78,
+        "texto": "Cierre sobre 53,78 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 47.61,
+        "texto": "Cierre bajo 47,61 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 47.61,
+        "techo": 49.93,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 51.96,
       "precio": 51.96,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 2.51,
-      "ret_5d": 5.42,
-      "fr": 81.0,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 3.5,
+      "dist_invalidacion_pct": -8.37,
       "rsi": 48.5,
-      "radar_score": 73.7,
-      "dist_max52w": -12.1,
+      "fr": 81.0,
       "vol_rel": 0.65,
-      "marcas": [
-        "VCP"
-      ],
-      "apto": true,
-      "invalidacion": 47.61,
-      "confirmacion": 53.78,
+      "beta": 0.99,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 51.96,
+      "max_cierre": 51.96,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 52.18,
+        "tipo": "piso de zona de oferta",
+        "espacio_pct": 0.42,
+        "riesgo_pct": 8.37,
+        "relacion": 0.05,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 5,
         "total": 6,
@@ -7140,29 +6753,65 @@
           "momento": "después del cierre"
         }
       },
-      "fallas": [
-        "volumen"
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 47.61,
+          "techo": 49.93
+        }
       ],
-      "dist_invalidacion_pct": -8.37,
-      "dist_confirmacion_pct": 3.5
+      "salida_sugerida": []
     },
     {
       "ticker": "SNAP",
-      "subcategoria": "Internet/Medios",
-      "precio": 5.82,
-      "hoy_pct": 4.59,
-      "ret_5d": 8.29,
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (6 de 6 condiciones) · VCP. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 6.0,
+        "texto": "Cierre sobre 6,00 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 5.39,
+        "texto": "Cierre bajo 5,39 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 5.39,
+        "techo": 5.51,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 5.82,
+      "precio": 5.81,
+      "fecha_dato": "2026-12-21",
+      "hoy_pct": 4.5,
+      "desde_alta_pct": -0.17,
+      "dist_confirmacion_pct": 3.27,
+      "dist_invalidacion_pct": -7.23,
+      "rsi": 46.0,
       "fr": 96.0,
-      "rsi": 46.2,
-      "radar_score": 68.8,
-      "dist_max52w": -35.9,
       "vol_rel": 1.08,
-      "marcas": [
-        "VCP"
-      ],
-      "apto": true,
-      "invalidacion": 5.39,
-      "confirmacion": 6.005,
+      "beta": 2.17,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 5.81,
+      "max_cierre": 5.81,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 6.0,
+        "tipo": "techo de zona de oferta (el precio esta dentro)",
+        "espacio_pct": 3.36,
+        "riesgo_pct": 7.23,
+        "relacion": 0.46,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 6,
         "total": 6,
@@ -7171,7 +6820,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +9.1% vs SMA200",
+            "valor": "sobre SMA50 y +9.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -7192,7 +6841,7 @@
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+4.6%",
+            "valor": "+4.5%",
             "lectura": "pide más de -3%"
           },
           {
@@ -7216,27 +6865,65 @@
           "momento": "después del cierre"
         }
       },
-      "fallas": [],
-      "dist_invalidacion_pct": -7.39,
-      "dist_confirmacion_pct": 3.18
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 5.39,
+          "techo": 5.51
+        }
+      ],
+      "salida_sugerida": []
     },
     {
       "ticker": "HMC",
-      "subcategoria": "Fabricantes tradicionales",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (6 de 6 condiciones) · Squeeze. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 35.62,
+        "texto": "Cierre sobre 35,62 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 32.5,
+        "texto": "Cierre bajo 32,50 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 32.5,
+        "techo": 33.06,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 34.96,
       "precio": 34.96,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 4.45,
-      "ret_5d": 2.97,
-      "fr": 90.8,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 1.89,
+      "dist_invalidacion_pct": -7.04,
       "rsi": 56.5,
-      "radar_score": 61.0,
-      "dist_max52w": -5.2,
+      "fr": 90.8,
       "vol_rel": 1.3,
-      "marcas": [
-        "Squeeze"
-      ],
-      "apto": true,
-      "invalidacion": 32.5,
-      "confirmacion": 35.62,
+      "beta": 0.1,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 34.96,
+      "max_cierre": 34.96,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 35.38,
+        "tipo": "techo de zona de oferta (el precio esta dentro)",
+        "espacio_pct": 1.2,
+        "riesgo_pct": 7.04,
+        "relacion": 0.17,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 6,
         "total": 6,
@@ -7290,27 +6977,65 @@
           "momento": "antes de la apertura"
         }
       },
-      "fallas": [],
-      "dist_invalidacion_pct": -7.04,
-      "dist_confirmacion_pct": 1.89
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 32.5,
+          "techo": 33.06
+        }
+      ],
+      "salida_sugerida": []
     },
     {
       "ticker": "MA",
-      "subcategoria": "Pagos",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (5 de 6 condiciones) · Squeeze. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 681.99,
+        "texto": "Cierre sobre 681,99 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 616.42,
+        "texto": "Cierre bajo 616,42 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 616.42,
+        "techo": 633.34,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 658.99,
       "precio": 658.99,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 0.64,
-      "ret_5d": 0.36,
-      "fr": 91.4,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 3.49,
+      "dist_invalidacion_pct": -6.46,
       "rsi": 48.5,
-      "radar_score": 58.5,
-      "dist_max52w": -3.4,
+      "fr": 91.4,
       "vol_rel": 0.98,
-      "marcas": [
-        "Squeeze"
-      ],
-      "apto": true,
-      "invalidacion": 616.42,
-      "confirmacion": 681.99,
+      "beta": 0.38,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 658.99,
+      "max_cierre": 658.99,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 674.55,
+        "tipo": "piso de zona de oferta",
+        "espacio_pct": 2.36,
+        "riesgo_pct": 6.46,
+        "relacion": 0.37,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 5,
         "total": 6,
@@ -7364,29 +7089,65 @@
           "momento": "antes de la apertura"
         }
       },
-      "fallas": [
-        "volumen"
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 616.42,
+          "techo": 633.34
+        }
       ],
-      "dist_invalidacion_pct": -6.46,
-      "dist_confirmacion_pct": 3.49
+      "salida_sugerida": []
     },
     {
       "ticker": "MRSH",
-      "subcategoria": "Seguros",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (5 de 6 condiciones) · Squeeze. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 214.99,
+        "texto": "Cierre sobre 214,99 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 202.14,
+        "texto": "Cierre bajo 202,14 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 202.14,
+        "techo": 205.43,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 207.55,
       "precio": 207.55,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 0.03,
-      "ret_5d": -0.25,
-      "fr": 88.5,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 3.58,
+      "dist_invalidacion_pct": -2.61,
       "rsi": 42.9,
-      "radar_score": 57.6,
-      "dist_max52w": -5.6,
-      "vol_rel": 0.53,
-      "marcas": [
-        "Squeeze"
-      ],
-      "apto": true,
-      "invalidacion": 202.14,
-      "confirmacion": 214.99,
+      "fr": 88.5,
+      "vol_rel": 0.56,
+      "beta": -0.01,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 207.55,
+      "max_cierre": 207.55,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 215.28,
+        "tipo": "piso de zona de oferta",
+        "espacio_pct": 3.72,
+        "riesgo_pct": 2.61,
+        "relacion": 1.43,
+        "menor_que_riesgo": false
+      },
       "checklist": {
         "cumple": 5,
         "total": 6,
@@ -7423,7 +7184,7 @@
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "53% del promedio",
+            "valor": "56% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
@@ -7440,29 +7201,65 @@
           "momento": "antes de la apertura"
         }
       },
-      "fallas": [
-        "volumen"
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 202.14,
+          "techo": 205.43
+        }
       ],
-      "dist_invalidacion_pct": -2.61,
-      "dist_confirmacion_pct": 3.58
+      "salida_sugerida": []
     },
     {
       "ticker": "PDD",
-      "subcategoria": "E-commerce",
+      "auto": true,
+      "motivo": "Agregado automáticamente al cierre del 2026-12-21: apto (5 de 6 condiciones) · Squeeze. Niveles calculados por el radar, no definidos a mano.",
+      "vigilar": [],
+      "nota": null,
+      "confirmacion": {
+        "nivel": 93.03,
+        "texto": "Cierre sobre 93,03 (resistencia más cercana o máximo de 52 semanas)."
+      },
+      "invalidacion": {
+        "nivel": 85.2,
+        "texto": "Cierre bajo 85,20 (piso de la zona de demanda)."
+      },
+      "zona": {
+        "piso": 85.2,
+        "techo": 86.3,
+        "tipo": "zona de demanda automática"
+      },
+      "fecha_alta": "2026-12-21",
+      "precio_alta": 87.74,
       "precio": 87.74,
+      "fecha_dato": "2026-12-21",
       "hoy_pct": 0.26,
-      "ret_5d": 1.93,
-      "fr": 82.7,
+      "desde_alta_pct": 0.0,
+      "dist_confirmacion_pct": 6.03,
+      "dist_invalidacion_pct": -2.89,
       "rsi": 48.1,
-      "radar_score": 46.5,
-      "dist_max52w": -30.0,
+      "fr": 82.7,
       "vol_rel": 0.68,
-      "marcas": [
-        "Squeeze"
-      ],
-      "apto": true,
-      "invalidacion": 85.2,
-      "confirmacion": 93.03,
+      "beta": 0.11,
+      "estado": "esperando",
+      "estado_etiqueta": "Esperando",
+      "estado_cierre": "esperando",
+      "ultimo_cierre_fecha": "2026-12-21",
+      "cierres_sobre_confirmacion": 0,
+      "cierres_bajo_invalidacion": 0,
+      "min_cierre": 87.74,
+      "max_cierre": 87.74,
+      "cierres_bajo_sma50": 0,
+      "toques": {},
+      "escenario_entrada": null,
+      "espacio_libre": {
+        "nivel": 89.36,
+        "tipo": "piso de zona de oferta",
+        "espacio_pct": 1.85,
+        "riesgo_pct": 2.89,
+        "relacion": 0.64,
+        "menor_que_riesgo": true
+      },
       "checklist": {
         "cumple": 5,
         "total": 6,
@@ -7516,11 +7313,310 @@
           "momento": "antes de la apertura"
         }
       },
+      "pisos": [
+        {
+          "nombre": "zona de demanda",
+          "piso": 85.2,
+          "techo": 86.3
+        }
+      ],
+      "salida_sugerida": []
+    }
+  ],
+  "candidatos": [
+    {
+      "ticker": "SONY",
+      "subcategoria": "Hardware",
+      "precio": 26.23,
+      "hoy_pct": 2.98,
+      "ret_5d": 2.3,
+      "fr": 85.6,
+      "rsi": 41.3,
+      "radar_score": 67.2,
+      "dist_max52w": -8.4,
+      "vol_rel": 1.16,
+      "marcas": [
+        "Toca zona de demanda"
+      ],
+      "apto": true,
+      "invalidacion": 25.05,
+      "confirmacion": 26.35,
+      "checklist": {
+        "cumple": 6,
+        "total": 6,
+        "items": [
+          {
+            "id": "tendencia",
+            "nombre": "Tendencia",
+            "ok": true,
+            "valor": "sobre SMA50 y +14.1% vs SMA200",
+            "lectura": "precio sobre las medias de 50 y 200 ruedas"
+          },
+          {
+            "id": "fr",
+            "nombre": "Fuerza relativa",
+            "ok": true,
+            "valor": "86",
+            "lectura": "pide 70 o más"
+          },
+          {
+            "id": "rsi",
+            "nombre": "RSI",
+            "ok": true,
+            "valor": "41",
+            "lectura": "pide entre 40 y 68"
+          },
+          {
+            "id": "caida",
+            "nombre": "Sin caída fuerte hoy",
+            "ok": true,
+            "valor": "+3.0%",
+            "lectura": "pide más de -3%"
+          },
+          {
+            "id": "volumen",
+            "nombre": "Volumen del día",
+            "ok": true,
+            "valor": "116% del promedio",
+            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
+          },
+          {
+            "id": "resultados",
+            "nombre": "Resultados trimestrales",
+            "ok": true,
+            "valor": "04/02 (en 45 días)",
+            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
+          }
+        ],
+        "resultados": {
+          "fecha": "2027-02-04",
+          "dias": 45,
+          "momento": "antes de la apertura"
+        }
+      },
+      "fallas": [],
+      "dist_invalidacion_pct": -4.5,
+      "dist_confirmacion_pct": 0.46
+    },
+    {
+      "ticker": "NUE",
+      "subcategoria": "Químicos/Otros",
+      "precio": 265.7,
+      "hoy_pct": -0.36,
+      "ret_5d": 8.51,
+      "fr": 83.0,
+      "rsi": 48.3,
+      "radar_score": 58.9,
+      "dist_max52w": -7.6,
+      "vol_rel": 1.17,
+      "marcas": [
+        "Toca zona de demanda"
+      ],
+      "apto": true,
+      "invalidacion": 253.82,
+      "confirmacion": 274.3,
+      "checklist": {
+        "cumple": 6,
+        "total": 6,
+        "items": [
+          {
+            "id": "tendencia",
+            "nombre": "Tendencia",
+            "ok": true,
+            "valor": "sobre SMA50 y +12.3% vs SMA200",
+            "lectura": "precio sobre las medias de 50 y 200 ruedas"
+          },
+          {
+            "id": "fr",
+            "nombre": "Fuerza relativa",
+            "ok": true,
+            "valor": "83",
+            "lectura": "pide 70 o más"
+          },
+          {
+            "id": "rsi",
+            "nombre": "RSI",
+            "ok": true,
+            "valor": "48",
+            "lectura": "pide entre 40 y 68"
+          },
+          {
+            "id": "caida",
+            "nombre": "Sin caída fuerte hoy",
+            "ok": true,
+            "valor": "-0.4%",
+            "lectura": "pide más de -3%"
+          },
+          {
+            "id": "volumen",
+            "nombre": "Volumen del día",
+            "ok": true,
+            "valor": "117% del promedio",
+            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
+          },
+          {
+            "id": "resultados",
+            "nombre": "Resultados trimestrales",
+            "ok": true,
+            "valor": "27/01 (en 37 días)",
+            "lectura": "pide que falten más de 5 días; reporta después del cierre"
+          }
+        ],
+        "resultados": {
+          "fecha": "2027-01-27",
+          "dias": 37,
+          "momento": "después del cierre"
+        }
+      },
+      "fallas": [],
+      "dist_invalidacion_pct": -4.47,
+      "dist_confirmacion_pct": 3.24
+    },
+    {
+      "ticker": "RACE",
+      "subcategoria": "Eléctricos/Lujo",
+      "precio": 404.47,
+      "hoy_pct": 2.17,
+      "ret_5d": 3.15,
+      "fr": 72.3,
+      "rsi": 54.5,
+      "radar_score": 58.0,
+      "dist_max52w": -7.5,
+      "vol_rel": 0.54,
+      "marcas": [
+        "Toca zona de demanda"
+      ],
+      "apto": true,
+      "invalidacion": 390.42,
+      "confirmacion": 407.54,
+      "checklist": {
+        "cumple": 5,
+        "total": 6,
+        "items": [
+          {
+            "id": "tendencia",
+            "nombre": "Tendencia",
+            "ok": true,
+            "valor": "sobre SMA50 y +7.1% vs SMA200",
+            "lectura": "precio sobre las medias de 50 y 200 ruedas"
+          },
+          {
+            "id": "fr",
+            "nombre": "Fuerza relativa",
+            "ok": true,
+            "valor": "72",
+            "lectura": "pide 70 o más"
+          },
+          {
+            "id": "rsi",
+            "nombre": "RSI",
+            "ok": true,
+            "valor": "54",
+            "lectura": "pide entre 40 y 68"
+          },
+          {
+            "id": "caida",
+            "nombre": "Sin caída fuerte hoy",
+            "ok": true,
+            "valor": "+2.2%",
+            "lectura": "pide más de -3%"
+          },
+          {
+            "id": "volumen",
+            "nombre": "Volumen del día",
+            "ok": false,
+            "valor": "54% del promedio",
+            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
+          },
+          {
+            "id": "resultados",
+            "nombre": "Resultados trimestrales",
+            "ok": true,
+            "valor": "09/02 (en 50 días)",
+            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
+          }
+        ],
+        "resultados": {
+          "fecha": "2027-02-09",
+          "dias": 50,
+          "momento": "antes de la apertura"
+        }
+      },
       "fallas": [
         "volumen"
       ],
-      "dist_invalidacion_pct": -2.89,
-      "dist_confirmacion_pct": 6.03
+      "dist_invalidacion_pct": -3.47,
+      "dist_confirmacion_pct": 0.76
+    },
+    {
+      "ticker": "XLC",
+      "subcategoria": null,
+      "precio": 115.23,
+      "hoy_pct": 1.09,
+      "ret_5d": 5.86,
+      "fr": 81.8,
+      "rsi": 60.6,
+      "radar_score": 50.3,
+      "dist_max52w": -3.4,
+      "vol_rel": 1.57,
+      "marcas": [
+        "Toca zona de demanda"
+      ],
+      "apto": true,
+      "invalidacion": 111.35,
+      "confirmacion": 115.61,
+      "checklist": {
+        "cumple": 5,
+        "total": 5,
+        "items": [
+          {
+            "id": "tendencia",
+            "nombre": "Tendencia",
+            "ok": true,
+            "valor": "sobre SMA50 y +3.9% vs SMA200",
+            "lectura": "precio sobre las medias de 50 y 200 ruedas"
+          },
+          {
+            "id": "fr",
+            "nombre": "Fuerza relativa",
+            "ok": true,
+            "valor": "82",
+            "lectura": "pide 70 o más"
+          },
+          {
+            "id": "rsi",
+            "nombre": "RSI",
+            "ok": true,
+            "valor": "61",
+            "lectura": "pide entre 40 y 68"
+          },
+          {
+            "id": "caida",
+            "nombre": "Sin caída fuerte hoy",
+            "ok": true,
+            "valor": "+1.1%",
+            "lectura": "pide más de -3%"
+          },
+          {
+            "id": "volumen",
+            "nombre": "Volumen del día",
+            "ok": true,
+            "valor": "157% del promedio",
+            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
+          },
+          {
+            "id": "resultados",
+            "nombre": "Resultados trimestrales",
+            "ok": null,
+            "valor": "sin fecha",
+            "lectura": "ETF o sin fecha cargada: verificá aparte"
+          }
+        ],
+        "resultados": null
+      },
+      "fallas": [],
+      "dist_invalidacion_pct": -3.37,
+      "dist_confirmacion_pct": 0.33
     }
   ],
   "log_candidatos_fecha": "2026-12-21",
