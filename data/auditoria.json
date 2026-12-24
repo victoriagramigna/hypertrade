@@ -1,16 +1,16 @@
 {
- "generado_utc": "2026-12-24T14:01:37.014704+00:00",
+ "generado_utc": "2026-12-24T14:31:21.685209+00:00",
  "mis_operaciones": {
   "total": {
-   "n": 71,
-   "ganadoras": 31,
-   "pct_ganadoras": 44,
-   "ganancia_prom": 12.91,
+   "n": 73,
+   "ganadoras": 33,
+   "pct_ganadoras": 45,
+   "ganancia_prom": 12.14,
    "perdida_prom": -11.69,
-   "resultado_prom": -0.95,
-   "vs_spy_prom": -0.31,
-   "dias_prom": 48.08,
-   "resultado_usd_total": -1386.87
+   "resultado_prom": -0.92,
+   "vs_spy_prom": -0.32,
+   "dias_prom": 46.82,
+   "resultado_usd_total": -1385.75
   },
   "con_alerta": {
    "n": 9,
@@ -24,15 +24,15 @@
    "resultado_usd_total": -50.67
   },
   "sin_alerta": {
-   "n": 62,
-   "ganadoras": 29,
-   "pct_ganadoras": 47,
-   "ganancia_prom": 13.62,
+   "n": 64,
+   "ganadoras": 31,
+   "pct_ganadoras": 48,
+   "ganancia_prom": 12.76,
    "perdida_prom": -13.12,
-   "resultado_prom": -0.61,
-   "vs_spy_prom": -0.1,
-   "dias_prom": 53.6,
-   "resultado_usd_total": -1336.2
+   "resultado_prom": -0.59,
+   "vs_spy_prom": -0.12,
+   "dias_prom": 51.98,
+   "resultado_usd_total": -1335.08
   },
   "por_motivo": {
    "Decisión propia": {
@@ -47,15 +47,15 @@
     "resultado_usd_total": -217.91
    },
    "Otro": {
-    "n": 35,
-    "ganadoras": 15,
-    "pct_ganadoras": 43,
-    "ganancia_prom": 22.51,
+    "n": 37,
+    "ganadoras": 17,
+    "pct_ganadoras": 46,
+    "ganancia_prom": 19.89,
     "perdida_prom": -13.54,
-    "resultado_prom": 1.91,
-    "vs_spy_prom": 3.22,
-    "dias_prom": 73,
-    "resultado_usd_total": -1055.16
+    "resultado_prom": 1.82,
+    "vs_spy_prom": 2.99,
+    "dias_prom": 69.16,
+    "resultado_usd_total": -1054.04
    },
    "Tocó el stop": {
     "n": 14,
@@ -81,6 +81,38 @@
    }
   },
   "detalle": [
+   {
+    "ticker": "MU",
+    "fecha": "2026-12-22",
+    "fechaVenta": "2026-12-24",
+    "dias": 2,
+    "precio": 771.66,
+    "precioVenta": 774.29,
+    "ret": 0.34,
+    "spy_ret": 0.91,
+    "vs_spy": -0.57,
+    "resultado_usd": 0.53,
+    "motivo": "Otro",
+    "con_alerta": false,
+    "alerta": null,
+    "radar_compra": 19.4
+   },
+   {
+    "ticker": "MU",
+    "fecha": "2026-12-22",
+    "fechaVenta": "2026-12-24",
+    "dias": 2,
+    "precio": 769.67,
+    "precioVenta": 771.14,
+    "ret": 0.19,
+    "spy_ret": 0.97,
+    "vs_spy": -0.78,
+    "resultado_usd": 0.59,
+    "motivo": "Otro",
+    "con_alerta": false,
+    "alerta": null,
+    "radar_compra": 18.9
+   },
    {
     "ticker": "NIO",
     "fecha": "2026-12-11",
@@ -1227,42 +1259,42 @@
   10,
   20
  ],
- "casos_total": 1886,
+ "casos_total": 1903,
  "casos_excluidos_sospechosos": 39,
  "resumen_señales": [
   {
    "señal": "Confluencia Alcista",
    "direccion": "alcista",
-   "casos_total": 593,
+   "casos_total": 602,
    "horizontes": {
     "5": {
-     "n": 547,
-     "pendientes": 46,
-     "aciertos": 244,
+     "n": 549,
+     "pendientes": 53,
+     "aciertos": 247,
      "pct_aciertos": 45,
      "tocaron_stop": 91,
-     "ret_prom": -1.45,
-     "vs_spy_prom": -1.15,
+     "ret_prom": -1.42,
+     "vs_spy_prom": -1.12,
      "confiable": true
     },
     "10": {
-     "n": 509,
-     "pendientes": 84,
-     "aciertos": 192,
+     "n": 517,
+     "pendientes": 85,
+     "aciertos": 196,
      "pct_aciertos": 38,
-     "tocaron_stop": 156,
-     "ret_prom": -2.68,
-     "vs_spy_prom": -1.48,
+     "tocaron_stop": 157,
+     "ret_prom": -2.63,
+     "vs_spy_prom": -1.53,
      "confiable": true
     },
     "20": {
-     "n": 417,
-     "pendientes": 176,
-     "aciertos": 150,
-     "pct_aciertos": 36,
-     "tocaron_stop": 206,
-     "ret_prom": -5.57,
-     "vs_spy_prom": -3.1,
+     "n": 427,
+     "pendientes": 175,
+     "aciertos": 158,
+     "pct_aciertos": 37,
+     "tocaron_stop": 207,
+     "ret_prom": -5.33,
+     "vs_spy_prom": -2.99,
      "confiable": true
     }
    }
@@ -1270,36 +1302,36 @@
   {
    "señal": "Recién cruzó, sin confirmar",
    "direccion": "alcista",
-   "casos_total": 449,
+   "casos_total": 450,
    "horizontes": {
     "5": {
-     "n": 399,
-     "pendientes": 50,
-     "aciertos": 201,
-     "pct_aciertos": 50,
-     "tocaron_stop": 59,
-     "ret_prom": -0.42,
-     "vs_spy_prom": 0.06,
+     "n": 408,
+     "pendientes": 42,
+     "aciertos": 209,
+     "pct_aciertos": 51,
+     "tocaron_stop": 60,
+     "ret_prom": -0.34,
+     "vs_spy_prom": 0.07,
      "confiable": true
     },
     "10": {
-     "n": 381,
-     "pendientes": 68,
-     "aciertos": 169,
-     "pct_aciertos": 44,
+     "n": 383,
+     "pendientes": 67,
+     "aciertos": 171,
+     "pct_aciertos": 45,
      "tocaron_stop": 97,
-     "ret_prom": -1.68,
-     "vs_spy_prom": -0.39,
+     "ret_prom": -1.59,
+     "vs_spy_prom": -0.34,
      "confiable": true
     },
     "20": {
-     "n": 336,
-     "pendientes": 113,
-     "aciertos": 153,
-     "pct_aciertos": 46,
-     "tocaron_stop": 149,
-     "ret_prom": -3.54,
-     "vs_spy_prom": -0.87,
+     "n": 339,
+     "pendientes": 111,
+     "aciertos": 154,
+     "pct_aciertos": 45,
+     "tocaron_stop": 151,
+     "ret_prom": -3.53,
+     "vs_spy_prom": -0.91,
      "confiable": true
     }
    }
@@ -1307,36 +1339,36 @@
   {
    "señal": "Confirmado",
    "direccion": "alcista",
-   "casos_total": 235,
+   "casos_total": 242,
    "horizontes": {
     "5": {
-     "n": 210,
-     "pendientes": 25,
-     "aciertos": 107,
-     "pct_aciertos": 51,
+     "n": 213,
+     "pendientes": 29,
+     "aciertos": 110,
+     "pct_aciertos": 52,
      "tocaron_stop": 27,
-     "ret_prom": -0.53,
-     "vs_spy_prom": -0.24,
+     "ret_prom": -0.43,
+     "vs_spy_prom": -0.19,
      "confiable": true
     },
     "10": {
-     "n": 205,
-     "pendientes": 30,
-     "aciertos": 83,
-     "pct_aciertos": 40,
+     "n": 206,
+     "pendientes": 36,
+     "aciertos": 84,
+     "pct_aciertos": 41,
      "tocaron_stop": 54,
-     "ret_prom": -1.9,
-     "vs_spy_prom": -0.95,
+     "ret_prom": -1.77,
+     "vs_spy_prom": -0.86,
      "confiable": true
     },
     "20": {
-     "n": 191,
-     "pendientes": 44,
-     "aciertos": 88,
-     "pct_aciertos": 46,
+     "n": 195,
+     "pendientes": 47,
+     "aciertos": 91,
+     "pct_aciertos": 47,
      "tocaron_stop": 89,
-     "ret_prom": -5.45,
-     "vs_spy_prom": -2.76,
+     "ret_prom": -5.16,
+     "vs_spy_prom": -2.6,
      "confiable": true
     }
    }
@@ -1347,13 +1379,13 @@
    "casos_total": 198,
    "horizontes": {
     "5": {
-     "n": 189,
-     "pendientes": 9,
-     "aciertos": 81,
-     "pct_aciertos": 43,
+     "n": 193,
+     "pendientes": 5,
+     "aciertos": 85,
+     "pct_aciertos": 44,
      "tocaron_stop": 29,
-     "ret_prom": -2.04,
-     "vs_spy_prom": -1.41,
+     "ret_prom": -1.88,
+     "vs_spy_prom": -1.32,
      "confiable": true
     },
     "10": {
@@ -1367,13 +1399,13 @@
      "confiable": true
     },
     "20": {
-     "n": 164,
-     "pendientes": 34,
+     "n": 166,
+     "pendientes": 32,
      "aciertos": 48,
      "pct_aciertos": 29,
-     "tocaron_stop": 97,
-     "ret_prom": -8.85,
-     "vs_spy_prom": -6.56,
+     "tocaron_stop": 98,
+     "ret_prom": -8.8,
+     "vs_spy_prom": -6.57,
      "confiable": true
     }
    }
@@ -1384,23 +1416,23 @@
    "casos_total": 92,
    "horizontes": {
     "5": {
-     "n": 72,
-     "pendientes": 20,
-     "aciertos": 38,
-     "pct_aciertos": 53,
+     "n": 79,
+     "pendientes": 13,
+     "aciertos": 45,
+     "pct_aciertos": 57,
      "tocaron_stop": 14,
-     "ret_prom": -0.34,
-     "vs_spy_prom": -0.87,
+     "ret_prom": 0.06,
+     "vs_spy_prom": -0.67,
      "confiable": true
     },
     "10": {
-     "n": 63,
-     "pendientes": 29,
+     "n": 64,
+     "pendientes": 28,
      "aciertos": 28,
      "pct_aciertos": 44,
      "tocaron_stop": 18,
-     "ret_prom": -0.78,
-     "vs_spy_prom": 0.59,
+     "ret_prom": -0.83,
+     "vs_spy_prom": 0.45,
      "confiable": true
     },
     "20": {
@@ -1416,50 +1448,13 @@
    }
   },
   {
-   "señal": "Rompió piso (SMA200)",
-   "direccion": "bajista",
-   "casos_total": 88,
-   "horizontes": {
-    "5": {
-     "n": 85,
-     "pendientes": 3,
-     "aciertos": 50,
-     "pct_aciertos": 59,
-     "tocaron_stop": 11,
-     "ret_prom": -1.47,
-     "vs_spy_prom": -1.57,
-     "confiable": true
-    },
-    "10": {
-     "n": 78,
-     "pendientes": 10,
-     "aciertos": 39,
-     "pct_aciertos": 50,
-     "tocaron_stop": 20,
-     "ret_prom": -2.34,
-     "vs_spy_prom": -1.4,
-     "confiable": true
-    },
-    "20": {
-     "n": 75,
-     "pendientes": 13,
-     "aciertos": 40,
-     "pct_aciertos": 53,
-     "tocaron_stop": 33,
-     "ret_prom": -3.86,
-     "vs_spy_prom": -1.83,
-     "confiable": true
-    }
-   }
-  },
-  {
    "señal": "Sacudón, sin definición clara",
    "direccion": "alcista",
-   "casos_total": 86,
+   "casos_total": 87,
    "horizontes": {
     "5": {
      "n": 84,
-     "pendientes": 2,
+     "pendientes": 3,
      "aciertos": 41,
      "pct_aciertos": 49,
      "tocaron_stop": 11,
@@ -1469,7 +1464,7 @@
     },
     "10": {
      "n": 81,
-     "pendientes": 5,
+     "pendientes": 6,
      "aciertos": 35,
      "pct_aciertos": 43,
      "tocaron_stop": 26,
@@ -1479,7 +1474,7 @@
     },
     "20": {
      "n": 78,
-     "pendientes": 8,
+     "pendientes": 9,
      "aciertos": 36,
      "pct_aciertos": 46,
      "tocaron_stop": 37,
@@ -1490,28 +1485,65 @@
    }
   },
   {
+   "señal": "Rompió piso (SMA200)",
+   "direccion": "bajista",
+   "casos_total": 87,
+   "horizontes": {
+    "5": {
+     "n": 85,
+     "pendientes": 2,
+     "aciertos": 49,
+     "pct_aciertos": 58,
+     "tocaron_stop": 11,
+     "ret_prom": -1.37,
+     "vs_spy_prom": -1.52,
+     "confiable": true
+    },
+    "10": {
+     "n": 80,
+     "pendientes": 7,
+     "aciertos": 39,
+     "pct_aciertos": 49,
+     "tocaron_stop": 21,
+     "ret_prom": -2.06,
+     "vs_spy_prom": -1.41,
+     "confiable": true
+    },
+    "20": {
+     "n": 75,
+     "pendientes": 12,
+     "aciertos": 40,
+     "pct_aciertos": 53,
+     "tocaron_stop": 33,
+     "ret_prom": -3.86,
+     "vs_spy_prom": -1.83,
+     "confiable": true
+    }
+   }
+  },
+  {
    "señal": "Líder apoyando en soporte",
    "direccion": "alcista",
    "casos_total": 84,
    "horizontes": {
     "5": {
-     "n": 83,
-     "pendientes": 1,
-     "aciertos": 31,
-     "pct_aciertos": 37,
+     "n": 84,
+     "pendientes": 0,
+     "aciertos": 32,
+     "pct_aciertos": 38,
      "tocaron_stop": 20,
-     "ret_prom": -1.99,
-     "vs_spy_prom": -2.2,
+     "ret_prom": -1.94,
+     "vs_spy_prom": -2.18,
      "confiable": true
     },
     "10": {
-     "n": 74,
-     "pendientes": 10,
-     "aciertos": 24,
-     "pct_aciertos": 32,
+     "n": 75,
+     "pendientes": 9,
+     "aciertos": 25,
+     "pct_aciertos": 33,
      "tocaron_stop": 34,
-     "ret_prom": -3.4,
-     "vs_spy_prom": -2.79,
+     "ret_prom": -3.08,
+     "vs_spy_prom": -2.55,
      "confiable": true
     },
     "20": {
@@ -1552,13 +1584,13 @@
      "confiable": true
     },
     "20": {
-     "n": 32,
-     "pendientes": 9,
+     "n": 33,
+     "pendientes": 8,
      "aciertos": 7,
-     "pct_aciertos": 22,
-     "tocaron_stop": 16,
-     "ret_prom": -6.61,
-     "vs_spy_prom": -4.29,
+     "pct_aciertos": 21,
+     "tocaron_stop": 17,
+     "ret_prom": -6.67,
+     "vs_spy_prom": -4.52,
      "confiable": true
     }
    }
@@ -1635,18 +1667,18 @@
  "por_mes": [
   {
    "mes": "2026-12",
-   "casos": 401,
+   "casos": 418,
    "5": {
-    "n": 241,
-    "pct_aciertos": 39,
-    "ret_a_favor_prom": -1.43,
-    "vs_spy_prom": -0.87
+    "n": 267,
+    "pct_aciertos": 44,
+    "ret_a_favor_prom": -0.89,
+    "vs_spy_prom": -0.64
    },
    "10": {
-    "n": 148,
-    "pct_aciertos": 30,
-    "ret_a_favor_prom": -3.1,
-    "vs_spy_prom": -1.11
+    "n": 163,
+    "pct_aciertos": 32,
+    "ret_a_favor_prom": -2.45,
+    "vs_spy_prom": -0.93
    },
    "20": {
     "n": 0
@@ -1668,10 +1700,10 @@
     "vs_spy_prom": -0.49
    },
    "20": {
-    "n": 335,
-    "pct_aciertos": 35,
-    "ret_a_favor_prom": -2.61,
-    "vs_spy_prom": -0.74
+    "n": 355,
+    "pct_aciertos": 36,
+    "ret_a_favor_prom": -2.3,
+    "vs_spy_prom": -0.72
    }
   },
   {
@@ -1757,7 +1789,7 @@
   },
   {
    "franja": "40-59 Cauteloso",
-   "casos": 373,
+   "casos": 392,
    "5": {
     "n": 373,
     "pct_aciertos": 41,
@@ -1779,114 +1811,114 @@
   },
   {
    "franja": "0-39 Desfavorable",
-   "casos": 518,
+   "casos": 517,
    "5": {
-    "n": 382,
-    "pct_aciertos": 49,
-    "ret_prom": -0.46,
-    "vs_spy_prom": -0.86
+    "n": 401,
+    "pct_aciertos": 52,
+    "ret_prom": -0.23,
+    "vs_spy_prom": -0.73
    },
    "10": {
-    "n": 306,
-    "pct_aciertos": 39,
-    "ret_prom": -1.44,
-    "vs_spy_prom": -0.12
+    "n": 318,
+    "pct_aciertos": 40,
+    "ret_prom": -1.13,
+    "vs_spy_prom": -0.06
    },
    "20": {
-    "n": 131,
-    "pct_aciertos": 43,
-    "ret_prom": 0.05,
-    "vs_spy_prom": 0.39
+    "n": 151,
+    "pct_aciertos": 45,
+    "ret_prom": 0.43,
+    "vs_spy_prom": 0.3
    }
   }
  ],
  "por_cuidados": [
   {
    "grupo": "Sin puntos de cuidado",
-   "casos": 559,
+   "casos": 567,
    "5": {
-    "n": 505,
-    "pct_aciertos": 48,
-    "ret_prom": -0.94,
-    "vs_spy_prom": -0.84
+    "n": 517,
+    "pct_aciertos": 49,
+    "ret_prom": -0.81,
+    "vs_spy_prom": -0.78
    },
    "10": {
-    "n": 471,
-    "pct_aciertos": 45,
-    "ret_prom": -2.01,
-    "vs_spy_prom": -0.72
+    "n": 474,
+    "pct_aciertos": 46,
+    "ret_prom": -1.95,
+    "vs_spy_prom": -0.71
    },
    "20": {
-    "n": 407,
+    "n": 414,
     "pct_aciertos": 38,
-    "ret_prom": -5.68,
-    "vs_spy_prom": -3.17
+    "ret_prom": -5.58,
+    "vs_spy_prom": -3.16
    }
   },
   {
    "grupo": "Con 1 o más",
-   "casos": 1116,
+   "casos": 1126,
    "5": {
-    "n": 1014,
-    "pct_aciertos": 47,
-    "ret_prom": -1.31,
-    "vs_spy_prom": -0.94
+    "n": 1028,
+    "pct_aciertos": 48,
+    "ret_prom": -1.23,
+    "vs_spy_prom": -0.9
    },
    "10": {
-    "n": 963,
-    "pct_aciertos": 38,
-    "ret_prom": -2.9,
-    "vs_spy_prom": -1.59
+    "n": 973,
+    "pct_aciertos": 39,
+    "ret_prom": -2.81,
+    "vs_spy_prom": -1.56
    },
    "20": {
-    "n": 829,
+    "n": 842,
     "pct_aciertos": 40,
-    "ret_prom": -5.62,
-    "vs_spy_prom": -2.95
+    "ret_prom": -5.46,
+    "vs_spy_prom": -2.89
    }
   },
   {
    "grupo": "· SMA50 bajando",
-   "casos": 595,
+   "casos": 604,
    "5": {
-    "n": 532,
-    "pct_aciertos": 50,
-    "ret_prom": -1.2,
-    "vs_spy_prom": -0.54
+    "n": 542,
+    "pct_aciertos": 51,
+    "ret_prom": -1.12,
+    "vs_spy_prom": -0.52
    },
    "10": {
-    "n": 514,
+    "n": 518,
     "pct_aciertos": 39,
-    "ret_prom": -2.86,
-    "vs_spy_prom": -1.2
+    "ret_prom": -2.71,
+    "vs_spy_prom": -1.1
    },
    "20": {
-    "n": 437,
+    "n": 444,
     "pct_aciertos": 43,
-    "ret_prom": -4.71,
-    "vs_spy_prom": -1.71
+    "ret_prom": -4.57,
+    "vs_spy_prom": -1.67
    }
   },
   {
    "grupo": "· Debajo de SMA200",
-   "casos": 323,
+   "casos": 328,
    "5": {
-    "n": 275,
-    "pct_aciertos": 47,
-    "ret_prom": -1.08,
-    "vs_spy_prom": -0.8
+    "n": 283,
+    "pct_aciertos": 48,
+    "ret_prom": -0.96,
+    "vs_spy_prom": -0.77
    },
    "10": {
-    "n": 261,
-    "pct_aciertos": 43,
-    "ret_prom": -2.49,
-    "vs_spy_prom": -1.17
+    "n": 264,
+    "pct_aciertos": 44,
+    "ret_prom": -2.26,
+    "vs_spy_prom": -1.02
    },
    "20": {
-    "n": 222,
+    "n": 228,
     "pct_aciertos": 47,
-    "ret_prom": -3.55,
-    "vs_spy_prom": -1.09
+    "ret_prom": -3.29,
+    "vs_spy_prom": -0.98
    }
   },
   {
@@ -1905,32 +1937,32 @@
     "vs_spy_prom": -1.79
    },
    "20": {
-    "n": 20,
-    "pct_aciertos": 35,
-    "ret_prom": -5.38,
-    "vs_spy_prom": -2.45
+    "n": 21,
+    "pct_aciertos": 38,
+    "ret_prom": -4.93,
+    "vs_spy_prom": -2.3
    }
   },
   {
    "grupo": "· Techo AVWAP",
-   "casos": 533,
+   "casos": 537,
    "5": {
-    "n": 487,
-    "pct_aciertos": 47,
-    "ret_prom": -1.26,
-    "vs_spy_prom": -0.91
+    "n": 491,
+    "pct_aciertos": 48,
+    "ret_prom": -1.21,
+    "vs_spy_prom": -0.87
    },
    "10": {
-    "n": 455,
-    "pct_aciertos": 37,
-    "ret_prom": -2.29,
-    "vs_spy_prom": -1.15
+    "n": 462,
+    "pct_aciertos": 38,
+    "ret_prom": -2.22,
+    "vs_spy_prom": -1.17
    },
    "20": {
-    "n": 379,
-    "pct_aciertos": 39,
-    "ret_prom": -5.1,
-    "vs_spy_prom": -2.47
+    "n": 387,
+    "pct_aciertos": 40,
+    "ret_prom": -4.87,
+    "vs_spy_prom": -2.36
    }
   },
   {
@@ -1965,10 +1997,10 @@
     "vs_spy_prom": -1.94
    },
    "10": {
-    "n": 83,
-    "pct_aciertos": 43,
-    "ret_prom": -3.03,
-    "vs_spy_prom": -1.37
+    "n": 85,
+    "pct_aciertos": 42,
+    "ret_prom": -3.04,
+    "vs_spy_prom": -1.55
    },
    "20": {
     "n": 82,
@@ -1981,68 +2013,68 @@
  "por_tendencia_semanal": [
   {
    "grupo": "🟢 A favor (RSI y MACD semanal alcistas)",
-   "casos": 665,
+   "casos": 672,
    "5": {
-    "n": 610,
-    "pct_aciertos": 49,
-    "ret_prom": -0.7,
-    "vs_spy_prom": -0.53
-   },
-   "10": {
-    "n": 574,
-    "pct_aciertos": 44,
-    "ret_prom": -1.8,
+    "n": 618,
+    "pct_aciertos": 50,
+    "ret_prom": -0.63,
     "vs_spy_prom": -0.51
    },
+   "10": {
+    "n": 582,
+    "pct_aciertos": 44,
+    "ret_prom": -1.75,
+    "vs_spy_prom": -0.55
+   },
    "20": {
-    "n": 516,
+    "n": 524,
     "pct_aciertos": 39,
-    "ret_prom": -5.64,
-    "vs_spy_prom": -3.09
+    "ret_prom": -5.52,
+    "vs_spy_prom": -3.05
    }
   },
   {
    "grupo": "🟡 Mixta (RSI y MACD semanal en desacuerdo)",
-   "casos": 473,
+   "casos": 476,
    "5": {
-    "n": 441,
+    "n": 443,
     "pct_aciertos": 44,
-    "ret_prom": -1.76,
-    "vs_spy_prom": -1.36
+    "ret_prom": -1.72,
+    "vs_spy_prom": -1.32
    },
    "10": {
-    "n": 421,
-    "pct_aciertos": 35,
-    "ret_prom": -3.59,
-    "vs_spy_prom": -2.22
+    "n": 422,
+    "pct_aciertos": 36,
+    "ret_prom": -3.55,
+    "vs_spy_prom": -2.19
    },
    "20": {
-    "n": 360,
+    "n": 363,
     "pct_aciertos": 38,
-    "ret_prom": -5.95,
-    "vs_spy_prom": -2.97
+    "ret_prom": -5.91,
+    "vs_spy_prom": -2.99
    }
   },
   {
    "grupo": "🔴 En contra (RSI y MACD semanal bajistas)",
-   "casos": 406,
+   "casos": 414,
    "5": {
-    "n": 357,
-    "pct_aciertos": 50,
-    "ret_prom": -1.47,
-    "vs_spy_prom": -0.98
+    "n": 366,
+    "pct_aciertos": 51,
+    "ret_prom": -1.34,
+    "vs_spy_prom": -0.93
    },
    "10": {
-    "n": 337,
+    "n": 340,
     "pct_aciertos": 39,
-    "ret_prom": -3.57,
-    "vs_spy_prom": -2.08
+    "ret_prom": -3.38,
+    "vs_spy_prom": -1.96
    },
    "20": {
-    "n": 271,
-    "pct_aciertos": 38,
-    "ret_prom": -6.42,
-    "vs_spy_prom": -3.72
+    "n": 280,
+    "pct_aciertos": 39,
+    "ret_prom": -6.06,
+    "vs_spy_prom": -3.55
    }
   }
  ],
@@ -2175,6 +2207,340 @@
    "r20": null
   },
   {
+   "ticker": "JMIA",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 4.6,
+   "radar_score": 53.9,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando",
+    "bajo_sma200"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "TEN",
+   "fecha": "2026-12-24",
+   "señal": "Recién cruzó, sin confirmar",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 47.55,
+   "radar_score": 68.7,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando",
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "GEV",
+   "fecha": "2026-12-24",
+   "señal": "Sacudón, sin definición clara",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 811.55,
+   "radar_score": 52.4,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando",
+    "bajo_sma200"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "ISRG",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 438.6,
+   "radar_score": 60.8,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "SBUX",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 105.7,
+   "radar_score": 74.6,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "ABBV",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 291.05,
+   "radar_score": 58.6,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "mixta",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "ABT",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 107.15,
+   "radar_score": 51.5,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "AEG",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "MANTENER",
+   "precio_entrada": 8.65,
+   "radar_score": 43.5,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "UL",
+   "fecha": "2026-12-24",
+   "señal": "Confirmado",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 65.4,
+   "radar_score": 52.9,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "ABNB",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 185.05,
+   "radar_score": 80.8,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "AAPL",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 343.41,
+   "radar_score": 51.1,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando",
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "mixta",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "KO",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 93.89,
+   "radar_score": 73.4,
+   "regimen_score": 46,
+   "cuidados": [
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "mixta",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "USO",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 136.04,
+   "radar_score": 57.4,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "UL",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 65.4,
+   "radar_score": 52.9,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "AIG",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 76.77,
+   "radar_score": 50.2,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando"
+   ],
+   "tendencia_semanal": "mixta",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "HD",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 331.08,
+   "radar_score": 43.0,
+   "regimen_score": 46,
+   "cuidados": [],
+   "tendencia_semanal": "favor",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "XLI",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 168.58,
+   "radar_score": 46.2,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando",
+    "bajo_sma200",
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "BX",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 114.34,
+   "radar_score": 37.6,
+   "regimen_score": 46,
+   "cuidados": [
+    "bajo_sma200"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
+   "ticker": "EWJ",
+   "fecha": "2026-12-24",
+   "señal": "Confluencia Alcista",
+   "direccion": "alcista",
+   "recomendacion": "COMPRA",
+   "precio_entrada": 89.65,
+   "radar_score": 36.3,
+   "regimen_score": 46,
+   "cuidados": [
+    "sma50_bajando",
+    "bajo_sma200",
+    "techo_avwap"
+   ],
+   "tendencia_semanal": "contra",
+   "ruedas_transcurridas": 0,
+   "r5": null,
+   "r10": null,
+   "r20": null
+  },
+  {
    "ticker": "CAH",
    "fecha": "2026-12-23",
    "señal": "Confluencia Alcista",
@@ -2185,7 +2551,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2201,7 +2567,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2217,7 +2583,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2235,7 +2601,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2253,7 +2619,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2272,7 +2638,7 @@
     "extendida"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2288,7 +2654,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2306,7 +2672,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2322,7 +2688,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2338,7 +2704,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2354,7 +2720,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2372,7 +2738,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2392,7 +2758,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 0,
+   "ruedas_transcurridas": 1,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2410,7 +2776,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2429,7 +2795,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2445,7 +2811,7 @@
    "regimen_score": 21,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2463,7 +2829,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2482,7 +2848,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2500,7 +2866,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2518,7 +2884,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2537,7 +2903,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2555,7 +2921,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2573,7 +2939,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2589,7 +2955,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2605,7 +2971,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2624,7 +2990,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2643,7 +3009,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2662,7 +3028,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2678,7 +3044,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2697,7 +3063,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2716,7 +3082,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 1,
+   "ruedas_transcurridas": 2,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2735,7 +3101,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2751,7 +3117,7 @@
    "regimen_score": 30,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2770,7 +3136,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2789,7 +3155,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2807,7 +3173,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2823,7 +3189,7 @@
    "regimen_score": 30,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2842,7 +3208,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2861,7 +3227,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2879,7 +3245,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2895,7 +3261,7 @@
    "regimen_score": 30,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2911,7 +3277,7 @@
    "regimen_score": 30,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2929,7 +3295,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2949,7 +3315,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2965,7 +3331,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -2984,7 +3350,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3000,7 +3366,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3016,7 +3382,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3034,7 +3400,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3053,7 +3419,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3069,7 +3435,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3087,7 +3453,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3106,7 +3472,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3124,7 +3490,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3142,7 +3508,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3161,7 +3527,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3180,7 +3546,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3198,7 +3564,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3217,7 +3583,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3233,7 +3599,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 2,
+   "ruedas_transcurridas": 3,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3251,7 +3617,7 @@
     "techo_avwap_volumen"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3267,7 +3633,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3283,7 +3649,7 @@
    "regimen_score": 10,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3299,7 +3665,7 @@
    "regimen_score": 10,
    "cuidados": [],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3319,7 +3685,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3338,7 +3704,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3354,7 +3720,7 @@
    "regimen_score": 10,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3373,7 +3739,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3391,7 +3757,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3409,7 +3775,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3427,7 +3793,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3443,7 +3809,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3459,7 +3825,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3478,7 +3844,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3494,7 +3860,7 @@
    "regimen_score": 13,
    "cuidados": [],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3512,7 +3878,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3531,7 +3897,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3550,7 +3916,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3566,7 +3932,7 @@
    "regimen_score": 13,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3584,7 +3950,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3602,7 +3968,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3620,7 +3986,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3638,7 +4004,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3654,7 +4020,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3670,7 +4036,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3688,7 +4054,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3704,7 +4070,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3720,7 +4086,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3736,7 +4102,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3754,7 +4120,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3773,7 +4139,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3792,7 +4158,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3810,7 +4176,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3828,7 +4194,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3846,7 +4212,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3866,7 +4232,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3885,7 +4251,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3904,7 +4270,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3920,7 +4286,7 @@
    "regimen_score": 18,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3938,7 +4304,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3954,7 +4320,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3973,7 +4339,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -3992,7 +4358,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4011,7 +4377,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4027,7 +4393,7 @@
    "regimen_score": 18,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4046,7 +4412,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4065,7 +4431,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4081,7 +4447,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4097,7 +4463,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4116,7 +4482,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4132,7 +4498,7 @@
    "regimen_score": 16,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4151,7 +4517,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4170,7 +4536,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4189,7 +4555,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4205,7 +4571,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4224,7 +4590,7 @@
     "techo_avwap_volumen"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4242,7 +4608,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4258,7 +4624,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4276,7 +4642,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4292,7 +4658,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4308,7 +4674,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4326,7 +4692,7 @@
     "techo_avwap_volumen"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4345,7 +4711,7 @@
     "techo_avwap_volumen"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4364,7 +4730,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4380,7 +4746,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 3,
+   "ruedas_transcurridas": 4,
    "r5": null,
    "r10": null,
    "r20": null
@@ -4398,8 +4764,12 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 5.09,
+   "spy5": 2.86,
+   "vs_spy5": 2.23,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4417,8 +4787,12 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 1.29,
+   "spy5": 2.86,
+   "vs_spy5": -1.57,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4433,8 +4807,12 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 3.82,
+   "spy5": 2.86,
+   "vs_spy5": 0.96,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4449,8 +4827,12 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 2.56,
+   "spy5": 2.86,
+   "vs_spy5": -0.3,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4465,8 +4847,12 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 13.12,
+   "spy5": 2.86,
+   "vs_spy5": 10.26,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4481,8 +4867,12 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 1.4,
+   "spy5": 2.86,
+   "vs_spy5": -1.46,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4497,8 +4887,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 0.06,
+   "spy5": 2.86,
+   "vs_spy5": -2.8,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4513,8 +4907,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 10.59,
+   "spy5": 2.86,
+   "vs_spy5": 7.73,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4529,8 +4927,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 6.03,
+   "spy5": 2.86,
+   "vs_spy5": 3.17,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4547,8 +4949,12 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 8.45,
+   "spy5": 2.86,
+   "vs_spy5": 5.59,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4563,8 +4969,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 1.84,
+   "spy5": 2.86,
+   "vs_spy5": -1.02,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4579,8 +4989,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 0.74,
+   "spy5": 2.86,
+   "vs_spy5": -2.12,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4595,8 +5009,12 @@
    "regimen_score": 9,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 4.04,
+   "spy5": 2.86,
+   "vs_spy5": 1.18,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4613,8 +5031,12 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 2.87,
+   "spy5": 2.86,
+   "vs_spy5": 0.01,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4632,8 +5054,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 3.21,
+   "spy5": 2.86,
+   "vs_spy5": 0.35,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4650,8 +5076,12 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 7.54,
+   "spy5": 2.86,
+   "vs_spy5": 4.68,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4666,8 +5096,12 @@
    "regimen_score": 9,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 3.45,
+   "spy5": 2.86,
+   "vs_spy5": 0.59,
+   "acierto5": false,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4684,8 +5118,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 4.97,
+   "spy5": 2.86,
+   "vs_spy5": 2.11,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4703,8 +5141,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 3.46,
+   "spy5": 2.86,
+   "vs_spy5": 0.6,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4722,8 +5164,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 8.33,
+   "spy5": 2.86,
+   "vs_spy5": 5.47,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4740,8 +5186,12 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 1.44,
+   "spy5": 2.86,
+   "vs_spy5": -1.42,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4759,8 +5209,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 9.23,
+   "spy5": 2.86,
+   "vs_spy5": 6.37,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4775,8 +5229,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 8.31,
+   "spy5": 2.86,
+   "vs_spy5": 5.45,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4794,8 +5252,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": -11.14,
+   "spy5": 2.86,
+   "vs_spy5": -14.0,
+   "acierto5": false,
+   "stop5": true,
    "r10": null,
    "r20": null
   },
@@ -4810,8 +5272,12 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 2.2,
+   "spy5": 2.86,
+   "vs_spy5": -0.66,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4829,8 +5295,12 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 1.99,
+   "spy5": 2.86,
+   "vs_spy5": -0.87,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4848,8 +5318,12 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 4.9,
+   "spy5": 2.86,
+   "vs_spy5": 2.04,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4866,8 +5340,12 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 4,
-   "r5": null,
+   "ruedas_transcurridas": 5,
+   "r5": 7.93,
+   "spy5": 2.86,
+   "vs_spy5": 5.07,
+   "acierto5": true,
+   "stop5": false,
    "r10": null,
    "r20": null
   },
@@ -4884,7 +5362,7 @@
     "techo_avwap_volumen"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 5.15,
    "spy5": 5.84,
    "vs_spy5": -0.69,
@@ -4906,7 +5384,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 10.71,
    "spy5": 5.84,
    "vs_spy5": 4.87,
@@ -4928,7 +5406,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 6.06,
    "spy5": 5.84,
    "vs_spy5": 0.22,
@@ -4948,7 +5426,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 3.64,
    "spy5": 5.84,
    "vs_spy5": -2.2,
@@ -4970,7 +5448,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 0.47,
    "spy5": 5.84,
    "vs_spy5": -5.37,
@@ -4992,7 +5470,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 8.92,
    "spy5": 5.84,
    "vs_spy5": 3.08,
@@ -5014,7 +5492,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 15.15,
    "spy5": 5.84,
    "vs_spy5": 9.31,
@@ -5034,7 +5512,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 3.6,
    "spy5": 5.84,
    "vs_spy5": -2.24,
@@ -5054,7 +5532,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 1.94,
    "spy5": 5.84,
    "vs_spy5": -3.9,
@@ -5074,7 +5552,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 3.6,
    "spy5": 5.84,
    "vs_spy5": -2.24,
@@ -5094,7 +5572,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 3.3,
    "spy5": 5.84,
    "vs_spy5": -2.54,
@@ -5117,7 +5595,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 8.58,
    "spy5": 5.84,
    "vs_spy5": 2.74,
@@ -5139,7 +5617,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 1.1,
    "spy5": 5.84,
    "vs_spy5": -4.74,
@@ -5159,7 +5637,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 2.42,
    "spy5": 5.84,
    "vs_spy5": -3.42,
@@ -5179,7 +5657,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 5.86,
    "spy5": 5.84,
    "vs_spy5": 0.02,
@@ -5201,7 +5679,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 1.13,
    "spy5": 5.84,
    "vs_spy5": -4.71,
@@ -5223,33 +5701,11 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 4.74,
    "spy5": 5.84,
    "vs_spy5": -1.1,
    "acierto5": true,
-   "stop5": false,
-   "r10": null,
-   "r20": null
-  },
-  {
-   "ticker": "FMX",
-   "fecha": "2026-12-16",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 122.5,
-   "radar_score": 48.7,
-   "regimen_score": 8,
-   "cuidados": [
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 5,
-   "r5": -0.9,
-   "spy5": 5.84,
-   "vs_spy5": -6.74,
-   "acierto5": false,
    "stop5": false,
    "r10": null,
    "r20": null
@@ -5265,7 +5721,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 3.49,
    "spy5": 5.84,
    "vs_spy5": -2.35,
@@ -5288,7 +5744,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 2.73,
    "spy5": 5.84,
    "vs_spy5": -3.11,
@@ -5311,7 +5767,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 13.07,
    "spy5": 5.84,
    "vs_spy5": 7.23,
@@ -5331,7 +5787,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 5,
+   "ruedas_transcurridas": 6,
    "r5": 2.04,
    "spy5": 5.84,
    "vs_spy5": -3.8,
@@ -5351,7 +5807,7 @@
    "regimen_score": 14,
    "cuidados": [],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 4.48,
    "spy5": 6.17,
    "vs_spy5": -1.69,
@@ -5373,7 +5829,7 @@
     "rsi_alto"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 0.83,
    "spy5": 6.17,
    "vs_spy5": -5.34,
@@ -5395,7 +5851,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 6.02,
    "spy5": 6.17,
    "vs_spy5": -0.15,
@@ -5418,7 +5874,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": -0.57,
    "spy5": 6.17,
    "vs_spy5": -6.74,
@@ -5441,7 +5897,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": -1.94,
    "spy5": 6.17,
    "vs_spy5": -8.11,
@@ -5461,7 +5917,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 4.53,
    "spy5": 6.17,
    "vs_spy5": -1.64,
@@ -5481,7 +5937,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 0.32,
    "spy5": 6.17,
    "vs_spy5": -5.85,
@@ -5501,7 +5957,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 2.93,
    "spy5": 6.17,
    "vs_spy5": -3.24,
@@ -5521,7 +5977,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 2.33,
    "spy5": 6.17,
    "vs_spy5": -3.84,
@@ -5541,7 +5997,7 @@
    "regimen_score": 8,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": -3.04,
    "spy5": 6.17,
    "vs_spy5": -9.21,
@@ -5563,7 +6019,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 3.99,
    "spy5": 6.17,
    "vs_spy5": -2.18,
@@ -5583,7 +6039,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": -1.25,
    "spy5": 6.17,
    "vs_spy5": -7.42,
@@ -5605,7 +6061,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": 10.29,
    "spy5": 6.17,
    "vs_spy5": 4.12,
@@ -5627,7 +6083,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 6,
+   "ruedas_transcurridas": 7,
    "r5": -2.88,
    "spy5": 6.17,
    "vs_spy5": -9.05,
@@ -5651,7 +6107,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 3.97,
    "spy5": 5.22,
    "vs_spy5": -1.25,
@@ -5674,7 +6130,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 0.63,
    "spy5": 5.22,
    "vs_spy5": -4.59,
@@ -5694,7 +6150,7 @@
    "regimen_score": 17,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 0.5,
    "spy5": 5.22,
    "vs_spy5": -4.72,
@@ -5714,7 +6170,7 @@
    "regimen_score": 17,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 2.19,
    "spy5": 5.22,
    "vs_spy5": -3.03,
@@ -5737,7 +6193,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 4.05,
    "spy5": 5.22,
    "vs_spy5": -1.17,
@@ -5757,7 +6213,7 @@
    "regimen_score": 18,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -2.18,
    "spy5": 5.22,
    "vs_spy5": -7.4,
@@ -5777,7 +6233,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -9.34,
    "spy5": 5.22,
    "vs_spy5": -14.56,
@@ -5797,7 +6253,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -0.79,
    "spy5": 5.22,
    "vs_spy5": -6.01,
@@ -5819,7 +6275,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -1.11,
    "spy5": 5.22,
    "vs_spy5": -6.33,
@@ -5842,7 +6298,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -1.39,
    "spy5": 5.22,
    "vs_spy5": -6.61,
@@ -5862,7 +6318,7 @@
    "regimen_score": 16,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -1.83,
    "spy5": 5.22,
    "vs_spy5": -7.05,
@@ -5882,7 +6338,7 @@
    "regimen_score": 17,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -1.83,
    "spy5": 5.22,
    "vs_spy5": -7.05,
@@ -5902,7 +6358,7 @@
    "regimen_score": 15,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": -4.71,
    "spy5": 5.22,
    "vs_spy5": -9.93,
@@ -5924,7 +6380,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 7.14,
    "spy5": 5.22,
    "vs_spy5": 1.92,
@@ -5944,7 +6400,7 @@
    "regimen_score": 14,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 7,
+   "ruedas_transcurridas": 8,
    "r5": 8.86,
    "spy5": 5.22,
    "vs_spy5": 3.64,
@@ -5966,7 +6422,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -5.36,
    "spy5": 3.47,
    "vs_spy5": -8.83,
@@ -5988,7 +6444,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -9.87,
    "spy5": 3.47,
    "vs_spy5": -13.34,
@@ -6010,7 +6466,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -0.96,
    "spy5": 3.47,
    "vs_spy5": -4.43,
@@ -6030,7 +6486,7 @@
    "regimen_score": 14,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 3.82,
    "spy5": 3.47,
    "vs_spy5": 0.35,
@@ -6050,7 +6506,7 @@
    "regimen_score": 14,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -0.35,
    "spy5": 3.47,
    "vs_spy5": -3.82,
@@ -6072,7 +6528,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -3.24,
    "spy5": 3.47,
    "vs_spy5": -6.71,
@@ -6094,7 +6550,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -2.29,
    "spy5": 3.47,
    "vs_spy5": -5.76,
@@ -6116,7 +6572,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -1.54,
    "spy5": 3.47,
    "vs_spy5": -5.01,
@@ -6136,7 +6592,7 @@
    "regimen_score": 14,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -1.91,
    "spy5": 3.47,
    "vs_spy5": -5.38,
@@ -6156,7 +6612,7 @@
    "regimen_score": 14,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 1.43,
    "spy5": 3.47,
    "vs_spy5": -2.04,
@@ -6176,7 +6632,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 1.43,
    "spy5": 3.47,
    "vs_spy5": -2.04,
@@ -6196,7 +6652,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -2.77,
    "spy5": 3.47,
    "vs_spy5": -6.24,
@@ -6220,7 +6676,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 4.47,
    "spy5": 3.47,
    "vs_spy5": 1.0,
@@ -6240,7 +6696,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -2.83,
    "spy5": 3.47,
    "vs_spy5": -6.3,
@@ -6262,7 +6718,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 0.89,
    "spy5": 3.47,
    "vs_spy5": -2.58,
@@ -6284,7 +6740,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -0.08,
    "spy5": 3.47,
    "vs_spy5": -3.55,
@@ -6306,7 +6762,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 19.6,
    "spy5": 3.47,
    "vs_spy5": 16.13,
@@ -6328,7 +6784,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 0.96,
    "spy5": 3.47,
    "vs_spy5": -2.51,
@@ -6348,7 +6804,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 11.77,
    "spy5": 3.47,
    "vs_spy5": 8.3,
@@ -6370,7 +6826,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -5.11,
    "spy5": 3.47,
    "vs_spy5": -8.58,
@@ -6392,7 +6848,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -0.09,
    "spy5": 3.47,
    "vs_spy5": -3.56,
@@ -6412,7 +6868,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 1.12,
    "spy5": 3.47,
    "vs_spy5": -2.35,
@@ -6432,7 +6888,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -5.99,
    "spy5": 3.47,
    "vs_spy5": -9.46,
@@ -6452,7 +6908,7 @@
    "regimen_score": 19,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -5.99,
    "spy5": 3.47,
    "vs_spy5": -9.46,
@@ -6474,7 +6930,7 @@
     "rsi_alto"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": 2.75,
    "spy5": 3.47,
    "vs_spy5": -0.72,
@@ -6496,7 +6952,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 8,
+   "ruedas_transcurridas": 9,
    "r5": -1.5,
    "spy5": 3.47,
    "vs_spy5": -4.97,
@@ -6519,13 +6975,17 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 7.01,
    "spy5": 2.22,
    "vs_spy5": 4.79,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 11.97,
+   "spy10": 5.14,
+   "vs_spy10": 6.83,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6542,13 +7002,17 @@
     "rsi_alto"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -9.43,
    "spy5": 2.22,
    "vs_spy5": -11.65,
    "acierto5": false,
    "stop5": true,
-   "r10": null,
+   "r10": -4.44,
+   "spy10": 5.14,
+   "vs_spy10": -9.58,
+   "acierto10": false,
+   "stop10": true,
    "r20": null
   },
   {
@@ -6564,13 +7028,17 @@
     "rsi_alto"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -4.63,
    "spy5": 2.22,
    "vs_spy5": -6.85,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": -2.7,
+   "spy10": 5.14,
+   "vs_spy10": -7.84,
+   "acierto10": false,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6584,13 +7052,17 @@
    "regimen_score": 25,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -0.81,
    "spy5": 2.22,
    "vs_spy5": -3.03,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": 1.4,
+   "spy10": 5.14,
+   "vs_spy10": -3.74,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6607,13 +7079,17 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 14.4,
    "spy5": 2.22,
    "vs_spy5": 12.18,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 17.75,
+   "spy10": 5.14,
+   "vs_spy10": 12.61,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6627,13 +7103,17 @@
    "regimen_score": 22,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -5.53,
    "spy5": 2.22,
    "vs_spy5": -7.75,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": -2.79,
+   "spy10": 5.14,
+   "vs_spy10": -7.93,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6649,13 +7129,17 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -1.03,
    "spy5": 2.22,
    "vs_spy5": -3.25,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": 0.79,
+   "spy10": 5.14,
+   "vs_spy10": -4.35,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6671,13 +7155,17 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -1.78,
    "spy5": 2.22,
    "vs_spy5": -4.0,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": -0.61,
+   "spy10": 5.14,
+   "vs_spy10": -5.75,
+   "acierto10": false,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6693,13 +7181,17 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -4.32,
    "spy5": 2.22,
    "vs_spy5": -6.54,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": -3.03,
+   "spy10": 5.14,
+   "vs_spy10": -8.17,
+   "acierto10": false,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6713,13 +7205,17 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -0.99,
    "spy5": 2.22,
    "vs_spy5": -3.21,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": -3.58,
+   "spy10": 5.14,
+   "vs_spy10": -8.72,
+   "acierto10": false,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6733,13 +7229,17 @@
    "regimen_score": 20,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": -3.74,
    "spy5": 2.22,
    "vs_spy5": -5.96,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 2.77,
+   "spy10": 5.14,
+   "vs_spy10": -2.37,
+   "acierto10": false,
+   "stop10": true,
    "r20": null
   },
   {
@@ -6755,13 +7255,17 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 0.37,
    "spy5": 2.22,
    "vs_spy5": -1.85,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 3.96,
+   "spy10": 5.14,
+   "vs_spy10": -1.18,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6775,13 +7279,17 @@
    "regimen_score": 18,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 7.26,
    "spy5": 2.22,
    "vs_spy5": 5.04,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 20.59,
+   "spy10": 5.14,
+   "vs_spy10": 15.45,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6795,13 +7303,17 @@
    "regimen_score": 18,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 1.27,
    "spy5": 2.22,
    "vs_spy5": -0.95,
    "acierto5": false,
    "stop5": false,
-   "r10": null,
+   "r10": 7.24,
+   "spy10": 5.14,
+   "vs_spy10": 2.1,
+   "acierto10": false,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6819,13 +7331,17 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 7.85,
    "spy5": 2.22,
    "vs_spy5": 5.63,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 10.57,
+   "spy10": 5.14,
+   "vs_spy10": 5.43,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6842,13 +7358,17 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 9,
+   "ruedas_transcurridas": 10,
    "r5": 20.35,
    "spy5": 2.22,
    "vs_spy5": 18.13,
    "acierto5": true,
    "stop5": false,
-   "r10": null,
+   "r10": 23.87,
+   "spy10": 5.14,
+   "vs_spy10": 18.73,
+   "acierto10": true,
+   "stop10": false,
    "r20": null
   },
   {
@@ -6864,7 +7384,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -9.24,
    "spy5": -3.95,
    "vs_spy5": -5.29,
@@ -6891,7 +7411,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -5.79,
    "spy5": -3.95,
    "vs_spy5": -1.84,
@@ -6917,7 +7437,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -6.53,
    "spy5": -3.95,
    "vs_spy5": -2.58,
@@ -6941,7 +7461,7 @@
    "regimen_score": 33,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -3.52,
    "spy5": -3.95,
    "vs_spy5": 0.43,
@@ -6965,7 +7485,7 @@
    "regimen_score": 32,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -3.77,
    "spy5": -3.95,
    "vs_spy5": 0.18,
@@ -6992,7 +7512,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -1.2,
    "spy5": -3.95,
    "vs_spy5": 2.75,
@@ -7018,7 +7538,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -2.07,
    "spy5": -3.95,
    "vs_spy5": 1.88,
@@ -7044,7 +7564,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -3.16,
    "spy5": -3.95,
    "vs_spy5": 0.79,
@@ -7070,7 +7590,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -4.3,
    "spy5": -3.95,
    "vs_spy5": -0.35,
@@ -7094,7 +7614,7 @@
    "regimen_score": 32,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": 2.35,
    "spy5": -3.95,
    "vs_spy5": 6.3,
@@ -7120,7 +7640,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -7.46,
    "spy5": -3.95,
    "vs_spy5": -3.51,
@@ -7147,7 +7667,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -0.46,
    "spy5": -3.95,
    "vs_spy5": 3.49,
@@ -7175,7 +7695,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -5.73,
    "spy5": -3.95,
    "vs_spy5": -1.78,
@@ -7201,7 +7721,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -8.36,
    "spy5": -3.95,
    "vs_spy5": -4.41,
@@ -7227,7 +7747,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": 1.17,
    "spy5": -3.95,
    "vs_spy5": 5.12,
@@ -7253,7 +7773,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -5.84,
    "spy5": -3.95,
    "vs_spy5": -1.89,
@@ -7277,7 +7797,7 @@
    "regimen_score": 34,
    "cuidados": [],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -6.51,
    "spy5": -3.95,
    "vs_spy5": -2.56,
@@ -7303,7 +7823,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -4.22,
    "spy5": -3.95,
    "vs_spy5": -0.27,
@@ -7329,7 +7849,7 @@
     "sma50_bajando"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -5.95,
    "spy5": -3.95,
    "vs_spy5": -2.0,
@@ -7355,7 +7875,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -3.2,
    "spy5": -3.95,
    "vs_spy5": 0.75,
@@ -7379,7 +7899,7 @@
    "regimen_score": null,
    "cuidados": [],
    "tendencia_semanal": null,
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -9.7,
    "spy5": -3.95,
    "vs_spy5": -5.75,
@@ -7405,7 +7925,7 @@
     "bajo_sma200"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -8.09,
    "spy5": -3.95,
    "vs_spy5": -4.14,
@@ -7429,7 +7949,7 @@
    "regimen_score": 26,
    "cuidados": [],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -5.02,
    "spy5": -3.95,
    "vs_spy5": -1.07,
@@ -7455,7 +7975,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 10,
+   "ruedas_transcurridas": 11,
    "r5": -4.2,
    "spy5": -3.95,
    "vs_spy5": -0.25,
@@ -7481,7 +8001,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
+   "ruedas_transcurridas": 12,
    "r5": -9.54,
    "spy5": -4.94,
    "vs_spy5": -4.6,
@@ -7507,7 +8027,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
+   "ruedas_transcurridas": 12,
    "r5": -6.48,
    "spy5": -4.94,
    "vs_spy5": -1.54,
@@ -7534,7 +8054,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
+   "ruedas_transcurridas": 12,
    "r5": -14.62,
    "spy5": -4.94,
    "vs_spy5": -9.68,
@@ -7561,7 +8081,7 @@
     "rsi_alto"
    ],
    "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 11,
+   "ruedas_transcurridas": 12,
    "r5": -5.45,
    "spy5": -4.94,
    "vs_spy5": -0.51,
@@ -7587,7 +8107,7 @@
     "techo_avwap"
    ],
    "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
+   "ruedas_transcurridas": 12,
    "r5": -2.43,
    "spy5": -4.94,
    "vs_spy5": 2.51,
@@ -7597,463 +8117,6 @@
    "spy10": 0.93,
    "vs_spy10": 5.93,
    "acierto10": true,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "TEN",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 48.32,
-   "radar_score": 69.6,
-   "regimen_score": 33,
-   "cuidados": [
-    "sma50_bajando",
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": -14.84,
-   "spy5": -4.94,
-   "vs_spy5": -9.9,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -1.06,
-   "spy10": 0.93,
-   "vs_spy10": -1.99,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "HPQ",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 31.92,
-   "radar_score": 42.7,
-   "regimen_score": 33,
-   "cuidados": [
-    "sma50_bajando"
-   ],
-   "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
-   "r5": -14.35,
-   "spy5": -4.94,
-   "vs_spy5": -9.41,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -0.44,
-   "spy10": 0.93,
-   "vs_spy10": -1.37,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "SHW",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 358.28,
-   "radar_score": 73.8,
-   "regimen_score": 33,
-   "cuidados": [],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 11,
-   "r5": -6.43,
-   "spy5": -4.94,
-   "vs_spy5": -1.49,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -4.79,
-   "spy10": 0.93,
-   "vs_spy10": -5.72,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "GRMN",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 286.83,
-   "radar_score": 48.8,
-   "regimen_score": 33,
-   "cuidados": [],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": -5.51,
-   "spy5": -4.94,
-   "vs_spy5": -0.57,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -3.12,
-   "spy10": 0.93,
-   "vs_spy10": -4.05,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "CSCO",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 112.98,
-   "radar_score": 39.4,
-   "regimen_score": 33,
-   "cuidados": [
-    "sma50_bajando"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": 4.83,
-   "spy5": -4.94,
-   "vs_spy5": 9.77,
-   "acierto5": true,
-   "stop5": false,
-   "r10": 15.61,
-   "spy10": 0.93,
-   "vs_spy10": 14.68,
-   "acierto10": true,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "RSP",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 217.95,
-   "radar_score": 50.2,
-   "regimen_score": 33,
-   "cuidados": [],
-   "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
-   "r5": -5.18,
-   "spy5": -4.94,
-   "vs_spy5": -0.24,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -1.57,
-   "spy10": 0.93,
-   "vs_spy10": -2.5,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "TTE",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 88.16,
-   "radar_score": 60.6,
-   "regimen_score": 33,
-   "cuidados": [
-    "sma50_bajando",
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": -10.13,
-   "spy5": -4.94,
-   "vs_spy5": -5.19,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -4.29,
-   "spy10": 0.93,
-   "vs_spy10": -5.22,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "BX",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 120.64,
-   "radar_score": 64.0,
-   "regimen_score": 33,
-   "cuidados": [],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": -9.87,
-   "spy5": -4.94,
-   "vs_spy5": -4.93,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -5.29,
-   "spy10": 0.93,
-   "vs_spy10": -6.22,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "ERIC",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 10.48,
-   "radar_score": 60.4,
-   "regimen_score": 33,
-   "cuidados": [
-    "bajo_sma200"
-   ],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 11,
-   "r5": -6.68,
-   "spy5": -4.94,
-   "vs_spy5": -1.74,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -0.19,
-   "spy10": 0.93,
-   "vs_spy10": -1.12,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "FDX",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 312.79,
-   "radar_score": 69.0,
-   "regimen_score": 33,
-   "cuidados": [
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": -7.38,
-   "spy5": -4.94,
-   "vs_spy5": -2.44,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -2.3,
-   "spy10": 0.93,
-   "vs_spy10": -3.23,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "SNOW",
-   "fecha": "2026-12-08",
-   "señal": "Gap alcista con macrotendencia",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 303.4,
-   "radar_score": 38.6,
-   "regimen_score": 32,
-   "cuidados": [
-    "sma50_bajando"
-   ],
-   "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
-   "r5": -7.08,
-   "spy5": -4.94,
-   "vs_spy5": -2.14,
-   "acierto5": false,
-   "stop5": true,
-   "r10": -2.9,
-   "spy10": 0.93,
-   "vs_spy10": -3.83,
-   "acierto10": false,
-   "stop10": true,
-   "r20": null
-  },
-  {
-   "ticker": "HMC",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 34.26,
-   "radar_score": 68.4,
-   "regimen_score": 32,
-   "cuidados": [],
-   "tendencia_semanal": "mixta",
-   "ruedas_transcurridas": 11,
-   "r5": -0.82,
-   "spy5": -4.94,
-   "vs_spy5": 4.12,
-   "acierto5": false,
-   "stop5": false,
-   "r10": 4.26,
-   "spy10": 0.93,
-   "vs_spy10": 3.33,
-   "acierto10": true,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "VRTX",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 537.14,
-   "radar_score": 50.9,
-   "regimen_score": 32,
-   "cuidados": [],
-   "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
-   "r5": -3.22,
-   "spy5": -4.94,
-   "vs_spy5": 1.72,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -3.67,
-   "spy10": 0.93,
-   "vs_spy10": -4.6,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "ZM",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 94.17,
-   "radar_score": 45.9,
-   "regimen_score": 32,
-   "cuidados": [
-    "sma50_bajando"
-   ],
-   "tendencia_semanal": "contra",
-   "ruedas_transcurridas": 11,
-   "r5": -5.79,
-   "spy5": -4.94,
-   "vs_spy5": -0.85,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -6.73,
-   "spy10": 0.93,
-   "vs_spy10": -7.66,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "BIIB",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 299.1,
-   "radar_score": 81.3,
-   "regimen_score": 32,
-   "cuidados": [
-    "techo_avwap",
-    "extendida"
-   ],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 11,
-   "r5": -1.57,
-   "spy5": -4.94,
-   "vs_spy5": 3.37,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -0.3,
-   "spy10": 0.93,
-   "vs_spy10": -1.23,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "ABBV",
-   "fecha": "2026-12-08",
-   "señal": "Confluencia Alcista",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 290.47,
-   "radar_score": 49.8,
-   "regimen_score": 32,
-   "cuidados": [
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 11,
-   "r5": -3.42,
-   "spy5": -4.94,
-   "vs_spy5": 1.52,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -0.79,
-   "spy10": 0.93,
-   "vs_spy10": -1.72,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "ABBV",
-   "fecha": "2026-12-08",
-   "señal": "Líder apoyando en soporte",
-   "direccion": "alcista",
-   "recomendacion": "COMPRA",
-   "precio_entrada": 289.94,
-   "radar_score": 61.1,
-   "regimen_score": 32,
-   "cuidados": [
-    "techo_avwap"
-   ],
-   "tendencia_semanal": "favor",
-   "ruedas_transcurridas": 11,
-   "r5": -3.25,
-   "spy5": -4.94,
-   "vs_spy5": 1.69,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -0.61,
-   "spy10": 0.93,
-   "vs_spy10": -1.54,
-   "acierto10": false,
-   "stop10": false,
-   "r20": null
-  },
-  {
-   "ticker": "ABT",
-   "fecha": "2026-12-08",
-   "señal": "Rebote en EMA200 (experimental, solo en medición)",
-   "direccion": "alcista",
-   "recomendacion": null,
-   "precio_entrada": 108.12,
-   "radar_score": 68.5,
-   "regimen_score": null,
-   "cuidados": [],
-   "tendencia_semanal": null,
-   "ruedas_transcurridas": 11,
-   "r5": -4.32,
-   "spy5": -4.94,
-   "vs_spy5": 0.62,
-   "acierto5": false,
-   "stop5": false,
-   "r10": -1.98,
-   "spy10": 0.93,
-   "vs_spy10": -2.91,
-   "acierto10": false,
    "stop10": false,
    "r20": null
   }
@@ -8075,7 +8138,7 @@
    "verdes5": 11,
    "medidos5": 30,
    "spy5": 5.22,
-   "univ5": 4.72,
+   "univ5": 4.66,
    "top10": null,
    "top20": null
   },
@@ -8087,12 +8150,12 @@
    "verdes5": 2,
    "medidos5": 30,
    "spy5": -3.29,
-   "univ5": -3.63,
+   "univ5": -3.77,
    "top10": -0.36,
    "verdes10": 9,
    "medidos10": 30,
    "spy10": 1.76,
-   "univ10": 0.89,
+   "univ10": 0.68,
    "top20": null
   },
   {
@@ -8103,12 +8166,12 @@
    "verdes5": 17,
    "medidos5": 30,
    "spy5": -1.61,
-   "univ5": -1.23,
+   "univ5": -1.11,
    "top10": -2.47,
    "verdes10": 8,
    "medidos10": 30,
    "spy10": -4.84,
-   "univ10": -4.82,
+   "univ10": -4.83,
    "top20": null
   },
   {
@@ -8329,7 +8392,7 @@
    "verdes5": 15,
    "medidos5": 30,
    "spy5": 5.22,
-   "univ5": 4.72,
+   "univ5": 4.66,
    "top10": null,
    "top20": null
   },
@@ -8337,32 +8400,32 @@
    "semana": "2026-S50",
    "fecha": "2026-12-07",
    "n": 30,
-   "top5": -4.17,
+   "top5": -4.04,
    "verdes5": 3,
-   "medidos5": 30,
+   "medidos5": 29,
    "spy5": -3.29,
-   "univ5": -3.63,
-   "top10": -2.91,
+   "univ5": -3.77,
+   "top10": -2.8,
    "verdes10": 8,
-   "medidos10": 30,
+   "medidos10": 29,
    "spy10": 1.76,
-   "univ10": 0.89,
+   "univ10": 0.68,
    "top20": null
   },
   {
    "semana": "2026-S49",
    "fecha": "2026-11-30",
    "n": 30,
-   "top5": 0.98,
+   "top5": 1.12,
    "verdes5": 18,
-   "medidos5": 30,
+   "medidos5": 29,
    "spy5": -1.61,
-   "univ5": -1.23,
-   "top10": -2.73,
+   "univ5": -1.11,
+   "top10": -2.54,
    "verdes10": 7,
-   "medidos10": 30,
+   "medidos10": 29,
    "spy10": -4.84,
-   "univ10": -4.82,
+   "univ10": -4.83,
    "top20": null
   },
   {
@@ -8554,15 +8617,15 @@
    "5": {
     "semanas": 25,
     "top_prom": -1.44,
-    "univ_prom": -0.2,
+    "univ_prom": -0.17,
     "spy_prom": -0.02,
     "semanas_top_gana_univ": 11,
     "semanas_top_gana_spy": 8
    },
    "10": {
     "semanas": 24,
-    "top_prom": -2.0,
-    "univ_prom": -0.58,
+    "top_prom": -1.99,
+    "univ_prom": -0.52,
     "spy_prom": -0.26,
     "semanas_top_gana_univ": 11,
     "semanas_top_gana_spy": 10
@@ -8570,9 +8633,9 @@
    "20": {
     "semanas": 22,
     "top_prom": -3.88,
-    "univ_prom": -1.01,
+    "univ_prom": -0.89,
     "spy_prom": -0.53,
-    "semanas_top_gana_univ": 11,
+    "semanas_top_gana_univ": 10,
     "semanas_top_gana_spy": 10
    }
   },
