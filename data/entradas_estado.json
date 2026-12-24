@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:51:44.984200+00:00",
+  "actualizado": "2026-12-24T13:03:31.383370+00:00",
   "items": [
     {
       "ticker": "DD",
@@ -28,13 +28,13 @@
       "precio_alta": 137.93,
       "precio": 151.11,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.33,
+      "hoy_pct": 0.49,
       "desde_alta_pct": 9.56,
       "dist_confirmacion_pct": -7.1,
       "dist_invalidacion_pct": -10.56,
-      "rsi": 42.4,
-      "fr": 79.8,
-      "vol_rel": 0.7,
+      "rsi": 36.7,
+      "fr": 81.3,
+      "vol_rel": 0.71,
       "beta": 0.85,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
@@ -65,7 +65,7 @@
         "menor_que_riesgo": true
       },
       "checklist": {
-        "cumple": 5,
+        "cumple": 4,
         "total": 6,
         "items": [
           {
@@ -79,41 +79,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "80",
+            "valor": "81",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
-            "ok": true,
-            "valor": "42",
+            "ok": false,
+            "valor": "37",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.3%",
+            "valor": "+0.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "70% del promedio",
+            "valor": "71% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "antes de la apertura"
         }
       },
@@ -155,14 +155,14 @@
       "precio_alta": 270.0,
       "precio": 251.76,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.27,
+      "hoy_pct": 0.18,
       "desde_alta_pct": -6.76,
       "dist_confirmacion_pct": 10.5,
       "dist_invalidacion_pct": 0.12,
-      "rsi": 49.0,
-      "fr": 89.9,
-      "vol_rel": 0.51,
-      "beta": 0.44,
+      "rsi": 50.5,
+      "fr": 91.9,
+      "vol_rel": 0.52,
+      "beta": 0.43,
       "estado": "bajo_invalidacion",
       "estado_etiqueta": "Bajo la invalidación (intradía)",
       "estado_cierre": "invalidada",
@@ -190,48 +190,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y +17.4% vs SMA200",
+            "valor": "bajo SMA50 y +17.1% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "90",
+            "valor": "92",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "49",
+            "valor": "50",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.3%",
+            "valor": "+0.2%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "51% del promedio",
+            "valor": "52% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "02/02 (en 41 días)",
+            "valor": "02/02 (en 40 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-02",
-          "dias": 41,
+          "dias": 40,
           "momento": "antes de la apertura"
         }
       },
@@ -243,14 +243,14 @@
         },
         {
           "nombre": "media de 50 ruedas",
-          "piso": 255.83,
-          "techo": 260.99
+          "piso": 255.03,
+          "techo": 260.19
         }
       ],
       "salida_sugerida": [
         "Cerró bajo el nivel de invalidación: la idea de apoyo ya no vale.",
         "32 cierres seguidos bajo la media de 50 ruedas.",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -280,13 +280,13 @@
       "precio_alta": 210.93,
       "precio": 221.47,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.22,
+      "hoy_pct": 0.91,
       "desde_alta_pct": 5.0,
       "dist_confirmacion_pct": 3.74,
       "dist_invalidacion_pct": -6.99,
       "rsi": 40.7,
-      "fr": 82.7,
-      "vol_rel": 0.78,
+      "fr": 80.7,
+      "vol_rel": 0.83,
       "beta": 0.8,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -317,14 +317,14 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +15.1% vs SMA200",
+            "valor": "sobre SMA50 y +14.9% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "83",
+            "valor": "81",
             "lectura": "pide 70 o más"
           },
           {
@@ -338,14 +338,14 @@
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.2%",
+            "valor": "+0.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "78% del promedio",
+            "valor": "83% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
@@ -366,7 +366,7 @@
         }
       ],
       "salida_sugerida": [
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -512,14 +512,14 @@
       "precio_alta": 85.51,
       "precio": 78.12,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -1.49,
+      "hoy_pct": -0.9,
       "desde_alta_pct": -8.64,
       "dist_confirmacion_pct": 18.79,
       "dist_invalidacion_pct": -1.28,
-      "rsi": 51.5,
-      "fr": 57.3,
-      "vol_rel": 0.6,
-      "beta": 0.91,
+      "rsi": 41.9,
+      "fr": 52.2,
+      "vol_rel": 0.62,
+      "beta": 0.9,
       "estado": "en_zona",
       "estado_etiqueta": "En zona de demanda",
       "estado_cierre": "en_zona",
@@ -549,48 +549,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y +9.2% vs SMA200",
+            "valor": "bajo SMA50 y +9.0% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "57",
+            "valor": "52",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "52",
+            "valor": "42",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-1.5%",
+            "valor": "-0.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "60% del promedio",
+            "valor": "62% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "02/02 (en 41 días)",
+            "valor": "02/02 (en 40 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-02",
-          "dias": 41,
+          "dias": 40,
           "momento": "después del cierre"
         }
       },
@@ -603,7 +603,7 @@
       ],
       "salida_sugerida": [
         "16 cierres seguidos bajo la media de 50 ruedas.",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -632,13 +632,13 @@
       "precio_alta": 345.53,
       "precio": 342.43,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.12,
+      "hoy_pct": 0.26,
       "desde_alta_pct": -0.9,
       "dist_confirmacion_pct": 5.37,
       "dist_invalidacion_pct": -1.12,
-      "rsi": 42.5,
-      "fr": 77.5,
-      "vol_rel": 0.53,
+      "rsi": 45.9,
+      "fr": 72.0,
+      "vol_rel": 0.54,
       "beta": 0.52,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -680,48 +680,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y +10.1% vs SMA200",
+            "valor": "bajo SMA50 y +9.9% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "78",
+            "valor": "72",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "42",
+            "valor": "46",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.1%",
+            "valor": "+0.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "53% del promedio",
+            "valor": "54% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "28/01 (en 36 días)",
+            "valor": "28/01 (en 35 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-01-28",
-          "dias": 36,
+          "dias": 35,
           "momento": "después del cierre"
         }
       },
@@ -734,7 +734,7 @@
       ],
       "salida_sugerida": [
         "10 cierres seguidos bajo la media de 50 ruedas.",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -763,13 +763,13 @@
       "precio_alta": 27.97,
       "precio": 30.4,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -2.22,
+      "hoy_pct": -0.46,
       "desde_alta_pct": 8.69,
       "dist_confirmacion_pct": -1.12,
       "dist_invalidacion_pct": -25.46,
-      "rsi": 57.0,
-      "fr": 91.6,
-      "vol_rel": 0.7,
+      "rsi": 56.0,
+      "fr": 90.8,
+      "vol_rel": 0.69,
       "beta": 1.29,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
@@ -807,35 +807,35 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +14.1% vs SMA200",
+            "valor": "sobre SMA50 y +14.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "92",
+            "valor": "91",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "57",
+            "valor": "56",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-2.2%",
+            "valor": "-0.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "70% del promedio",
+            "valor": "69% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
@@ -885,13 +885,13 @@
       "precio_alta": 242.26,
       "precio": 153.8,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -1.0,
+      "hoy_pct": -0.58,
       "desde_alta_pct": -36.51,
       "dist_confirmacion_pct": 74.12,
       "dist_invalidacion_pct": 33.99,
-      "rsi": 12.1,
-      "fr": 14.1,
-      "vol_rel": 0.64,
+      "rsi": 14.9,
+      "fr": 8.9,
+      "vol_rel": 0.67,
       "beta": 0.53,
       "estado": "bajo_invalidacion",
       "estado_etiqueta": "Bajo la invalidación (intradía)",
@@ -920,48 +920,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y -21.2% vs SMA200",
+            "valor": "bajo SMA50 y -21.1% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "14",
+            "valor": "9",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": false,
-            "valor": "12",
+            "valor": "15",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-1.0%",
+            "valor": "-0.6%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "64% del promedio",
+            "valor": "67% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "24/02 (en 63 días)",
+            "valor": "24/02 (en 62 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-24",
-          "dias": 63,
+          "dias": 62,
           "momento": "después del cierre"
         }
       },
@@ -975,8 +975,8 @@
       "salida_sugerida": [
         "Cerró bajo el nivel de invalidación: la idea de apoyo ya no vale.",
         "36 cierres seguidos bajo la media de 50 ruedas.",
-        "La fuerza relativa cayó a 14 (menos de 50).",
-        "Lleva 57 días en la lista sin confirmar."
+        "La fuerza relativa cayó a 9 (menos de 50).",
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -989,7 +989,7 @@
       ],
       "nota": null,
       "confirmacion": {
-        "nivel": 727.05,
+        "nivel": 727.07,
         "texto": "Cierre sobre el máximo de 52 semanas (705,79, se actualiza solo)."
       },
       "invalidacion": {
@@ -1005,13 +1005,13 @@
       "precio_alta": 696.55,
       "precio": 719.78,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.25,
+      "hoy_pct": 0.24,
       "desde_alta_pct": 3.34,
       "dist_confirmacion_pct": 1.01,
       "dist_invalidacion_pct": -7.42,
-      "rsi": 56.3,
-      "fr": 89.6,
-      "vol_rel": 0.53,
+      "rsi": 59.4,
+      "fr": 90.5,
+      "vol_rel": 0.55,
       "beta": 0.75,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -1039,7 +1039,7 @@
       },
       "espacio_libre": {
         "nivel": 727.05,
-        "tipo": "maximo de 52 semanas",
+        "tipo": "techo de zona de oferta (el precio esta dentro)",
         "espacio_pct": 1.01,
         "riesgo_pct": 7.42,
         "relacion": 0.14,
@@ -1053,7 +1053,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +24.9% vs SMA200",
+            "valor": "sobre SMA50 y +24.7% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -1067,34 +1067,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "56",
+            "valor": "59",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.2%",
+            "valor": "+0.2%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "53% del promedio",
+            "valor": "55% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "28/01 (en 36 días)",
+            "valor": "28/01 (en 35 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-28",
-          "dias": 36,
+          "dias": 35,
           "momento": "antes de la apertura"
         }
       },
@@ -1106,7 +1106,7 @@
         }
       ],
       "salida_sugerida": [
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -1135,12 +1135,12 @@
       "precio_alta": 532.63,
       "precio": 460.21,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.32,
+      "hoy_pct": 0.28,
       "desde_alta_pct": -13.6,
       "dist_confirmacion_pct": 19.76,
       "dist_invalidacion_pct": 8.41,
-      "rsi": 44.4,
-      "fr": 67.4,
+      "rsi": 47.5,
+      "fr": 59.9,
       "vol_rel": 0.44,
       "beta": 0.94,
       "estado": "bajo_invalidacion",
@@ -1170,21 +1170,21 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y +2.6% vs SMA200",
+            "valor": "bajo SMA50 y +2.5% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "67",
+            "valor": "60",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "44",
+            "valor": "48",
             "lectura": "pide entre 40 y 68"
           },
           {
@@ -1205,13 +1205,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "27/01 (en 35 días)",
+            "valor": "27/01 (en 34 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-01-27",
-          "dias": 35,
+          "dias": 34,
           "momento": "después del cierre"
         }
       },
@@ -1225,7 +1225,7 @@
       "salida_sugerida": [
         "Cerró bajo el nivel de invalidación: la idea de apoyo ya no vale.",
         "27 cierres seguidos bajo la media de 50 ruedas.",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -1254,14 +1254,14 @@
       "precio_alta": 158.14,
       "precio": 161.97,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 4.05,
+      "hoy_pct": 0.28,
       "desde_alta_pct": 2.42,
       "dist_confirmacion_pct": 10.37,
       "dist_invalidacion_pct": -6.67,
-      "rsi": 34.2,
-      "fr": 83.0,
-      "vol_rel": 0.68,
-      "beta": 0.31,
+      "rsi": 36.6,
+      "fr": 79.5,
+      "vol_rel": 0.78,
+      "beta": 0.29,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -1302,48 +1302,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y +13.5% vs SMA200",
+            "valor": "bajo SMA50 y +13.4% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "83",
+            "valor": "80",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": false,
-            "valor": "34",
+            "valor": "37",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+4.0%",
+            "valor": "+0.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "68% del promedio",
+            "valor": "78% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "después del cierre"
         }
       },
@@ -1356,7 +1356,7 @@
       ],
       "salida_sugerida": [
         "8 cierres seguidos bajo la media de 50 ruedas.",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -1385,14 +1385,14 @@
       "precio_alta": 199.51,
       "precio": 252.12,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.63,
+      "hoy_pct": 1.13,
       "desde_alta_pct": 26.37,
       "dist_confirmacion_pct": -4.99,
       "dist_invalidacion_pct": -29.85,
-      "rsi": 49.7,
+      "rsi": 53.5,
       "fr": 100.0,
       "vol_rel": 0.52,
-      "beta": 1.93,
+      "beta": 1.92,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
       "estado_cierre": "confirmada",
@@ -1429,7 +1429,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +109.5% vs SMA200",
+            "valor": "sobre SMA50 y +107.8% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -1443,14 +1443,14 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "50",
+            "valor": "54",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.6%",
+            "valor": "+1.1%",
             "lectura": "pide más de -3%"
           },
           {
@@ -1464,13 +1464,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "12/02 (en 51 días)",
+            "valor": "12/02 (en 50 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-12",
-          "dias": 51,
+          "dias": 50,
           "momento": "antes de la apertura"
         }
       },
@@ -1511,13 +1511,13 @@
       "precio_alta": 181.08,
       "precio": 164.19,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.58,
+      "hoy_pct": 1.48,
       "desde_alta_pct": -9.33,
       "dist_confirmacion_pct": 18.48,
       "dist_invalidacion_pct": 3.92,
-      "rsi": 49.0,
-      "fr": 27.1,
-      "vol_rel": 0.56,
+      "rsi": 46.7,
+      "fr": 28.0,
+      "vol_rel": 0.57,
       "beta": 2.15,
       "estado": "bajo_invalidacion",
       "estado_etiqueta": "Bajo la invalidación (intradía)",
@@ -1546,48 +1546,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y -4.1% vs SMA200",
+            "valor": "bajo SMA50 y -4.2% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "27",
+            "valor": "28",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "49",
+            "valor": "47",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.6%",
+            "valor": "+1.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "56% del promedio",
+            "valor": "57% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "03/02 (en 42 días)",
+            "valor": "03/02 (en 41 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-03",
-          "dias": 42,
+          "dias": 41,
           "momento": "después del cierre"
         }
       },
@@ -1601,8 +1601,8 @@
       "salida_sugerida": [
         "Cerró bajo el nivel de invalidación: la idea de apoyo ya no vale.",
         "3 cierres seguidos bajo la media de 50 ruedas.",
-        "La fuerza relativa cayó a 27 (menos de 50).",
-        "Lleva 57 días en la lista sin confirmar."
+        "La fuerza relativa cayó a 28 (menos de 50).",
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -1631,14 +1631,14 @@
       "precio_alta": 420.14,
       "precio": 362.62,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -1.52,
+      "hoy_pct": 1.69,
       "desde_alta_pct": -13.69,
       "dist_confirmacion_pct": 16.56,
       "dist_invalidacion_pct": 5.99,
-      "rsi": 54.2,
-      "fr": 35.4,
-      "vol_rel": 0.39,
-      "beta": 2.2,
+      "rsi": 49.2,
+      "fr": 64.6,
+      "vol_rel": 0.42,
+      "beta": 2.22,
       "estado": "bajo_invalidacion",
       "estado_etiqueta": "Bajo la invalidación (intradía)",
       "estado_cierre": "invalidada",
@@ -1673,41 +1673,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "35",
+            "valor": "65",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "54",
+            "valor": "49",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-1.5%",
+            "valor": "+1.7%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "39% del promedio",
+            "valor": "42% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "17/02 (en 56 días)",
+            "valor": "17/02 (en 55 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-17",
-          "dias": 56,
+          "dias": 55,
           "momento": "antes de la apertura"
         }
       },
@@ -1721,8 +1721,7 @@
       "salida_sugerida": [
         "Cerró bajo el nivel de invalidación: la idea de apoyo ya no vale.",
         "27 cierres seguidos bajo la media de 50 ruedas.",
-        "La fuerza relativa cayó a 35 (menos de 50).",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -1751,14 +1750,14 @@
       "precio_alta": 302.45,
       "precio": 338.05,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.61,
+      "hoy_pct": 0.04,
       "desde_alta_pct": 11.77,
       "dist_confirmacion_pct": -7.83,
       "dist_invalidacion_pct": -11.73,
-      "rsi": 52.7,
-      "fr": 93.1,
+      "rsi": 58.5,
+      "fr": 93.4,
       "vol_rel": 0.51,
-      "beta": 0.32,
+      "beta": 0.3,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
       "estado_cierre": "confirmada",
@@ -1797,7 +1796,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +18.3% vs SMA200",
+            "valor": "sobre SMA50 y +18.1% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -1811,14 +1810,14 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "53",
+            "valor": "58",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.6%",
+            "valor": "+0.0%",
             "lectura": "pide más de -3%"
           },
           {
@@ -1832,13 +1831,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "04/02 (en 43 días)",
+            "valor": "04/02 (en 42 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-04",
-          "dias": 43,
+          "dias": 42,
           "momento": "después del cierre"
         }
       },
@@ -1879,14 +1878,14 @@
       "precio_alta": 558.11,
       "precio": 612.74,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.26,
+      "hoy_pct": -0.97,
       "desde_alta_pct": 9.79,
       "dist_confirmacion_pct": 7.3,
       "dist_invalidacion_pct": -13.34,
-      "rsi": 40.8,
-      "fr": 94.2,
-      "vol_rel": 0.5,
-      "beta": 0.07,
+      "rsi": 43.3,
+      "fr": 92.5,
+      "vol_rel": 0.51,
+      "beta": 0.06,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -1916,48 +1915,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +18.0% vs SMA200",
+            "valor": "sobre SMA50 y +17.9% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "94",
+            "valor": "92",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "41",
+            "valor": "43",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.3%",
+            "valor": "-1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "50% del promedio",
+            "valor": "51% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "antes de la apertura"
         }
       },
@@ -1969,7 +1968,7 @@
         }
       ],
       "salida_sugerida": [
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -1998,14 +1997,14 @@
       "precio_alta": 73.29,
       "precio": 76.83,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.36,
+      "hoy_pct": 0.56,
       "desde_alta_pct": 4.83,
       "dist_confirmacion_pct": 4.53,
       "dist_invalidacion_pct": -4.76,
-      "rsi": 48.1,
-      "fr": 76.9,
+      "rsi": 48.9,
+      "fr": 76.7,
       "vol_rel": 0.74,
-      "beta": -0.0,
+      "beta": -0.01,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -2046,7 +2045,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +10.1% vs SMA200",
+            "valor": "sobre SMA50 y +9.9% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -2060,14 +2059,14 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "48",
+            "valor": "49",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.4%",
+            "valor": "+0.6%",
             "lectura": "pide más de -3%"
           },
           {
@@ -2081,13 +2080,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "28/01 (en 36 días)",
+            "valor": "28/01 (en 35 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-28",
-          "dias": 36,
+          "dias": 35,
           "momento": "antes de la apertura"
         }
       },
@@ -2099,7 +2098,7 @@
         }
       ],
       "salida_sugerida": [
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -2128,13 +2127,13 @@
       "precio_alta": 65.21,
       "precio": 65.38,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.79,
+      "hoy_pct": 0.93,
       "desde_alta_pct": 0.26,
       "dist_confirmacion_pct": 11.79,
       "dist_invalidacion_pct": -0.58,
-      "rsi": 48.2,
-      "fr": 72.3,
-      "vol_rel": 0.76,
+      "rsi": 47.5,
+      "fr": 69.7,
+      "vol_rel": 0.78,
       "beta": -0.15,
       "estado": "en_zona",
       "estado_etiqueta": "En zona de demanda",
@@ -2158,7 +2157,7 @@
         "menor_que_riesgo": false
       },
       "checklist": {
-        "cumple": 5,
+        "cumple": 4,
         "total": 6,
         "items": [
           {
@@ -2171,8 +2170,8 @@
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "72",
+            "ok": false,
+            "valor": "70",
             "lectura": "pide 70 o más"
           },
           {
@@ -2186,27 +2185,27 @@
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.8%",
+            "valor": "+0.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "76% del promedio",
+            "valor": "78% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "11/02 (en 50 días)",
+            "valor": "11/02 (en 49 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-11",
-          "dias": 50,
+          "dias": 49,
           "momento": "antes de la apertura"
         }
       },
@@ -2218,7 +2217,7 @@
         }
       ],
       "salida_sugerida": [
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -2247,13 +2246,13 @@
       "precio_alta": 98.28,
       "precio": 88.43,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.77,
+      "hoy_pct": 0.68,
       "desde_alta_pct": -10.02,
       "dist_confirmacion_pct": 16.49,
       "dist_invalidacion_pct": 0.19,
-      "rsi": 47.4,
-      "fr": 64.6,
-      "vol_rel": 0.45,
+      "rsi": 44.5,
+      "fr": 57.6,
+      "vol_rel": 0.48,
       "beta": 1.12,
       "estado": "bajo_invalidacion",
       "estado_etiqueta": "Bajo la invalidación (intradía)",
@@ -2289,41 +2288,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "65",
+            "valor": "58",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "47",
+            "valor": "44",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.8%",
+            "valor": "+0.7%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "45% del promedio",
+            "valor": "48% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "25/02 (en 64 días)",
+            "valor": "25/02 (en 63 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-25",
-          "dias": 64,
+          "dias": 63,
           "momento": "después del cierre"
         }
       },
@@ -2337,7 +2336,7 @@
       "salida_sugerida": [
         "Cerró bajo el nivel de invalidación: la idea de apoyo ya no vale.",
         "11 cierres seguidos bajo la media de 50 ruedas.",
-        "Lleva 57 días en la lista sin confirmar."
+        "Lleva 58 días en la lista sin confirmar."
       ]
     },
     {
@@ -2363,14 +2362,14 @@
       "precio_alta": 429.56,
       "precio": 440.76,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.86,
+      "hoy_pct": 0.46,
       "desde_alta_pct": 2.61,
       "dist_confirmacion_pct": 0.15,
       "dist_invalidacion_pct": -5.42,
-      "rsi": 56.5,
-      "fr": 93.7,
+      "rsi": 59.4,
+      "fr": 92.8,
       "vol_rel": 0.58,
-      "beta": 0.45,
+      "beta": 0.44,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -2411,28 +2410,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +22.6% vs SMA200",
+            "valor": "sobre SMA50 y +22.4% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "94",
+            "valor": "93",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "56",
+            "valor": "59",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.9%",
+            "valor": "+0.5%",
             "lectura": "pide más de -3%"
           },
           {
@@ -2446,13 +2445,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "26/01 (en 34 días)",
+            "valor": "26/01 (en 33 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-01-26",
-          "dias": 34,
+          "dias": 33,
           "momento": "después del cierre"
         }
       },
@@ -2488,14 +2487,14 @@
       "precio_alta": 466.52,
       "precio": 473.88,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.8,
+      "hoy_pct": 1.48,
       "desde_alta_pct": 1.58,
       "dist_confirmacion_pct": 1.55,
       "dist_invalidacion_pct": -4.51,
-      "rsi": 43.2,
-      "fr": 92.2,
-      "vol_rel": 0.59,
-      "beta": 0.44,
+      "rsi": 47.2,
+      "fr": 89.6,
+      "vol_rel": 0.64,
+      "beta": 0.45,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -2536,48 +2535,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +21.6% vs SMA200",
+            "valor": "sobre SMA50 y +21.4% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "92",
+            "valor": "90",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "43",
+            "valor": "47",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.8%",
+            "valor": "+1.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "59% del promedio",
+            "valor": "64% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "02/02 (en 41 días)",
+            "valor": "02/02 (en 40 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-02",
-          "dias": 41,
+          "dias": 40,
           "momento": "después del cierre"
         }
       },
@@ -2613,14 +2612,14 @@
       "precio_alta": 268.85,
       "precio": 278.11,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.94,
+      "hoy_pct": 0.98,
       "desde_alta_pct": 3.44,
       "dist_confirmacion_pct": 2.94,
       "dist_invalidacion_pct": -7.77,
-      "rsi": 67.5,
-      "fr": 88.8,
-      "vol_rel": 0.59,
-      "beta": -0.03,
+      "rsi": 69.1,
+      "fr": 89.3,
+      "vol_rel": 0.61,
+      "beta": -0.04,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -2654,14 +2653,14 @@
         "menor_que_riesgo": true
       },
       "checklist": {
-        "cumple": 5,
+        "cumple": 4,
         "total": 6,
         "items": [
           {
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +20.4% vs SMA200",
+            "valor": "sobre SMA50 y +20.3% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -2674,35 +2673,35 @@
           {
             "id": "rsi",
             "nombre": "RSI",
-            "ok": true,
-            "valor": "68",
+            "ok": false,
+            "valor": "69",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.9%",
+            "valor": "+1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "59% del promedio",
+            "valor": "61% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "04/02 (en 43 días)",
+            "valor": "04/02 (en 42 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-04",
-          "dias": 43,
+          "dias": 42,
           "momento": "antes de la apertura"
         }
       },
@@ -2738,14 +2737,14 @@
       "precio_alta": 180.46,
       "precio": 183.6,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.85,
+      "hoy_pct": -0.55,
       "desde_alta_pct": 1.74,
       "dist_confirmacion_pct": 3.63,
       "dist_invalidacion_pct": -2.17,
-      "rsi": 49.1,
-      "fr": 90.8,
+      "rsi": 51.9,
+      "fr": 90.2,
       "vol_rel": 0.49,
-      "beta": 0.68,
+      "beta": 0.67,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -2775,28 +2774,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +17.6% vs SMA200",
+            "valor": "sobre SMA50 y +17.4% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "91",
+            "valor": "90",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "49",
+            "valor": "52",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.8%",
+            "valor": "-0.6%",
             "lectura": "pide más de -3%"
           },
           {
@@ -2810,13 +2809,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "11/02 (en 50 días)",
+            "valor": "11/02 (en 49 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-11",
-          "dias": 50,
+          "dias": 49,
           "momento": "después del cierre"
         }
       },
@@ -2852,13 +2851,13 @@
       "precio_alta": 10.72,
       "precio": 13.15,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -1.79,
+      "hoy_pct": 0.46,
       "desde_alta_pct": 22.67,
       "dist_confirmacion_pct": 3.35,
       "dist_invalidacion_pct": -23.5,
-      "rsi": 73.7,
+      "rsi": 72.1,
       "fr": 99.1,
-      "vol_rel": 1.17,
+      "vol_rel": 1.16,
       "beta": 1.89,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -2889,7 +2888,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +64.6% vs SMA200",
+            "valor": "sobre SMA50 y +63.6% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -2903,34 +2902,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": false,
-            "valor": "74",
+            "valor": "72",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-1.8%",
+            "valor": "+0.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": true,
-            "valor": "117% del promedio",
+            "valor": "116% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "08/04 (en 106 días)",
+            "valor": "08/04 (en 105 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-04-08",
-          "dias": 106,
+          "dias": 105,
           "momento": "antes de la apertura"
         }
       },
@@ -2966,12 +2965,12 @@
       "precio_alta": 268.08,
       "precio": 280.08,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.48,
+      "hoy_pct": -0.24,
       "desde_alta_pct": 4.48,
       "dist_confirmacion_pct": 9.77,
       "dist_invalidacion_pct": -9.38,
-      "rsi": 66.2,
-      "fr": 92.8,
+      "rsi": 54.3,
+      "fr": 91.6,
       "vol_rel": 0.4,
       "beta": 0.67,
       "estado": "esperando",
@@ -3003,28 +3002,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +15.2% vs SMA200",
+            "valor": "sobre SMA50 y +15.1% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "93",
+            "valor": "92",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "66",
+            "valor": "54",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.5%",
+            "valor": "-0.2%",
             "lectura": "pide más de -3%"
           },
           {
@@ -3038,13 +3037,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "27/01 (en 35 días)",
+            "valor": "27/01 (en 34 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-01-27",
-          "dias": 35,
+          "dias": 34,
           "momento": "después del cierre"
         }
       },
@@ -3080,14 +3079,14 @@
       "precio_alta": 252.4,
       "precio": 262.81,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.84,
+      "hoy_pct": 1.61,
       "desde_alta_pct": 4.12,
       "dist_confirmacion_pct": -1.74,
       "dist_invalidacion_pct": -4.55,
-      "rsi": 77.5,
-      "fr": 87.0,
-      "vol_rel": 0.63,
-      "beta": 0.12,
+      "rsi": 72.9,
+      "fr": 87.9,
+      "vol_rel": 0.72,
+      "beta": 0.11,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
       "estado_cierre": "confirmada",
@@ -3126,48 +3125,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +16.2% vs SMA200",
+            "valor": "sobre SMA50 y +16.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "87",
+            "valor": "88",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": false,
-            "valor": "78",
+            "valor": "73",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.8%",
+            "valor": "+1.6%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "63% del promedio",
+            "valor": "72% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "después del cierre"
         }
       },
@@ -3203,13 +3202,13 @@
       "precio_alta": 37.03,
       "precio": 36.82,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.35,
+      "hoy_pct": 0.03,
       "desde_alta_pct": -0.57,
       "dist_confirmacion_pct": 3.59,
       "dist_invalidacion_pct": -3.48,
-      "rsi": 45.2,
-      "fr": 93.9,
-      "vol_rel": 0.47,
+      "rsi": 51.7,
+      "fr": 93.7,
+      "vol_rel": 0.49,
       "beta": -0.1,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -3238,7 +3237,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +25.4% vs SMA200",
+            "valor": "sobre SMA50 y +25.2% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -3252,34 +3251,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "45",
+            "valor": "52",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.3%",
+            "valor": "+0.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "47% del promedio",
+            "valor": "49% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "14/01 (en 22 días)",
+            "valor": "14/01 (en 21 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-14",
-          "dias": 22,
+          "dias": 21,
           "momento": "antes de la apertura"
         }
       },
@@ -3315,13 +3314,13 @@
       "precio_alta": 27.74,
       "precio": 28.23,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -1.16,
+      "hoy_pct": -0.14,
       "desde_alta_pct": 1.77,
       "dist_confirmacion_pct": 30.11,
       "dist_invalidacion_pct": -3.37,
-      "rsi": 47.2,
-      "fr": 85.9,
-      "vol_rel": 0.4,
+      "rsi": 53.3,
+      "fr": 85.3,
+      "vol_rel": 0.42,
       "beta": -0.13,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -3357,41 +3356,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "86",
+            "valor": "85",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "47",
+            "valor": "53",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-1.2%",
+            "valor": "-0.1%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "40% del promedio",
+            "valor": "42% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "16/01 (en 24 días)",
+            "valor": "16/01 (en 23 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-16",
-          "dias": 24,
+          "dias": 23,
           "momento": "antes de la apertura"
         }
       },
@@ -3427,13 +3426,13 @@
       "precio_alta": 173.03,
       "precio": 175.13,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.2,
+      "hoy_pct": 0.68,
       "desde_alta_pct": 1.21,
       "dist_confirmacion_pct": 1.78,
       "dist_invalidacion_pct": -2.56,
-      "rsi": 52.6,
-      "fr": 88.2,
-      "vol_rel": 0.72,
+      "rsi": 49.9,
+      "fr": 88.5,
+      "vol_rel": 0.73,
       "beta": -0.02,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -3475,7 +3474,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +16.6% vs SMA200",
+            "valor": "sobre SMA50 y +16.5% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -3489,34 +3488,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "53",
+            "valor": "50",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.2%",
+            "valor": "+0.7%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "72% del promedio",
+            "valor": "73% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "22/01 (en 30 días)",
+            "valor": "22/01 (en 29 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-22",
-          "dias": 30,
+          "dias": 29,
           "momento": "antes de la apertura"
         }
       },
@@ -3552,14 +3551,14 @@
       "precio_alta": 554.59,
       "precio": 564.58,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.78,
+      "hoy_pct": -0.31,
       "desde_alta_pct": 1.8,
       "dist_confirmacion_pct": 0.16,
       "dist_invalidacion_pct": -5.62,
-      "rsi": 54.0,
+      "rsi": 50.2,
       "fr": 95.4,
-      "vol_rel": 0.63,
-      "beta": 0.16,
+      "vol_rel": 0.64,
+      "beta": 0.15,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -3587,7 +3586,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +23.9% vs SMA200",
+            "valor": "sobre SMA50 y +23.8% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -3601,34 +3600,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "54",
+            "valor": "50",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.8%",
+            "valor": "-0.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "63% del promedio",
+            "valor": "64% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "después del cierre"
         }
       },
@@ -3664,14 +3663,14 @@
       "precio_alta": 43.54,
       "precio": 44.64,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.59,
+      "hoy_pct": 0.9,
       "desde_alta_pct": 2.53,
       "dist_confirmacion_pct": 1.57,
       "dist_invalidacion_pct": -5.02,
-      "rsi": 67.6,
-      "fr": 70.0,
-      "vol_rel": 0.72,
-      "beta": 0.33,
+      "rsi": 66.7,
+      "fr": 68.6,
+      "vol_rel": 0.74,
+      "beta": 0.32,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -3692,7 +3691,7 @@
         "menor_que_riesgo": true
       },
       "checklist": {
-        "cumple": 4,
+        "cumple": 3,
         "total": 5,
         "items": [
           {
@@ -3705,29 +3704,29 @@
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "70",
+            "ok": false,
+            "valor": "69",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "68",
+            "valor": "67",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.6%",
+            "valor": "+0.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "72% del promedio",
+            "valor": "74% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
@@ -3772,13 +3771,13 @@
       "precio_alta": 308.4,
       "precio": 312.5,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.54,
+      "hoy_pct": 0.04,
       "desde_alta_pct": 1.33,
       "dist_confirmacion_pct": 1.54,
       "dist_invalidacion_pct": -3.78,
-      "rsi": 47.0,
-      "fr": 95.1,
-      "vol_rel": 0.81,
+      "rsi": 49.1,
+      "fr": 94.2,
+      "vol_rel": 0.82,
       "beta": -0.05,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -3820,48 +3819,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +24.2% vs SMA200",
+            "valor": "sobre SMA50 y +24.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "95",
+            "valor": "94",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "47",
+            "valor": "49",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.5%",
+            "valor": "+0.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "81% del promedio",
+            "valor": "82% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "27/01 (en 35 días)",
+            "valor": "27/01 (en 34 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-27",
-          "dias": 35,
+          "dias": 34,
           "momento": "antes de la apertura"
         }
       },
@@ -3897,14 +3896,14 @@
       "precio_alta": 294.4,
       "precio": 300.63,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.09,
+      "hoy_pct": 0.82,
       "desde_alta_pct": 2.12,
       "dist_confirmacion_pct": 3.4,
       "dist_invalidacion_pct": -12.9,
-      "rsi": 72.4,
-      "fr": 97.4,
+      "rsi": 41.1,
+      "fr": 96.5,
       "vol_rel": 0.52,
-      "beta": 0.41,
+      "beta": 0.4,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -3938,35 +3937,35 @@
         "menor_que_riesgo": true
       },
       "checklist": {
-        "cumple": 4,
+        "cumple": 5,
         "total": 6,
         "items": [
           {
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +38.6% vs SMA200",
+            "valor": "sobre SMA50 y +38.3% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "97",
+            "valor": "96",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
-            "ok": false,
-            "valor": "72",
+            "ok": true,
+            "valor": "41",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.1%",
+            "valor": "+0.8%",
             "lectura": "pide más de -3%"
           },
           {
@@ -3980,13 +3979,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "04/02 (en 43 días)",
+            "valor": "04/02 (en 42 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-04",
-          "dias": 43,
+          "dias": 42,
           "momento": "antes de la apertura"
         }
       },
@@ -4022,13 +4021,13 @@
       "precio_alta": 196.61,
       "precio": 209.39,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.94,
+      "hoy_pct": 1.23,
       "desde_alta_pct": 6.5,
       "dist_confirmacion_pct": 0.18,
       "dist_invalidacion_pct": -10.69,
-      "rsi": 58.7,
-      "fr": 82.4,
-      "vol_rel": 0.67,
+      "rsi": 56.3,
+      "fr": 84.1,
+      "vol_rel": 0.68,
       "beta": 0.39,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -4064,41 +4063,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "82",
+            "valor": "84",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "59",
+            "valor": "56",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.9%",
+            "valor": "+1.2%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "67% del promedio",
+            "valor": "68% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "26/01 (en 34 días)",
+            "valor": "26/01 (en 33 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-26",
-          "dias": 34,
+          "dias": 33,
           "momento": "antes de la apertura"
         }
       },
@@ -4134,13 +4133,13 @@
       "precio_alta": 231.17,
       "precio": 236.64,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.78,
+      "hoy_pct": -0.16,
       "desde_alta_pct": 2.37,
       "dist_confirmacion_pct": 0.63,
       "dist_invalidacion_pct": -7.07,
-      "rsi": 58.9,
+      "rsi": 59.9,
       "fr": 83.6,
-      "vol_rel": 0.54,
+      "vol_rel": 0.68,
       "beta": 0.67,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -4154,11 +4153,11 @@
       "toques": {},
       "escenario_entrada": null,
       "espacio_libre": {
-        "nivel": 241.35,
+        "nivel": 240.95,
         "tipo": "maximo de 52 semanas",
-        "espacio_pct": 1.99,
+        "espacio_pct": 1.82,
         "riesgo_pct": 7.07,
-        "relacion": 0.28,
+        "relacion": 0.26,
         "menor_que_riesgo": true
       },
       "checklist": {
@@ -4169,7 +4168,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +16.6% vs SMA200",
+            "valor": "sobre SMA50 y +16.7% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -4183,34 +4182,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "59",
+            "valor": "60",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.8%",
+            "valor": "-0.2%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "54% del promedio",
+            "valor": "68% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "27/01 (en 35 días)",
+            "valor": "27/01 (en 34 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-27",
-          "dias": 35,
+          "dias": 34,
           "momento": "antes de la apertura"
         }
       },
@@ -4246,14 +4245,14 @@
       "precio_alta": 126.22,
       "precio": 134.94,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 3.22,
+      "hoy_pct": 2.11,
       "desde_alta_pct": 6.91,
       "dist_confirmacion_pct": -0.41,
       "dist_invalidacion_pct": -8.94,
-      "rsi": 61.4,
-      "fr": 96.5,
-      "vol_rel": 0.75,
-      "beta": 0.38,
+      "rsi": 65.9,
+      "fr": 96.0,
+      "vol_rel": 0.82,
+      "beta": 0.37,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
       "estado_cierre": "confirmada",
@@ -4275,9 +4274,9 @@
         "precio_ok": 134.94
       },
       "espacio_libre": {
-        "nivel": 135.43,
+        "nivel": 135.44,
         "tipo": "maximo de 52 semanas",
-        "espacio_pct": 0.36,
+        "espacio_pct": 0.37,
         "riesgo_pct": 8.94,
         "relacion": 0.04,
         "menor_que_riesgo": true
@@ -4290,7 +4289,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +27.9% vs SMA200",
+            "valor": "sobre SMA50 y +27.7% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -4304,34 +4303,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "61",
+            "valor": "66",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+3.2%",
+            "valor": "+2.1%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "75% del promedio",
+            "valor": "82% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "01/02 (en 40 días)",
+            "valor": "01/02 (en 39 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-01",
-          "dias": 40,
+          "dias": 39,
           "momento": "antes de la apertura"
         }
       },
@@ -4367,14 +4366,14 @@
       "precio_alta": 259.43,
       "precio": 273.24,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.34,
+      "hoy_pct": 0.15,
       "desde_alta_pct": 5.32,
       "dist_confirmacion_pct": 0.77,
       "dist_invalidacion_pct": -12.23,
-      "rsi": 60.4,
-      "fr": 85.6,
+      "rsi": 65.0,
+      "fr": 86.7,
       "vol_rel": 0.54,
-      "beta": 1.09,
+      "beta": 1.07,
       "estado": "en_zona",
       "estado_etiqueta": "En zona de demanda",
       "estado_cierre": "en_zona",
@@ -4404,28 +4403,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +9.2% vs SMA200",
+            "valor": "sobre SMA50 y +9.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "86",
+            "valor": "87",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "60",
+            "valor": "65",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.3%",
+            "valor": "+0.1%",
             "lectura": "pide más de -3%"
           },
           {
@@ -4439,13 +4438,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "04/02 (en 43 días)",
+            "valor": "04/02 (en 42 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-04",
-          "dias": 43,
+          "dias": 42,
           "momento": "después del cierre"
         }
       },
@@ -4481,14 +4480,14 @@
       "precio_alta": 279.68,
       "precio": 284.84,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.17,
+      "hoy_pct": 0.33,
       "desde_alta_pct": 1.84,
       "dist_confirmacion_pct": 16.86,
       "dist_invalidacion_pct": -7.96,
-      "rsi": 60.4,
+      "rsi": 56.9,
       "fr": 83.3,
-      "vol_rel": 0.55,
-      "beta": 0.08,
+      "vol_rel": 0.56,
+      "beta": 0.07,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -4530,34 +4529,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "60",
+            "valor": "57",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.2%",
+            "valor": "+0.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "55% del promedio",
+            "valor": "56% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "11/02 (en 50 días)",
+            "valor": "11/02 (en 49 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-11",
-          "dias": 50,
+          "dias": 49,
           "momento": "antes de la apertura"
         }
       },
@@ -4593,13 +4592,13 @@
       "precio_alta": 301.94,
       "precio": 304.65,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.42,
+      "hoy_pct": 0.62,
       "desde_alta_pct": 0.9,
       "dist_confirmacion_pct": 4.4,
       "dist_invalidacion_pct": -3.82,
-      "rsi": 43.6,
-      "fr": 74.1,
-      "vol_rel": 0.66,
+      "rsi": 41.1,
+      "fr": 71.5,
+      "vol_rel": 0.67,
       "beta": 0.57,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -4635,41 +4634,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "74",
+            "valor": "72",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "44",
+            "valor": "41",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.4%",
+            "valor": "+0.6%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "66% del promedio",
+            "valor": "67% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "antes de la apertura"
         }
       },
@@ -4705,14 +4704,14 @@
       "precio_alta": 80.64,
       "precio": 79.55,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.06,
+      "hoy_pct": -1.41,
       "desde_alta_pct": -1.35,
       "dist_confirmacion_pct": 9.47,
       "dist_invalidacion_pct": -6.79,
-      "rsi": 47.8,
-      "fr": 97.7,
+      "rsi": 54.4,
+      "fr": 97.4,
       "vol_rel": 0.57,
-      "beta": 0.11,
+      "beta": 0.09,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -4740,28 +4739,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": false,
-            "valor": "bajo SMA50 y +32.2% vs SMA200",
+            "valor": "bajo SMA50 y +31.9% vs SMA200",
             "lectura": "no está sobre las dos medias"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "98",
+            "valor": "97",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "48",
+            "valor": "54",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.1%",
+            "valor": "-1.4%",
             "lectura": "pide más de -3%"
           },
           {
@@ -4775,13 +4774,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "16/03 (en 83 días)",
+            "valor": "16/03 (en 82 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-03-16",
-          "dias": 83,
+          "dias": 82,
           "momento": "después del cierre"
         }
       },
@@ -4817,13 +4816,13 @@
       "precio_alta": 601.16,
       "precio": 620.56,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.76,
+      "hoy_pct": 0.95,
       "desde_alta_pct": 3.23,
       "dist_confirmacion_pct": 1.6,
       "dist_invalidacion_pct": -8.16,
-      "rsi": 55.7,
-      "fr": 90.2,
-      "vol_rel": 0.52,
+      "rsi": 51.0,
+      "fr": 91.1,
+      "vol_rel": 0.54,
       "beta": 0.22,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -4859,41 +4858,41 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "90",
+            "valor": "91",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "56",
+            "valor": "51",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.8%",
+            "valor": "+0.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "52% del promedio",
+            "valor": "54% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "26/01 (en 34 días)",
+            "valor": "26/01 (en 33 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-26",
-          "dias": 34,
+          "dias": 33,
           "momento": "antes de la apertura"
         }
       },
@@ -4929,14 +4928,14 @@
       "precio_alta": 576.92,
       "precio": 585.42,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.33,
+      "hoy_pct": 0.21,
       "desde_alta_pct": 1.47,
       "dist_confirmacion_pct": 0.11,
       "dist_invalidacion_pct": -8.92,
-      "rsi": 56.6,
+      "rsi": 57.8,
       "fr": 85.0,
-      "vol_rel": 0.59,
-      "beta": 0.25,
+      "vol_rel": 0.6,
+      "beta": 0.24,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -4964,7 +4963,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +14.7% vs SMA200",
+            "valor": "sobre SMA50 y +14.6% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -4978,34 +4977,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "57",
+            "valor": "58",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.3%",
+            "valor": "+0.2%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "59% del promedio",
+            "valor": "60% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "01/03 (en 68 días)",
+            "valor": "01/03 (en 67 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-03-01",
-          "dias": 68,
+          "dias": 67,
           "momento": "antes de la apertura"
         }
       },
@@ -5041,14 +5040,14 @@
       "precio_alta": 117.67,
       "precio": 118.39,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.72,
+      "hoy_pct": 0.26,
       "desde_alta_pct": 0.61,
       "dist_confirmacion_pct": 0.99,
       "dist_invalidacion_pct": -5.37,
-      "rsi": 41.3,
-      "fr": 66.6,
-      "vol_rel": 0.7,
-      "beta": 0.86,
+      "rsi": 42.9,
+      "fr": 66.3,
+      "vol_rel": 0.72,
+      "beta": 0.85,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -5083,28 +5082,28 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": false,
-            "valor": "67",
+            "valor": "66",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "41",
+            "valor": "43",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.7%",
+            "valor": "+0.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "70% del promedio",
+            "valor": "72% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
@@ -5149,14 +5148,14 @@
       "precio_alta": 185.43,
       "precio": 185.48,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.13,
+      "hoy_pct": 0.34,
       "desde_alta_pct": 0.03,
       "dist_confirmacion_pct": 5.71,
       "dist_invalidacion_pct": -4.35,
-      "rsi": 39.6,
-      "fr": 76.4,
-      "vol_rel": 0.53,
-      "beta": 0.73,
+      "rsi": 41.1,
+      "fr": 78.7,
+      "vol_rel": 0.55,
+      "beta": 0.72,
       "estado": "en_zona",
       "estado_etiqueta": "En zona de demanda",
       "estado_cierre": "en_zona",
@@ -5179,55 +5178,55 @@
         "menor_que_riesgo": true
       },
       "checklist": {
-        "cumple": 4,
+        "cumple": 5,
         "total": 6,
         "items": [
           {
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +13.1% vs SMA200",
+            "valor": "sobre SMA50 y +13.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "76",
+            "valor": "79",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
-            "ok": false,
-            "valor": "40",
+            "ok": true,
+            "valor": "41",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.1%",
+            "valor": "+0.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "53% del promedio",
+            "valor": "55% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "19/01 (en 27 días)",
+            "valor": "19/01 (en 26 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-19",
-          "dias": 27,
+          "dias": 26,
           "momento": "antes de la apertura"
         }
       },
@@ -5263,13 +5262,13 @@
       "precio_alta": 461.33,
       "precio": 468.76,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.72,
+      "hoy_pct": 0.43,
       "desde_alta_pct": 1.61,
       "dist_confirmacion_pct": 0.73,
       "dist_invalidacion_pct": -6.69,
-      "rsi": 50.4,
-      "fr": 89.0,
-      "vol_rel": 0.47,
+      "rsi": 54.5,
+      "fr": 88.8,
+      "vol_rel": 0.48,
       "beta": 0.46,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -5298,7 +5297,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +11.7% vs SMA200",
+            "valor": "sobre SMA50 y +11.6% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -5312,34 +5311,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "50",
+            "valor": "54",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.7%",
+            "valor": "+0.4%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "47% del promedio",
+            "valor": "48% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "antes de la apertura"
         }
       },
@@ -5375,14 +5374,14 @@
       "precio_alta": 67.71,
       "precio": 67.18,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -5.67,
+      "hoy_pct": -1.6,
       "desde_alta_pct": -0.78,
       "dist_confirmacion_pct": 6.59,
       "dist_invalidacion_pct": -14.63,
-      "rsi": 56.1,
-      "fr": 80.1,
-      "vol_rel": 0.57,
-      "beta": 2.43,
+      "rsi": 54.7,
+      "fr": 82.7,
+      "vol_rel": 0.59,
+      "beta": 2.44,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -5403,55 +5402,55 @@
         "menor_que_riesgo": false
       },
       "checklist": {
-        "cumple": 4,
+        "cumple": 5,
         "total": 6,
         "items": [
           {
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +15.4% vs SMA200",
+            "valor": "sobre SMA50 y +15.2% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "80",
+            "valor": "83",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "56",
+            "valor": "55",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
-            "ok": false,
-            "valor": "-5.7%",
+            "ok": true,
+            "valor": "-1.6%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "57% del promedio",
+            "valor": "59% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "23/02 (en 62 días)",
+            "valor": "23/02 (en 61 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-23",
-          "dias": 62,
+          "dias": 61,
           "momento": "antes de la apertura"
         }
       },
@@ -5487,14 +5486,14 @@
       "precio_alta": 91.43,
       "precio": 90.61,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.9,
+      "hoy_pct": 1.47,
       "desde_alta_pct": -0.9,
       "dist_confirmacion_pct": 3.18,
       "dist_invalidacion_pct": -13.76,
-      "rsi": 69.5,
-      "fr": 87.3,
-      "vol_rel": 0.76,
-      "beta": 0.76,
+      "rsi": 68.2,
+      "fr": 88.2,
+      "vol_rel": 0.74,
+      "beta": 0.77,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -5522,48 +5521,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +11.9% vs SMA200",
+            "valor": "sobre SMA50 y +11.8% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "87",
+            "valor": "88",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": false,
-            "valor": "70",
+            "valor": "68",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.9%",
+            "valor": "+1.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "76% del promedio",
+            "valor": "74% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "27/01 (en 35 días)",
+            "valor": "27/01 (en 34 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-27",
-          "dias": 35,
+          "dias": 34,
           "momento": "antes de la apertura"
         }
       },
@@ -5599,12 +5598,12 @@
       "precio_alta": 148.9,
       "precio": 147.92,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": -0.66,
+      "hoy_pct": -0.2,
       "desde_alta_pct": -0.66,
       "dist_confirmacion_pct": 14.08,
       "dist_invalidacion_pct": -15.97,
-      "rsi": 64.0,
-      "fr": 74.9,
+      "rsi": 64.9,
+      "fr": 81.8,
       "vol_rel": 0.65,
       "beta": 1.54,
       "estado": "esperando",
@@ -5619,11 +5618,11 @@
       "toques": {},
       "escenario_entrada": null,
       "espacio_libre": {
-        "nivel": 156.14,
+        "nivel": 155.9,
         "tipo": "piso de zona de oferta",
-        "espacio_pct": 5.56,
+        "espacio_pct": 5.39,
         "riesgo_pct": 15.97,
-        "relacion": 0.35,
+        "relacion": 0.34,
         "menor_que_riesgo": true
       },
       "checklist": {
@@ -5634,28 +5633,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +0.4% vs SMA200",
+            "valor": "sobre SMA50 y +0.6% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "75",
+            "valor": "82",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "64",
+            "valor": "65",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "-0.7%",
+            "valor": "-0.2%",
             "lectura": "pide más de -3%"
           },
           {
@@ -5669,13 +5668,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "25/02 (en 64 días)",
+            "valor": "25/02 (en 63 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-25",
-          "dias": 64,
+          "dias": 63,
           "momento": "antes de la apertura"
         }
       },
@@ -5711,14 +5710,14 @@
       "precio_alta": 51.96,
       "precio": 53.26,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.5,
+      "hoy_pct": 1.04,
       "desde_alta_pct": 2.5,
       "dist_confirmacion_pct": 0.98,
       "dist_invalidacion_pct": -10.61,
-      "rsi": 52.7,
-      "fr": 81.3,
-      "vol_rel": 0.62,
-      "beta": 1.0,
+      "rsi": 56.1,
+      "fr": 85.6,
+      "vol_rel": 0.63,
+      "beta": 0.98,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -5746,48 +5745,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +11.2% vs SMA200",
+            "valor": "sobre SMA50 y +11.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "81",
+            "valor": "86",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "53",
+            "valor": "56",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.5%",
+            "valor": "+1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "62% del promedio",
+            "valor": "63% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "16/02 (en 55 días)",
+            "valor": "16/02 (en 54 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-16",
-          "dias": 55,
+          "dias": 54,
           "momento": "después del cierre"
         }
       },
@@ -5823,14 +5822,14 @@
       "precio_alta": 5.82,
       "precio": 5.82,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.17,
+      "hoy_pct": -1.02,
       "desde_alta_pct": 0.0,
       "dist_confirmacion_pct": 3.09,
       "dist_invalidacion_pct": -7.39,
-      "rsi": 50.7,
-      "fr": 94.8,
-      "vol_rel": 0.68,
-      "beta": 2.14,
+      "rsi": 57.3,
+      "fr": 94.5,
+      "vol_rel": 0.69,
+      "beta": 2.12,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -5858,48 +5857,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +9.1% vs SMA200",
+            "valor": "sobre SMA50 y +9.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "95",
+            "valor": "94",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "51",
+            "valor": "57",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.2%",
+            "valor": "-1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "68% del promedio",
+            "valor": "69% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "03/02 (en 42 días)",
+            "valor": "03/02 (en 41 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-03",
-          "dias": 42,
+          "dias": 41,
           "momento": "después del cierre"
         }
       },
@@ -5935,14 +5934,14 @@
       "precio_alta": 34.96,
       "precio": 36.04,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 3.09,
+      "hoy_pct": 0.9,
       "desde_alta_pct": 3.09,
       "dist_confirmacion_pct": -1.17,
       "dist_invalidacion_pct": -9.82,
-      "rsi": 64.5,
-      "fr": 92.5,
+      "rsi": 65.8,
+      "fr": 92.2,
       "vol_rel": 1.25,
-      "beta": 0.1,
+      "beta": 0.09,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
       "estado_cierre": "confirmada",
@@ -5979,7 +5978,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +22.0% vs SMA200",
+            "valor": "sobre SMA50 y +21.8% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -5993,14 +5992,14 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "64",
+            "valor": "66",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+3.1%",
+            "valor": "+0.9%",
             "lectura": "pide más de -3%"
           },
           {
@@ -6014,13 +6013,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "10/02 (en 49 días)",
+            "valor": "10/02 (en 48 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-10",
-          "dias": 49,
+          "dias": 48,
           "momento": "antes de la apertura"
         }
       },
@@ -6056,14 +6055,14 @@
       "precio_alta": 658.99,
       "precio": 673.37,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.18,
+      "hoy_pct": 0.52,
       "desde_alta_pct": 2.18,
       "dist_confirmacion_pct": 1.28,
       "dist_invalidacion_pct": -8.46,
-      "rsi": 50.7,
-      "fr": 94.5,
+      "rsi": 54.0,
+      "fr": 93.1,
       "vol_rel": 0.48,
-      "beta": 0.39,
+      "beta": 0.38,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -6091,28 +6090,28 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +20.7% vs SMA200",
+            "valor": "sobre SMA50 y +20.6% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "94",
+            "valor": "93",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "51",
+            "valor": "54",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.2%",
+            "valor": "+0.5%",
             "lectura": "pide más de -3%"
           },
           {
@@ -6126,13 +6125,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "28/01 (en 36 días)",
+            "valor": "28/01 (en 35 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-28",
-          "dias": 36,
+          "dias": 35,
           "momento": "antes de la apertura"
         }
       },
@@ -6168,14 +6167,14 @@
       "precio_alta": 207.55,
       "precio": 211.73,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.01,
+      "hoy_pct": 1.26,
       "desde_alta_pct": 2.01,
       "dist_confirmacion_pct": 1.54,
       "dist_invalidacion_pct": -4.53,
-      "rsi": 44.7,
-      "fr": 91.9,
-      "vol_rel": 0.64,
-      "beta": -0.0,
+      "rsi": 46.5,
+      "fr": 89.9,
+      "vol_rel": 0.66,
+      "beta": -0.01,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -6203,48 +6202,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +17.0% vs SMA200",
+            "valor": "sobre SMA50 y +16.9% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "92",
+            "valor": "90",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "45",
+            "valor": "46",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.0%",
+            "valor": "+1.3%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "64% del promedio",
+            "valor": "66% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "28/01 (en 36 días)",
+            "valor": "28/01 (en 35 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-28",
-          "dias": 36,
+          "dias": 35,
           "momento": "antes de la apertura"
         }
       },
@@ -6280,14 +6279,14 @@
       "precio_alta": 87.74,
       "precio": 89.88,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.44,
+      "hoy_pct": 0.62,
       "desde_alta_pct": 2.44,
       "dist_confirmacion_pct": 3.5,
       "dist_invalidacion_pct": -5.21,
-      "rsi": 55.9,
-      "fr": 86.5,
-      "vol_rel": 0.68,
-      "beta": 0.11,
+      "rsi": 59.5,
+      "fr": 86.2,
+      "vol_rel": 0.71,
+      "beta": 0.1,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -6315,7 +6314,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +2.6% vs SMA200",
+            "valor": "sobre SMA50 y +2.7% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -6329,34 +6328,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "56",
+            "valor": "60",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.4%",
+            "valor": "+0.6%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "68% del promedio",
+            "valor": "71% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "25/03 (en 92 días)",
+            "valor": "25/03 (en 91 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-03-25",
-          "dias": 92,
+          "dias": 91,
           "momento": "antes de la apertura"
         }
       },
@@ -6392,14 +6391,14 @@
       "precio_alta": 409.68,
       "precio": 413.4,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.21,
+      "hoy_pct": 0.91,
       "desde_alta_pct": 0.91,
       "dist_confirmacion_pct": 0.35,
       "dist_invalidacion_pct": -5.56,
-      "rsi": 56.2,
-      "fr": 76.1,
-      "vol_rel": 0.61,
-      "beta": 0.53,
+      "rsi": 57.4,
+      "fr": 72.9,
+      "vol_rel": 0.69,
+      "beta": 0.52,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -6427,48 +6426,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +9.4% vs SMA200",
+            "valor": "sobre SMA50 y +9.3% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "76",
+            "valor": "73",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "56",
+            "valor": "57",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.2%",
+            "valor": "+0.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "61% del promedio",
+            "valor": "69% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "09/02 (en 48 días)",
+            "valor": "09/02 (en 47 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-09",
-          "dias": 48,
+          "dias": 47,
           "momento": "antes de la apertura"
         }
       },
@@ -6504,14 +6503,14 @@
       "precio_alta": 26.4,
       "precio": 26.38,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.57,
+      "hoy_pct": -0.08,
       "desde_alta_pct": -0.08,
       "dist_confirmacion_pct": 8.61,
       "dist_invalidacion_pct": -5.04,
-      "rsi": 43.2,
-      "fr": 87.6,
-      "vol_rel": 0.7,
-      "beta": -0.1,
+      "rsi": 49.6,
+      "fr": 87.0,
+      "vol_rel": 0.71,
+      "beta": -0.11,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -6539,48 +6538,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +14.6% vs SMA200",
+            "valor": "sobre SMA50 y +14.5% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "88",
+            "valor": "87",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "43",
+            "valor": "50",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.6%",
+            "valor": "-0.1%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "70% del promedio",
+            "valor": "71% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "04/02 (en 43 días)",
+            "valor": "04/02 (en 42 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-04",
-          "dias": 43,
+          "dias": 42,
           "momento": "antes de la apertura"
         }
       },
@@ -6616,14 +6615,14 @@
       "precio_alta": 105.98,
       "precio": 106.77,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.16,
+      "hoy_pct": 0.75,
       "desde_alta_pct": 0.75,
       "dist_confirmacion_pct": -0.52,
       "dist_invalidacion_pct": -4.47,
-      "rsi": 51.6,
-      "fr": 78.4,
+      "rsi": 63.6,
+      "fr": 79.0,
       "vol_rel": 0.56,
-      "beta": 0.14,
+      "beta": 0.13,
       "estado": "sobre_confirmacion",
       "estado_etiqueta": "Sobre la confirmación (intradía)",
       "estado_cierre": "confirmada",
@@ -6667,21 +6666,21 @@
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "78",
+            "valor": "79",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "52",
+            "valor": "64",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.2%",
+            "valor": "+0.8%",
             "lectura": "pide más de -3%"
           },
           {
@@ -6695,13 +6694,13 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "28/01 (en 36 días)",
+            "valor": "28/01 (en 35 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-28",
-          "dias": 36,
+          "dias": 35,
           "momento": "antes de la apertura"
         }
       },
@@ -6737,13 +6736,13 @@
       "precio_alta": 205.75,
       "precio": 207.83,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.38,
+      "hoy_pct": 1.01,
       "desde_alta_pct": 1.01,
       "dist_confirmacion_pct": 2.46,
       "dist_invalidacion_pct": -5.72,
-      "rsi": 69.5,
+      "rsi": 71.0,
       "fr": 98.6,
-      "vol_rel": 0.89,
+      "vol_rel": 0.92,
       "beta": 2.05,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -6785,7 +6784,7 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +31.2% vs SMA200",
+            "valor": "sobre SMA50 y +31.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
@@ -6799,34 +6798,34 @@
             "id": "rsi",
             "nombre": "RSI",
             "ok": false,
-            "valor": "70",
+            "valor": "71",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.4%",
+            "valor": "+1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "89% del promedio",
+            "valor": "92% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "01/02 (en 40 días)",
+            "valor": "01/02 (en 39 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-01",
-          "dias": 40,
+          "dias": 39,
           "momento": "después del cierre"
         }
       },
@@ -6862,13 +6861,13 @@
       "precio_alta": 181.54,
       "precio": 188.43,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 4.96,
+      "hoy_pct": 3.89,
       "desde_alta_pct": 3.8,
       "dist_confirmacion_pct": 2.68,
       "dist_invalidacion_pct": -22.95,
-      "rsi": 51.1,
-      "fr": 99.7,
-      "vol_rel": 0.92,
+      "rsi": 60.0,
+      "fr": 99.4,
+      "vol_rel": 1.05,
       "beta": 0.71,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -6890,55 +6889,55 @@
         "menor_que_riesgo": true
       },
       "checklist": {
-        "cumple": 5,
+        "cumple": 6,
         "total": 6,
         "items": [
           {
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +60.4% vs SMA200",
+            "valor": "sobre SMA50 y +59.8% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "100",
+            "valor": "99",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "51",
+            "valor": "60",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+5.0%",
+            "valor": "+3.9%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "92% del promedio",
+            "ok": true,
+            "valor": "105% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "03/03 (en 70 días)",
+            "valor": "03/03 (en 69 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-03-03",
-          "dias": 70,
+          "dias": 69,
           "momento": "antes de la apertura"
         }
       },
@@ -6974,13 +6973,13 @@
       "precio_alta": 431.72,
       "precio": 436.0,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 1.42,
+      "hoy_pct": 0.99,
       "desde_alta_pct": 0.99,
       "dist_confirmacion_pct": 11.43,
       "dist_invalidacion_pct": -9.53,
-      "rsi": 58.1,
-      "fr": 77.8,
-      "vol_rel": 0.91,
+      "rsi": 59.1,
+      "fr": 71.2,
+      "vol_rel": 0.92,
       "beta": 0.76,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
@@ -7009,48 +7008,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +3.9% vs SMA200",
+            "valor": "sobre SMA50 y +4.0% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "78",
+            "valor": "71",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "58",
+            "valor": "59",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+1.4%",
+            "valor": "+1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "91% del promedio",
+            "valor": "92% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "21/01 (en 29 días)",
+            "valor": "21/01 (en 28 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-01-21",
-          "dias": 29,
+          "dias": 28,
           "momento": "después del cierre"
         }
       },
@@ -7086,14 +7085,14 @@
       "precio_alta": 23.95,
       "precio": 24.18,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.59,
+      "hoy_pct": 0.96,
       "desde_alta_pct": 0.96,
       "dist_confirmacion_pct": 0.21,
       "dist_invalidacion_pct": -5.79,
-      "rsi": 66.9,
-      "fr": 70.9,
-      "vol_rel": 0.58,
-      "beta": -0.04,
+      "rsi": 70.2,
+      "fr": 68.0,
+      "vol_rel": 0.59,
+      "beta": -0.05,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -7114,7 +7113,7 @@
         "menor_que_riesgo": false
       },
       "checklist": {
-        "cumple": 5,
+        "cumple": 3,
         "total": 6,
         "items": [
           {
@@ -7127,42 +7126,42 @@
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "71",
+            "ok": false,
+            "valor": "68",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
-            "ok": true,
-            "valor": "67",
+            "ok": false,
+            "valor": "70",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.6%",
+            "valor": "+1.0%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "58% del promedio",
+            "valor": "59% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "27/01 (en 35 días)",
+            "valor": "27/01 (en 34 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-01-27",
-          "dias": 35,
+          "dias": 34,
           "momento": "antes de la apertura"
         }
       },
@@ -7198,14 +7197,14 @@
       "precio_alta": 279.81,
       "precio": 281.66,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 0.33,
+      "hoy_pct": 0.66,
       "desde_alta_pct": 0.66,
       "dist_confirmacion_pct": 1.02,
       "dist_invalidacion_pct": -4.8,
-      "rsi": 60.3,
-      "fr": 80.4,
-      "vol_rel": 0.57,
-      "beta": 1.5,
+      "rsi": 59.1,
+      "fr": 84.7,
+      "vol_rel": 0.58,
+      "beta": 1.49,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -7233,48 +7232,48 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +3.5% vs SMA200",
+            "valor": "sobre SMA50 y +3.6% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "80",
+            "valor": "85",
             "lectura": "pide 70 o más"
           },
           {
             "id": "rsi",
             "nombre": "RSI",
             "ok": true,
-            "valor": "60",
+            "valor": "59",
             "lectura": "pide entre 40 y 68"
           },
           {
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+0.3%",
+            "valor": "+0.7%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "57% del promedio",
+            "valor": "58% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "24/02 (en 63 días)",
+            "valor": "24/02 (en 62 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
           "fecha": "2027-02-24",
-          "dias": 63,
+          "dias": 62,
           "momento": "antes de la apertura"
         }
       },
@@ -7310,14 +7309,14 @@
       "precio_alta": 22.52,
       "precio": 22.52,
       "fecha_dato": "2026-12-23",
-      "hoy_pct": 2.46,
+      "hoy_pct": 3.49,
       "desde_alta_pct": 0.0,
       "dist_confirmacion_pct": 4.31,
       "dist_invalidacion_pct": -6.53,
-      "rsi": 58.2,
-      "fr": 72.6,
-      "vol_rel": 0.78,
-      "beta": 0.85,
+      "rsi": 57.6,
+      "fr": 77.8,
+      "vol_rel": 0.8,
+      "beta": 0.87,
       "estado": "esperando",
       "estado_etiqueta": "Esperando",
       "estado_cierre": "esperando",
@@ -7345,14 +7344,14 @@
             "id": "tendencia",
             "nombre": "Tendencia",
             "ok": true,
-            "valor": "sobre SMA50 y +1.4% vs SMA200",
+            "valor": "sobre SMA50 y +1.5% vs SMA200",
             "lectura": "precio sobre las medias de 50 y 200 ruedas"
           },
           {
             "id": "fr",
             "nombre": "Fuerza relativa",
             "ok": true,
-            "valor": "73",
+            "valor": "78",
             "lectura": "pide 70 o más"
           },
           {
@@ -7366,27 +7365,27 @@
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.5%",
+            "valor": "+3.5%",
             "lectura": "pide más de -3%"
           },
           {
             "id": "volumen",
             "nombre": "Volumen del día",
             "ok": false,
-            "valor": "78% del promedio",
+            "valor": "80% del promedio",
             "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
           },
           {
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "23/02 (en 62 días)",
+            "valor": "23/02 (en 61 días)",
             "lectura": "pide que falten más de 5 días; reporta después del cierre"
           }
         ],
         "resultados": {
           "fecha": "2027-02-23",
-          "dias": 62,
+          "dias": 61,
           "momento": "después del cierre"
         }
       },
@@ -7402,18 +7401,169 @@
   ],
   "candidatos": [
     {
+      "ticker": "GE",
+      "subcategoria": "Aviación/Defensa",
+      "precio": 356.07,
+      "hoy_pct": 2.35,
+      "ret_5d": 11.2,
+      "fr": 77.2,
+      "rsi": 57.7,
+      "radar_score": 64.9,
+      "dist_max52w": -8.3,
+      "vol_rel": 0.64,
+      "marcas": [
+        "VCP"
+      ],
+      "apto": true,
+      "invalidacion": 339.89,
+      "confirmacion": 388.2496,
+      "checklist": {
+        "cumple": 5,
+        "total": 6,
+        "items": [
+          {
+            "id": "tendencia",
+            "nombre": "Tendencia",
+            "ok": true,
+            "valor": "sobre SMA50 y +9.8% vs SMA200",
+            "lectura": "precio sobre las medias de 50 y 200 ruedas"
+          },
+          {
+            "id": "fr",
+            "nombre": "Fuerza relativa",
+            "ok": true,
+            "valor": "77",
+            "lectura": "pide 70 o más"
+          },
+          {
+            "id": "rsi",
+            "nombre": "RSI",
+            "ok": true,
+            "valor": "58",
+            "lectura": "pide entre 40 y 68"
+          },
+          {
+            "id": "caida",
+            "nombre": "Sin caída fuerte hoy",
+            "ok": true,
+            "valor": "+2.4%",
+            "lectura": "pide más de -3%"
+          },
+          {
+            "id": "volumen",
+            "nombre": "Volumen del día",
+            "ok": false,
+            "valor": "64% del promedio",
+            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
+          },
+          {
+            "id": "resultados",
+            "nombre": "Resultados trimestrales",
+            "ok": true,
+            "valor": "21/01 (en 28 días)",
+            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
+          }
+        ],
+        "resultados": {
+          "fecha": "2027-01-21",
+          "dias": 28,
+          "momento": "antes de la apertura"
+        }
+      },
+      "fallas": [
+        "volumen"
+      ],
+      "dist_invalidacion_pct": -4.54,
+      "dist_confirmacion_pct": 9.04
+    },
+    {
+      "ticker": "ABBV",
+      "subcategoria": "Farmacéuticas",
+      "precio": 290.74,
+      "hoy_pct": 0.89,
+      "ret_5d": 2.19,
+      "fr": 78.1,
+      "rsi": 58.4,
+      "radar_score": 61.2,
+      "dist_max52w": -4.0,
+      "vol_rel": 0.6,
+      "marcas": [
+        "Squeeze"
+      ],
+      "apto": true,
+      "invalidacion": 279.88,
+      "confirmacion": 302.93,
+      "checklist": {
+        "cumple": 5,
+        "total": 6,
+        "items": [
+          {
+            "id": "tendencia",
+            "nombre": "Tendencia",
+            "ok": true,
+            "valor": "sobre SMA50 y +17.6% vs SMA200",
+            "lectura": "precio sobre las medias de 50 y 200 ruedas"
+          },
+          {
+            "id": "fr",
+            "nombre": "Fuerza relativa",
+            "ok": true,
+            "valor": "78",
+            "lectura": "pide 70 o más"
+          },
+          {
+            "id": "rsi",
+            "nombre": "RSI",
+            "ok": true,
+            "valor": "58",
+            "lectura": "pide entre 40 y 68"
+          },
+          {
+            "id": "caida",
+            "nombre": "Sin caída fuerte hoy",
+            "ok": true,
+            "valor": "+0.9%",
+            "lectura": "pide más de -3%"
+          },
+          {
+            "id": "volumen",
+            "nombre": "Volumen del día",
+            "ok": false,
+            "valor": "60% del promedio",
+            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
+          },
+          {
+            "id": "resultados",
+            "nombre": "Resultados trimestrales",
+            "ok": true,
+            "valor": "03/02 (en 41 días)",
+            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
+          }
+        ],
+        "resultados": {
+          "fecha": "2027-02-03",
+          "dias": 41,
+          "momento": "antes de la apertura"
+        }
+      },
+      "fallas": [
+        "volumen"
+      ],
+      "dist_invalidacion_pct": -3.74,
+      "dist_confirmacion_pct": 4.19
+    },
+    {
       "ticker": "TM",
       "subcategoria": "Fabricantes tradicionales",
       "precio": 222.05,
-      "hoy_pct": 2.06,
-      "ret_5d": 6.24,
+      "hoy_pct": 0.42,
+      "ret_5d": 9.61,
       "fr": 91.4,
-      "rsi": 60.8,
-      "radar_score": 77.8,
+      "rsi": 60.7,
+      "radar_score": 54.9,
       "dist_max52w": -10.8,
-      "vol_rel": 0.95,
+      "vol_rel": 0.96,
       "marcas": [
-        "VCP",
         "Toca zona de demanda"
       ],
       "apto": true,
@@ -7448,160 +7598,7 @@
             "id": "caida",
             "nombre": "Sin caída fuerte hoy",
             "ok": true,
-            "valor": "+2.1%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "95% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "04/02 (en 43 días)",
-            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-02-04",
-          "dias": 43,
-          "momento": "antes de la apertura"
-        }
-      },
-      "fallas": [
-        "volumen"
-      ],
-      "dist_invalidacion_pct": -6.6,
-      "dist_confirmacion_pct": 12.09
-    },
-    {
-      "ticker": "GE",
-      "subcategoria": "Aviación/Defensa",
-      "precio": 356.07,
-      "hoy_pct": 1.96,
-      "ret_5d": 8.18,
-      "fr": 75.8,
-      "rsi": 58.4,
-      "radar_score": 64.4,
-      "dist_max52w": -8.3,
-      "vol_rel": 0.62,
-      "marcas": [
-        "VCP",
-        "Toca zona de demanda"
-      ],
-      "apto": true,
-      "invalidacion": 339.89,
-      "confirmacion": 388.2496,
-      "checklist": {
-        "cumple": 5,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +9.8% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "76",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": true,
-            "valor": "58",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+2.0%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "62% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "21/01 (en 29 días)",
-            "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-01-21",
-          "dias": 29,
-          "momento": "antes de la apertura"
-        }
-      },
-      "fallas": [
-        "volumen"
-      ],
-      "dist_invalidacion_pct": -4.54,
-      "dist_confirmacion_pct": 9.04
-    },
-    {
-      "ticker": "TLN",
-      "subcategoria": "Utilities/Eléctricas",
-      "precio": 437.54,
-      "hoy_pct": 3.65,
-      "ret_5d": 17.51,
-      "fr": 95.7,
-      "rsi": 66.3,
-      "radar_score": 54.6,
-      "dist_max52w": -2.7,
-      "vol_rel": 0.96,
-      "marcas": [
-        "Toca zona de demanda"
-      ],
-      "apto": true,
-      "invalidacion": 411.055,
-      "confirmacion": 449.84,
-      "checklist": {
-        "cumple": 5,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +24.7% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "96",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": true,
-            "valor": "66",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+3.6%",
+            "valor": "+0.4%",
             "lectura": "pide más de -3%"
           },
           {
@@ -7615,174 +7612,26 @@
             "id": "resultados",
             "nombre": "Resultados trimestrales",
             "ok": true,
-            "valor": "25/02 (en 64 días)",
+            "valor": "04/02 (en 42 días)",
             "lectura": "pide que falten más de 5 días; reporta antes de la apertura"
           }
         ],
         "resultados": {
-          "fecha": "2027-02-25",
-          "dias": 64,
+          "fecha": "2027-02-04",
+          "dias": 42,
           "momento": "antes de la apertura"
         }
       },
       "fallas": [
         "volumen"
       ],
-      "dist_invalidacion_pct": -6.05,
-      "dist_confirmacion_pct": 2.81
-    },
-    {
-      "ticker": "HPQ",
-      "subcategoria": "Hardware",
-      "precio": 32.02,
-      "hoy_pct": 2.99,
-      "ret_5d": 17.12,
-      "fr": 93.4,
-      "rsi": 53.0,
-      "radar_score": 42.7,
-      "dist_max52w": -10.7,
-      "vol_rel": 0.69,
-      "marcas": [
-        "Toca zona de demanda"
-      ],
-      "apto": true,
-      "invalidacion": 30.03,
-      "confirmacion": 32.7908,
-      "checklist": {
-        "cumple": 5,
-        "total": 6,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +23.5% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "93",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": true,
-            "valor": "53",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+3.0%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "69% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": true,
-            "valor": "23/02 (en 62 días)",
-            "lectura": "pide que falten más de 5 días; reporta después del cierre"
-          }
-        ],
-        "resultados": {
-          "fecha": "2027-02-23",
-          "dias": 62,
-          "momento": "después del cierre"
-        }
-      },
-      "fallas": [
-        "volumen"
-      ],
-      "dist_invalidacion_pct": -6.21,
-      "dist_confirmacion_pct": 2.41
-    },
-    {
-      "ticker": "XLC",
-      "subcategoria": null,
-      "precio": 116.62,
-      "hoy_pct": 1.21,
-      "ret_5d": 8.32,
-      "fr": 80.7,
-      "rsi": 64.7,
-      "radar_score": 42.5,
-      "dist_max52w": -1.9,
-      "vol_rel": 0.7,
-      "marcas": [
-        "Toca zona de demanda"
-      ],
-      "apto": true,
-      "invalidacion": 113.6808,
-      "confirmacion": 118.93,
-      "checklist": {
-        "cumple": 4,
-        "total": 5,
-        "items": [
-          {
-            "id": "tendencia",
-            "nombre": "Tendencia",
-            "ok": true,
-            "valor": "sobre SMA50 y +5.5% vs SMA200",
-            "lectura": "precio sobre las medias de 50 y 200 ruedas"
-          },
-          {
-            "id": "fr",
-            "nombre": "Fuerza relativa",
-            "ok": true,
-            "valor": "81",
-            "lectura": "pide 70 o más"
-          },
-          {
-            "id": "rsi",
-            "nombre": "RSI",
-            "ok": true,
-            "valor": "65",
-            "lectura": "pide entre 40 y 68"
-          },
-          {
-            "id": "caida",
-            "nombre": "Sin caída fuerte hoy",
-            "ok": true,
-            "valor": "+1.2%",
-            "lectura": "pide más de -3%"
-          },
-          {
-            "id": "volumen",
-            "nombre": "Volumen del día",
-            "ok": false,
-            "valor": "70% del promedio",
-            "lectura": "pide el promedio o más (con la rueda abierta es parcial)"
-          },
-          {
-            "id": "resultados",
-            "nombre": "Resultados trimestrales",
-            "ok": null,
-            "valor": "sin fecha",
-            "lectura": "ETF o sin fecha cargada: verificá aparte"
-          }
-        ],
-        "resultados": null
-      },
-      "fallas": [
-        "volumen"
-      ],
-      "dist_invalidacion_pct": -2.52,
-      "dist_confirmacion_pct": 1.98
+      "dist_invalidacion_pct": -6.6,
+      "dist_confirmacion_pct": 12.09
     }
   ],
   "log_candidatos_fecha": "2026-12-23",
   "aptos_ultimo_cierre": [
     "MOS"
   ],
-  "balances_actualizado": "2026-12-23"
+  "balances_actualizado": "2026-12-24"
 }
