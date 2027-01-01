@@ -1,33 +1,33 @@
 {
-  "actualizado_utc": "2027-01-01T01:08:39.181353+00:00",
+  "actualizado_utc": "2027-01-01T12:05:09.338783+00:00",
   "criptomonedas": [
     {
       "ticker": "BTC-USD",
       "nombre": "Bitcoin",
-      "precio": 49189.14,
-      "sma50": 54013.59,
-      "sma200": 68099.67,
-      "rsi": 69.0,
-      "vol_rel": 0.97,
+      "precio": 49439.45,
+      "sma50": 53520.77,
+      "sma200": 68017.74,
+      "rsi": 64.7,
+      "vol_rel": 1.23,
       "max_52w": 96929.33,
-      "dist_max52w_pct": -48.48,
+      "dist_max52w_pct": -49.11,
       "tendencia_alcista": false,
       "precio_sobre_sma50": false,
       "sma50_subiendo": false,
       "dias_rsi_alto": 0,
       "cruce": null,
-      "ruptura_20d": true,
-      "max_20d_previo": 49856.13,
+      "ruptura_20d": false,
+      "max_20d_previo": 49938.2,
       "cruce_sma50": null,
-      "mov_normal_pct": 2.15,
-      "precio_cierre": 49938.2,
-      "vela_cerrada": "2026-12-30",
-      "mov_hoy_pct": -1.5,
-      "score": 6,
+      "mov_normal_pct": 2.2,
+      "precio_cierre": 49323.19,
+      "vela_cerrada": "2026-12-31",
+      "mov_hoy_pct": 0.24,
+      "score": 15,
       "score_version": "v2",
       "score_detalle": {
         "tendencia": 0,
-        "volumen": 6,
+        "volumen": 15,
         "distancia_max52w": 0
       },
       "score_maximos": {
@@ -36,7 +36,7 @@
         "distancia_max52w": 30
       },
       "cuidados": [
-        "Precio debajo de su SMA50 ($54,014): la tendencia de corto plazo no acompaña.",
+        "Precio debajo de su SMA50 ($53,521): la tendencia de corto plazo no acompaña.",
         "SMA50 con pendiente negativa: el mediano plazo todavía no gira."
       ],
       "alertas": []
@@ -44,30 +44,30 @@
     {
       "ticker": "ETH-USD",
       "nombre": "Ethereum",
-      "precio": 1593.0,
-      "sma50": 1604.41,
-      "sma200": 2033.15,
-      "rsi": 72.0,
-      "vol_rel": 0.92,
+      "precio": 1612.67,
+      "sma50": 1595.25,
+      "sma200": 2032.52,
+      "rsi": 67.5,
+      "vol_rel": 1.16,
       "max_52w": 3354.72,
-      "dist_max52w_pct": -52.47,
+      "dist_max52w_pct": -52.38,
       "tendencia_alcista": false,
-      "precio_sobre_sma50": false,
+      "precio_sobre_sma50": true,
       "sma50_subiendo": false,
-      "dias_rsi_alto": 1,
+      "dias_rsi_alto": 0,
       "cruce": null,
       "ruptura_20d": true,
-      "max_20d_previo": 1587.82,
-      "cruce_sma50": null,
-      "mov_normal_pct": 2.25,
-      "precio_cierre": 1594.56,
-      "vela_cerrada": "2026-12-30",
-      "mov_hoy_pct": -0.1,
-      "score": 4,
+      "max_20d_previo": 1594.56,
+      "cruce_sma50": "recupera",
+      "mov_normal_pct": 2.26,
+      "precio_cierre": 1597.61,
+      "vela_cerrada": "2026-12-31",
+      "mov_hoy_pct": 0.94,
+      "score": 23,
       "score_version": "v2",
       "score_detalle": {
-        "tendencia": 0,
-        "volumen": 4,
+        "tendencia": 10,
+        "volumen": 13,
         "distancia_max52w": 0
       },
       "score_maximos": {
@@ -76,10 +76,14 @@
         "distancia_max52w": 30
       },
       "cuidados": [
-        "Precio debajo de su SMA50 ($1,604): la tendencia de corto plazo no acompaña.",
         "SMA50 con pendiente negativa: el mediano plazo todavía no gira."
       ],
-      "alertas": []
+      "alertas": [
+        {
+          "tipo": "Recuperó su SMA50",
+          "narrativa": "Ethereum cerró arriba de su media de 50 días ($1,595) después de estar abajo: señal temprana de mejora de tendencia (antes que un cruce dorado)."
+        }
+      ]
     }
   ]
 }
